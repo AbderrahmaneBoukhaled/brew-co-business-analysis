@@ -1,0 +1,1501 @@
+Order_ID,Date,Hour,Day_of_Week,Month_Num,Month,Customer_ID,Location,Product_Name,Category,Unit_Price,Unit_Cost,Revenue,Cost,Profit
+ORD1097,2024-01-01,8,Monday,1,January,CUST0081,Central London,Caramel Macchiato,Hot Coffee,4.5,1.75,4.41,1.75,2.66
+ORD1124,2024-01-01,13,Monday,1,January,CUST0021,Central London,Iced Americano,Cold Drinks,3.2,0.5,3.09,0.5,2.59
+ORD1250,2024-01-02,8,Tuesday,1,January,CUST0139,Shoreditch,Latte,Hot Coffee,3.8,0.9,3.64,0.9,2.74
+ORD1278,2024-01-02,8,Tuesday,1,January,CUST0033,Canary Wharf,Espresso,Hot Coffee,2.2,0.4,2.09,0.4,1.69
+ORD1423,2024-01-03,7,Wednesday,1,January,CUST0120,Canary Wharf,Flat White,Hot Coffee,3.5,0.85,3.38,0.85,2.53
+ORD1618,2024-01-03,12,Wednesday,1,January,CUST0173,Canary Wharf,Extra Shot,Add-ons,0.8,0.15,0.79,0.15,0.64
+ORD1758,2024-01-04,13,Thursday,1,January,CUST0038,Central London,Iced Americano,Cold Drinks,3.2,0.5,3.07,0.5,2.57
+ORD1821,2024-01-04,7,Thursday,1,January,CUST0053,Central London,Oat Milk Upgrade,Add-ons,0.6,0.35,0.58,0.35,0.23
+ORD1701,2024-01-04,9,Thursday,1,January,CUST0036,Central London,Americano,Hot Coffee,2.8,0.45,2.71,0.45,2.26
+ORD1708,2024-01-04,7,Thursday,1,January,CUST0093,Shoreditch,Espresso,Hot Coffee,2.2,0.4,2.19,0.4,1.79
+ORD1651,2024-01-04,10,Thursday,1,January,CUST0178,Shoreditch,Cappuccino,Hot Coffee,3.5,0.88,3.36,0.88,2.48
+ORD2003,2024-01-05,9,Friday,1,January,CUST0165,Canary Wharf,Extra Shot,Add-ons,0.8,0.15,0.79,0.15,0.64
+ORD1980,2024-01-05,8,Friday,1,January,CUST0042,Shoreditch,Matcha Latte,Specialty,4.8,2.3,4.57,2.3,2.27
+ORD1928,2024-01-05,10,Friday,1,January,CUST0024,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.89,0.95,2.94
+ORD2025,2024-01-06,10,Saturday,1,January,CUST0143,Central London,Flat White,Hot Coffee,3.5,0.85,3.49,0.85,2.64
+ORD2032,2024-01-06,11,Saturday,1,January,CUST0065,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.34,0.88,2.46
+ORD2070,2024-01-07,17,Sunday,1,January,CUST0164,Central London,Flat White,Hot Coffee,3.5,0.85,3.4,0.85,2.55
+ORD2246,2024-01-08,9,Monday,1,January,CUST0056,Canary Wharf,Blueberry Muffin,Food,2.5,1.1,2.39,1.1,1.29
+ORD2122,2024-01-08,12,Monday,1,January,CUST0088,Central London,Flat White,Hot Coffee,3.5,0.85,3.39,0.85,2.54
+ORD2364,2024-01-09,11,Tuesday,1,January,CUST0081,Canary Wharf,Cappuccino,Hot Coffee,3.5,0.88,3.38,0.88,2.5
+ORD2390,2024-01-09,10,Tuesday,1,January,CUST0177,Canary Wharf,Americano,Hot Coffee,2.8,0.45,2.74,0.45,2.29
+ORD2413,2024-01-09,10,Tuesday,1,January,CUST0051,Central London,Mocha,Hot Coffee,4.2,1.6,4.07,1.6,2.47
+ORD2520,2024-01-09,17,Tuesday,1,January,CUST0025,Canary Wharf,Syrup,Add-ons,0.5,0.08,0.48,0.08,0.4
+ORD2452,2024-01-09,10,Tuesday,1,January,CUST0054,Canary Wharf,Iced Mocha,Cold Drinks,4.8,1.9,4.67,1.9,2.77
+ORD2477,2024-01-09,17,Tuesday,1,January,CUST0052,Canary Wharf,Granola Pot,Food,3.8,2.1,3.62,2.1,1.52
+ORD2684,2024-01-10,9,Wednesday,1,January,CUST0101,Central London,Blueberry Muffin,Food,2.5,1.1,2.48,1.1,1.38
+ORD2581,2024-01-10,16,Wednesday,1,January,CUST0159,Shoreditch,Latte,Hot Coffee,3.8,0.9,3.66,0.9,2.76
+ORD2866,2024-01-11,8,Thursday,1,January,CUST0136,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.93,0.95,2.98
+ORD2966,2024-01-11,10,Thursday,1,January,CUST0017,Central London,Extra Shot,Add-ons,0.8,0.15,0.77,0.15,0.62
+ORD2801,2024-01-11,12,Thursday,1,January,CUST0080,Shoreditch,Latte,Hot Coffee,3.8,0.9,3.76,0.9,2.86
+ORD2747,2024-01-11,10,Thursday,1,January,CUST0081,Canary Wharf,Flat White,Hot Coffee,3.5,0.85,3.4,0.85,2.55
+ORD2736,2024-01-11,7,Thursday,1,January,CUST0061,Shoreditch,Flat White,Hot Coffee,3.5,0.85,3.47,0.85,2.62
+ORD2738,2024-01-11,8,Thursday,1,January,CUST0061,Central London,Flat White,Hot Coffee,3.5,0.85,3.49,0.85,2.64
+ORD2994,2024-01-12,10,Friday,1,January,CUST0164,Canary Wharf,Flat White,Hot Coffee,3.5,0.85,3.36,0.85,2.51
+ORD3072,2024-01-12,10,Friday,1,January,CUST0064,Canary Wharf,Mocha,Hot Coffee,4.2,1.6,4.16,1.6,2.56
+ORD3220,2024-01-13,7,Saturday,1,January,CUST0083,Canary Wharf,Croissant,Food,2.8,1.2,2.74,1.2,1.54
+ORD3259,2024-01-14,8,Sunday,1,January,CUST0096,Canary Wharf,Espresso,Hot Coffee,2.2,0.4,2.17,0.4,1.77
+ORD3299,2024-01-15,9,Monday,1,January,CUST0051,Central London,Flat White,Hot Coffee,3.5,0.85,3.33,0.85,2.48
+ORD3436,2024-01-15,8,Monday,1,January,CUST0129,Canary Wharf,Croissant,Food,2.8,1.2,2.77,1.2,1.57
+ORD3362,2024-01-15,9,Monday,1,January,CUST0115,Central London,Americano,Hot Coffee,2.8,0.45,2.78,0.45,2.33
+ORD3320,2024-01-15,8,Monday,1,January,CUST0010,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.37,0.88,2.49
+ORD3360,2024-01-15,10,Monday,1,January,CUST0053,Shoreditch,Americano,Hot Coffee,2.8,0.45,2.75,0.45,2.3
+ORD3442,2024-01-15,13,Monday,1,January,CUST0141,Shoreditch,Blueberry Muffin,Food,2.5,1.1,2.39,1.1,1.29
+ORD3493,2024-01-15,9,Monday,1,January,CUST0051,Shoreditch,Extra Shot,Add-ons,0.8,0.15,0.78,0.15,0.63
+ORD3630,2024-01-16,14,Tuesday,1,January,CUST0067,Shoreditch,Iced Americano,Cold Drinks,3.2,0.5,3.1,0.5,2.6
+ORD3625,2024-01-16,8,Tuesday,1,January,CUST0073,Canary Wharf,Iced Latte,Cold Drinks,4.0,0.95,3.81,0.95,2.86
+ORD3540,2024-01-16,8,Tuesday,1,January,CUST0083,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.33,0.88,2.45
+ORD3744,2024-01-17,10,Wednesday,1,January,CUST0087,Canary Wharf,Flat White,Hot Coffee,3.5,0.85,3.37,0.85,2.52
+ORD3727,2024-01-17,8,Wednesday,1,January,CUST0096,Canary Wharf,Flat White,Hot Coffee,3.5,0.85,3.45,0.85,2.6
+ORD3731,2024-01-17,7,Wednesday,1,January,CUST0072,Shoreditch,Flat White,Hot Coffee,3.5,0.85,3.47,0.85,2.62
+ORD3788,2024-01-17,9,Wednesday,1,January,CUST0103,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.78,0.9,2.88
+ORD3946,2024-01-17,9,Wednesday,1,January,CUST0162,Central London,Extra Shot,Add-ons,0.8,0.15,0.8,0.15,0.65
+ORD4094,2024-01-18,9,Thursday,1,January,CUST0166,Central London,Smoothie,Cold Drinks,4.5,2.2,4.39,2.2,2.19
+ORD3996,2024-01-18,8,Thursday,1,January,CUST0038,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.71,0.9,2.81
+ORD4166,2024-01-19,9,Friday,1,January,CUST0036,Canary Wharf,Flat White,Hot Coffee,3.5,0.85,3.33,0.85,2.48
+ORD4270,2024-01-19,9,Friday,1,January,CUST0133,Canary Wharf,Croissant,Food,2.8,1.2,2.74,1.2,1.54
+ORD4237,2024-01-19,9,Friday,1,January,CUST0133,Shoreditch,Caramel Macchiato,Hot Coffee,4.5,1.75,4.46,1.75,2.71
+ORD4233,2024-01-19,8,Friday,1,January,CUST0171,Shoreditch,Mocha,Hot Coffee,4.2,1.6,4.12,1.6,2.52
+ORD4200,2024-01-19,8,Friday,1,January,CUST0118,Shoreditch,Latte,Hot Coffee,3.8,0.9,3.63,0.9,2.73
+ORD4182,2024-01-19,13,Friday,1,January,CUST0051,Central London,Flat White,Hot Coffee,3.5,0.85,3.46,0.85,2.61
+ORD4300,2024-01-19,10,Friday,1,January,CUST0143,Central London,Banana Bread,Food,2.8,1.3,2.66,1.3,1.36
+ORD4580,2024-01-22,7,Monday,1,January,CUST0162,Shoreditch,Iced Latte,Cold Drinks,4.0,0.95,3.91,0.95,2.96
+ORD4714,2024-01-23,8,Tuesday,1,January,CUST0130,Central London,Flat White,Hot Coffee,3.5,0.85,3.38,0.85,2.53
+ORD4861,2024-01-23,10,Tuesday,1,January,CUST0172,Central London,Croissant,Food,2.8,1.2,2.77,1.2,1.57
+ORD5155,2024-01-24,12,Wednesday,1,January,CUST0095,Central London,Syrup,Add-ons,0.5,0.08,0.49,0.08,0.41
+ORD4955,2024-01-24,8,Wednesday,1,January,CUST0083,Central London,Flat White,Hot Coffee,3.5,0.85,3.37,0.85,2.52
+ORD5162,2024-01-24,12,Wednesday,1,January,CUST0124,Canary Wharf,Syrup,Add-ons,0.5,0.08,0.48,0.08,0.4
+ORD5079,2024-01-24,9,Wednesday,1,January,CUST0161,Shoreditch,Croissant,Food,2.8,1.2,2.76,1.2,1.56
+ORD5293,2024-01-25,7,Thursday,1,January,CUST0004,Canary Wharf,Croissant,Food,2.8,1.2,2.72,1.2,1.52
+ORD5199,2024-01-25,11,Thursday,1,January,CUST0095,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.5,0.88,2.62
+ORD5195,2024-01-25,17,Thursday,1,January,CUST0126,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.43,0.88,2.55
+ORD5285,2024-01-25,12,Thursday,1,January,CUST0160,Central London,Iced Americano,Cold Drinks,3.2,0.5,3.11,0.5,2.61
+ORD5272,2024-01-25,9,Thursday,1,January,CUST0092,Canary Wharf,Iced Latte,Cold Drinks,4.0,0.95,3.86,0.95,2.91
+ORD5363,2024-01-26,7,Friday,1,January,CUST0144,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.34,0.88,2.46
+ORD5419,2024-01-26,11,Friday,1,January,CUST0122,Central London,Iced Americano,Cold Drinks,3.2,0.5,3.18,0.5,2.68
+ORD5645,2024-01-29,10,Monday,1,January,CUST0158,Central London,Latte,Hot Coffee,3.8,0.9,3.62,0.9,2.72
+ORD5916,2024-01-30,8,Tuesday,1,January,CUST0116,Shoreditch,Iced Mocha,Cold Drinks,4.8,1.9,4.66,1.9,2.76
+ORD5811,2024-01-30,10,Tuesday,1,January,CUST0158,Central London,Flat White,Hot Coffee,3.5,0.85,3.5,0.85,2.65
+ORD5940,2024-01-30,8,Tuesday,1,January,CUST0081,Canary Wharf,Blueberry Muffin,Food,2.5,1.1,2.44,1.1,1.34
+ORD5975,2024-01-30,7,Tuesday,1,January,CUST0123,Central London,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD5881,2024-01-30,9,Tuesday,1,January,CUST0067,Canary Wharf,Caramel Macchiato,Hot Coffee,4.5,1.75,4.47,1.75,2.72
+ORD5941,2024-01-30,17,Tuesday,1,January,CUST0164,Central London,Blueberry Muffin,Food,2.5,1.1,2.47,1.1,1.37
+ORD6173,2024-01-31,9,Wednesday,1,January,CUST0028,Canary Wharf,Granola Pot,Food,3.8,2.1,3.65,2.1,1.55
+ORD6070,2024-01-31,9,Wednesday,1,January,CUST0097,Shoreditch,Americano,Hot Coffee,2.8,0.45,2.76,0.45,2.31
+ORD6215,2024-01-31,7,Wednesday,1,January,CUST0147,Canary Wharf,Syrup,Add-ons,0.5,0.08,0.48,0.08,0.4
+ORD6046,2024-01-31,8,Wednesday,1,January,CUST0047,Canary Wharf,Cappuccino,Hot Coffee,3.5,0.88,3.38,0.88,2.5
+ORD6047,2024-01-31,11,Wednesday,1,January,CUST0089,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.38,0.88,2.5
+ORD6330,2024-02-01,13,Thursday,2,February,CUST0151,Canary Wharf,Iced Latte,Cold Drinks,4.0,0.95,3.94,0.95,2.99
+ORD6222,2024-02-01,8,Thursday,2,February,CUST0126,Canary Wharf,Flat White,Hot Coffee,3.5,0.85,3.5,0.85,2.65
+ORD6353,2024-02-01,8,Thursday,2,February,CUST0038,Central London,Iced Mocha,Cold Drinks,4.8,1.9,4.64,1.9,2.74
+ORD6270,2024-02-01,12,Thursday,2,February,CUST0058,Shoreditch,Latte,Hot Coffee,3.8,0.9,3.69,0.9,2.79
+ORD6428,2024-02-01,12,Thursday,2,February,CUST0016,Central London,Extra Shot,Add-ons,0.8,0.15,0.79,0.15,0.64
+ORD6540,2024-02-02,12,Friday,2,February,CUST0009,Canary Wharf,Iced Americano,Cold Drinks,3.2,0.5,3.14,0.5,2.64
+ORD6526,2024-02-02,17,Friday,2,February,CUST0127,Canary Wharf,Caramel Macchiato,Hot Coffee,4.5,1.75,4.37,1.75,2.62
+ORD6716,2024-02-04,7,Sunday,2,February,CUST0111,Canary Wharf,Espresso,Hot Coffee,2.2,0.4,2.15,0.4,1.75
+ORD6711,2024-02-04,10,Sunday,2,February,CUST0087,Central London,Americano,Hot Coffee,2.8,0.45,2.71,0.45,2.26
+ORD6707,2024-02-04,16,Sunday,2,February,CUST0011,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.35,0.88,2.47
+ORD6854,2024-02-05,7,Monday,2,February,CUST0103,Central London,Iced Americano,Cold Drinks,3.2,0.5,3.06,0.5,2.56
+ORD6784,2024-02-05,11,Monday,2,February,CUST0139,Central London,Latte,Hot Coffee,3.8,0.9,3.7,0.9,2.8
+ORD6970,2024-02-06,9,Tuesday,2,February,CUST0120,Shoreditch,Cappuccino,Hot Coffee,3.5,0.88,3.4,0.88,2.52
+ORD7138,2024-02-07,7,Wednesday,2,February,CUST0036,Canary Wharf,Flat White,Hot Coffee,3.5,0.85,3.38,0.85,2.53
+ORD7166,2024-02-07,16,Wednesday,2,February,CUST0038,Central London,Latte,Hot Coffee,3.8,0.9,3.79,0.9,2.89
+ORD7264,2024-02-07,17,Wednesday,2,February,CUST0064,Canary Wharf,Blueberry Muffin,Food,2.5,1.1,2.42,1.1,1.32
+ORD7266,2024-02-07,9,Wednesday,2,February,CUST0106,Central London,Blueberry Muffin,Food,2.5,1.1,2.42,1.1,1.32
+ORD7432,2024-02-08,7,Thursday,2,February,CUST0137,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.87,0.95,2.92
+ORD7501,2024-02-08,7,Thursday,2,February,CUST0109,Central London,Turmeric Latte,Specialty,4.5,2.2,4.33,2.2,2.13
+ORD7399,2024-02-08,7,Thursday,2,February,CUST0022,Central London,Americano,Hot Coffee,2.8,0.45,2.79,0.45,2.34
+ORD7529,2024-02-08,7,Thursday,2,February,CUST0141,Central London,Syrup,Add-ons,0.5,0.08,0.48,0.08,0.4
+ORD7658,2024-02-09,8,Friday,2,February,CUST0080,Canary Wharf,Avocado Toast,Food,6.5,3.8,6.44,3.8,2.64
+ORD7660,2024-02-09,8,Friday,2,February,CUST0163,Central London,Granola Pot,Food,3.8,2.1,3.7,2.1,1.6
+ORD7724,2024-02-10,12,Saturday,2,February,CUST0013,Shoreditch,Croissant,Food,2.8,1.2,2.73,1.2,1.53
+ORD7781,2024-02-11,17,Sunday,2,February,CUST0138,Shoreditch,Egg & Cheese Wrap,Food,5.2,3.1,5.16,3.1,2.06
+ORD7812,2024-02-12,8,Monday,2,February,CUST0078,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.47,0.88,2.59
+ORD7821,2024-02-12,9,Monday,2,February,CUST0037,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.45,0.88,2.57
+ORD7802,2024-02-12,7,Monday,2,February,CUST0017,Canary Wharf,Flat White,Hot Coffee,3.5,0.85,3.45,0.85,2.6
+ORD7974,2024-02-12,13,Monday,2,February,CUST0178,Central London,Matcha Latte,Specialty,4.8,2.3,4.74,2.3,2.44
+ORD8167,2024-02-13,10,Tuesday,2,February,CUST0058,Central London,Matcha Latte,Specialty,4.8,2.3,4.59,2.3,2.29
+ORD8200,2024-02-13,17,Tuesday,2,February,CUST0014,Central London,Extra Shot,Add-ons,0.8,0.15,0.77,0.15,0.62
+ORD8031,2024-02-13,9,Tuesday,2,February,CUST0062,Shoreditch,Cappuccino,Hot Coffee,3.5,0.88,3.33,0.88,2.45
+ORD8298,2024-02-14,7,Wednesday,2,February,CUST0018,Canary Wharf,Americano,Hot Coffee,2.8,0.45,2.67,0.45,2.22
+ORD8333,2024-02-14,15,Wednesday,2,February,CUST0069,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.8,0.95,2.85
+ORD8656,2024-02-15,16,Thursday,2,February,CUST0124,Canary Wharf,Extra Shot,Add-ons,0.8,0.15,0.8,0.15,0.65
+ORD8572,2024-02-15,10,Thursday,2,February,CUST0114,Canary Wharf,Iced Americano,Cold Drinks,3.2,0.5,3.12,0.5,2.62
+ORD8646,2024-02-15,8,Thursday,2,February,CUST0137,Central London,Extra Shot,Add-ons,0.8,0.15,0.77,0.15,0.62
+ORD8677,2024-02-15,7,Thursday,2,February,CUST0034,Central London,Syrup,Add-ons,0.5,0.08,0.48,0.08,0.4
+ORD8492,2024-02-15,12,Thursday,2,February,CUST0123,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.72,0.9,2.82
+ORD8881,2024-02-17,8,Saturday,2,February,CUST0139,Central London,Latte,Hot Coffee,3.8,0.9,3.68,0.9,2.78
+ORD8926,2024-02-18,8,Sunday,2,February,CUST0157,Shoreditch,Flat White,Hot Coffee,3.5,0.85,3.4,0.85,2.55
+ORD8991,2024-02-19,13,Monday,2,February,CUST0040,Central London,Flat White,Hot Coffee,3.5,0.85,3.36,0.85,2.51
+ORD9189,2024-02-19,9,Monday,2,February,CUST0051,Shoreditch,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD9394,2024-02-20,11,Tuesday,2,February,CUST0138,Central London,Extra Shot,Add-ons,0.8,0.15,0.8,0.15,0.65
+ORD9247,2024-02-20,13,Tuesday,2,February,CUST0056,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.33,0.88,2.45
+ORD9309,2024-02-20,14,Tuesday,2,February,CUST0089,Central London,Iced Americano,Cold Drinks,3.2,0.5,3.19,0.5,2.69
+ORD9518,2024-02-21,8,Wednesday,2,February,CUST0099,Canary Wharf,Iced Latte,Cold Drinks,4.0,0.95,3.84,0.95,2.89
+ORD9492,2024-02-21,12,Wednesday,2,February,CUST0169,Central London,Espresso,Hot Coffee,2.2,0.4,2.2,0.4,1.8
+ORD9525,2024-02-21,12,Wednesday,2,February,CUST0123,Canary Wharf,Iced Americano,Cold Drinks,3.2,0.5,3.05,0.5,2.55
+ORD9617,2024-02-22,17,Thursday,2,February,CUST0180,Shoreditch,Flat White,Hot Coffee,3.5,0.85,3.38,0.85,2.53
+ORD9821,2024-02-22,8,Thursday,2,February,CUST0161,Canary Wharf,Syrup,Add-ons,0.5,0.08,0.48,0.08,0.4
+ORD9619,2024-02-22,8,Thursday,2,February,CUST0075,Shoreditch,Flat White,Hot Coffee,3.5,0.85,3.4,0.85,2.55
+ORD9813,2024-02-22,17,Thursday,2,February,CUST0035,Central London,Extra Shot,Add-ons,0.8,0.15,0.8,0.15,0.65
+ORD9854,2024-02-23,8,Friday,2,February,CUST0177,Central London,Flat White,Hot Coffee,3.5,0.85,3.48,0.85,2.63
+ORD9917,2024-02-23,9,Friday,2,February,CUST0080,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.98,0.95,3.03
+ORD9883,2024-02-23,11,Friday,2,February,CUST0047,Central London,Americano,Hot Coffee,2.8,0.45,2.69,0.45,2.24
+ORD9938,2024-02-23,8,Friday,2,February,CUST0134,Canary Wharf,Smoothie,Cold Drinks,4.5,2.2,4.39,2.2,2.19
+ORD9943,2024-02-23,13,Friday,2,February,CUST0052,Canary Wharf,Croissant,Food,2.8,1.2,2.79,1.2,1.59
+ORD10022,2024-02-24,8,Saturday,2,February,CUST0017,Central London,Mocha,Hot Coffee,4.2,1.6,4.17,1.6,2.57
+ORD10091,2024-02-25,16,Sunday,2,February,CUST0097,Shoreditch,Croissant,Food,2.8,1.2,2.76,1.2,1.56
+ORD10206,2024-02-26,7,Monday,2,February,CUST0087,Central London,Mocha,Hot Coffee,4.2,1.6,4.14,1.6,2.54
+ORD10163,2024-02-26,10,Monday,2,February,CUST0136,Central London,Latte,Hot Coffee,3.8,0.9,3.65,0.9,2.75
+ORD10314,2024-02-26,7,Monday,2,February,CUST0158,Canary Wharf,Extra Shot,Add-ons,0.8,0.15,0.78,0.15,0.63
+ORD10181,2024-02-26,8,Monday,2,February,CUST0165,Central London,Americano,Hot Coffee,2.8,0.45,2.8,0.45,2.35
+ORD10459,2024-02-27,7,Tuesday,2,February,CUST0121,Canary Wharf,Smoothie,Cold Drinks,4.5,2.2,4.46,2.2,2.26
+ORD10368,2024-02-27,7,Tuesday,2,February,CUST0042,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.74,0.9,2.84
+ORD10689,2024-02-28,9,Wednesday,2,February,CUST0018,Central London,Matcha Latte,Specialty,4.8,2.3,4.72,2.3,2.42
+ORD10672,2024-02-28,13,Wednesday,2,February,CUST0009,Central London,Banana Bread,Food,2.8,1.3,2.68,1.3,1.38
+ORD10598,2024-02-28,8,Wednesday,2,February,CUST0111,Central London,Americano,Hot Coffee,2.8,0.45,2.72,0.45,2.27
+ORD10555,2024-02-28,8,Wednesday,2,February,CUST0057,Canary Wharf,Cappuccino,Hot Coffee,3.5,0.88,3.37,0.88,2.49
+ORD10798,2024-02-29,8,Thursday,2,February,CUST0034,Canary Wharf,Mocha,Hot Coffee,4.2,1.6,4.03,1.6,2.43
+ORD10830,2024-02-29,8,Thursday,2,February,CUST0061,Central London,Iced Americano,Cold Drinks,3.2,0.5,3.19,0.5,2.69
+ORD10924,2024-02-29,8,Thursday,2,February,CUST0154,Shoreditch,Extra Shot,Add-ons,0.8,0.15,0.8,0.15,0.65
+ORD10819,2024-02-29,8,Thursday,2,February,CUST0065,Shoreditch,Iced Latte,Cold Drinks,4.0,0.95,3.86,0.95,2.91
+ORD11075,2024-03-01,10,Friday,3,March,CUST0088,Central London,Mocha,Hot Coffee,4.2,1.6,4.09,1.6,2.49
+ORD11012,2024-03-01,10,Friday,3,March,CUST0105,Central London,Latte,Hot Coffee,3.8,0.9,3.76,0.9,2.86
+ORD11254,2024-03-01,13,Friday,3,March,CUST0122,Central London,Syrup,Add-ons,0.5,0.08,0.5,0.08,0.42
+ORD11221,2024-03-01,10,Friday,3,March,CUST0157,Central London,Oat Milk Upgrade,Add-ons,0.6,0.35,0.58,0.35,0.23
+ORD11018,2024-03-01,12,Friday,3,March,CUST0014,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.68,0.9,2.78
+ORD11291,2024-03-02,9,Saturday,3,March,CUST0012,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.78,0.9,2.88
+ORD11303,2024-03-02,17,Saturday,3,March,CUST0107,Canary Wharf,Americano,Hot Coffee,2.8,0.45,2.77,0.45,2.32
+ORD11308,2024-03-02,7,Saturday,3,March,CUST0163,Central London,Americano,Hot Coffee,2.8,0.45,2.7,0.45,2.25
+ORD11717,2024-03-04,11,Monday,3,March,CUST0021,Central London,Matcha Latte,Specialty,4.8,2.3,4.58,2.3,2.28
+ORD11700,2024-03-04,10,Monday,3,March,CUST0034,Central London,Avocado Toast,Food,6.5,3.8,6.2,3.8,2.4
+ORD11672,2024-03-04,7,Monday,3,March,CUST0172,Shoreditch,Croissant,Food,2.8,1.2,2.77,1.2,1.57
+ORD11676,2024-03-04,12,Monday,3,March,CUST0106,Central London,Croissant,Food,2.8,1.2,2.75,1.2,1.55
+ORD11742,2024-03-04,9,Monday,3,March,CUST0099,Shoreditch,Oat Milk Upgrade,Add-ons,0.6,0.35,0.58,0.35,0.23
+ORD11947,2024-03-05,10,Tuesday,3,March,CUST0142,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.94,0.95,2.99
+ORD12043,2024-03-05,8,Tuesday,3,March,CUST0028,Shoreditch,Avocado Toast,Food,6.5,3.8,6.31,3.8,2.51
+ORD12078,2024-03-05,8,Tuesday,3,March,CUST0029,Canary Wharf,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD11784,2024-03-05,8,Tuesday,3,March,CUST0125,Canary Wharf,Flat White,Hot Coffee,3.5,0.85,3.36,0.85,2.51
+ORD12069,2024-03-05,12,Tuesday,3,March,CUST0172,Central London,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD11867,2024-03-05,9,Tuesday,3,March,CUST0079,Canary Wharf,Americano,Hot Coffee,2.8,0.45,2.71,0.45,2.26
+ORD12241,2024-03-06,7,Wednesday,3,March,CUST0055,Central London,Americano,Hot Coffee,2.8,0.45,2.72,0.45,2.27
+ORD12405,2024-03-06,16,Wednesday,3,March,CUST0030,Central London,Granola Pot,Food,3.8,2.1,3.76,2.1,1.66
+ORD12362,2024-03-06,8,Wednesday,3,March,CUST0079,Central London,Croissant,Food,2.8,1.2,2.75,1.2,1.55
+ORD12449,2024-03-06,8,Wednesday,3,March,CUST0094,Central London,Extra Shot,Add-ons,0.8,0.15,0.79,0.15,0.64
+ORD12373,2024-03-06,12,Wednesday,3,March,CUST0020,Central London,Croissant,Food,2.8,1.2,2.76,1.2,1.56
+ORD12181,2024-03-06,12,Wednesday,3,March,CUST0034,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.44,0.88,2.56
+ORD12436,2024-03-06,10,Wednesday,3,March,CUST0143,Canary Wharf,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD12530,2024-03-07,12,Thursday,3,March,CUST0121,Central London,Flat White,Hot Coffee,3.5,0.85,3.4,0.85,2.55
+ORD12791,2024-03-07,8,Thursday,3,March,CUST0049,Shoreditch,Syrup,Add-ons,0.5,0.08,0.49,0.08,0.41
+ORD12562,2024-03-07,10,Thursday,3,March,CUST0127,Central London,Latte,Hot Coffee,3.8,0.9,3.72,0.9,2.82
+ORD12796,2024-03-07,10,Thursday,3,March,CUST0016,Canary Wharf,Syrup,Add-ons,0.5,0.08,0.49,0.08,0.41
+ORD12753,2024-03-07,10,Thursday,3,March,CUST0150,Canary Wharf,Oat Milk Upgrade,Add-ons,0.6,0.35,0.58,0.35,0.23
+ORD12702,2024-03-07,8,Thursday,3,March,CUST0082,Central London,Croissant,Food,2.8,1.2,2.78,1.2,1.58
+ORD13035,2024-03-08,7,Friday,3,March,CUST0109,Central London,Blueberry Muffin,Food,2.5,1.1,2.39,1.1,1.29
+ORD12856,2024-03-08,9,Friday,3,March,CUST0046,Canary Wharf,Cappuccino,Hot Coffee,3.5,0.88,3.39,0.88,2.51
+ORD12890,2024-03-08,8,Friday,3,March,CUST0020,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.79,0.9,2.89
+ORD13060,2024-03-08,13,Friday,3,March,CUST0029,Central London,Granola Pot,Food,3.8,2.1,3.72,2.1,1.62
+ORD13000,2024-03-08,8,Friday,3,March,CUST0010,Canary Wharf,Iced Americano,Cold Drinks,3.2,0.5,3.08,0.5,2.58
+ORD12906,2024-03-08,8,Friday,3,March,CUST0030,Central London,Americano,Hot Coffee,2.8,0.45,2.75,0.45,2.3
+ORD13165,2024-03-09,9,Saturday,3,March,CUST0163,Canary Wharf,Americano,Hot Coffee,2.8,0.45,2.75,0.45,2.3
+ORD13222,2024-03-09,7,Saturday,3,March,CUST0053,Central London,Syrup,Add-ons,0.5,0.08,0.49,0.08,0.41
+ORD13263,2024-03-10,9,Sunday,3,March,CUST0151,Canary Wharf,Espresso,Hot Coffee,2.2,0.4,2.12,0.4,1.72
+ORD13255,2024-03-10,13,Sunday,3,March,CUST0116,Central London,Americano,Hot Coffee,2.8,0.45,2.74,0.45,2.29
+ORD13619,2024-03-11,7,Monday,3,March,CUST0005,Shoreditch,Matcha Latte,Specialty,4.8,2.3,4.78,2.3,2.48
+ORD13640,2024-03-11,7,Monday,3,March,CUST0040,Shoreditch,Oat Milk Upgrade,Add-ons,0.6,0.35,0.6,0.35,0.25
+ORD13527,2024-03-11,12,Monday,3,March,CUST0118,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.82,0.95,2.87
+ORD13600,2024-03-11,8,Monday,3,March,CUST0056,Central London,Banana Bread,Food,2.8,1.3,2.68,1.3,1.38
+ORD13469,2024-03-11,8,Monday,3,March,CUST0040,Canary Wharf,Americano,Hot Coffee,2.8,0.45,2.75,0.45,2.3
+ORD13387,2024-03-11,10,Monday,3,March,CUST0077,Canary Wharf,Cappuccino,Hot Coffee,3.5,0.88,3.47,0.88,2.59
+ORD13610,2024-03-11,9,Monday,3,March,CUST0057,Central London,Egg & Cheese Wrap,Food,5.2,3.1,5.19,3.1,2.09
+ORD13621,2024-03-11,10,Monday,3,March,CUST0119,Central London,Turmeric Latte,Specialty,4.5,2.2,4.29,2.2,2.09
+ORD13393,2024-03-11,12,Monday,3,March,CUST0058,Canary Wharf,Cappuccino,Hot Coffee,3.5,0.88,3.34,0.88,2.46
+ORD13986,2024-03-12,13,Tuesday,3,March,CUST0089,Shoreditch,Syrup,Add-ons,0.5,0.08,0.48,0.08,0.4
+ORD13887,2024-03-12,10,Tuesday,3,March,CUST0061,Central London,Croissant,Food,2.8,1.2,2.73,1.2,1.53
+ORD13825,2024-03-12,12,Tuesday,3,March,CUST0064,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.98,0.95,3.03
+ORD13931,2024-03-12,9,Tuesday,3,March,CUST0110,Canary Wharf,Banana Bread,Food,2.8,1.3,2.76,1.3,1.46
+ORD13800,2024-03-12,8,Tuesday,3,March,CUST0063,Central London,Espresso,Hot Coffee,2.2,0.4,2.14,0.4,1.74
+ORD14254,2024-03-13,9,Wednesday,3,March,CUST0128,Central London,Croissant,Food,2.8,1.2,2.77,1.2,1.57
+ORD14143,2024-03-13,7,Wednesday,3,March,CUST0132,Shoreditch,Americano,Hot Coffee,2.8,0.45,2.71,0.45,2.26
+ORD14282,2024-03-13,11,Wednesday,3,March,CUST0124,Central London,Avocado Toast,Food,6.5,3.8,6.48,3.8,2.68
+ORD14238,2024-03-13,9,Wednesday,3,March,CUST0053,Central London,Croissant,Food,2.8,1.2,2.75,1.2,1.55
+ORD14093,2024-03-13,10,Wednesday,3,March,CUST0098,Central London,Latte,Hot Coffee,3.8,0.9,3.78,0.9,2.88
+ORD14267,2024-03-13,7,Wednesday,3,March,CUST0116,Shoreditch,Blueberry Muffin,Food,2.5,1.1,2.44,1.1,1.34
+ORD14424,2024-03-14,9,Thursday,3,March,CUST0114,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.74,0.9,2.84
+ORD14361,2024-03-14,11,Thursday,3,March,CUST0131,Central London,Flat White,Hot Coffee,3.5,0.85,3.45,0.85,2.6
+ORD14649,2024-03-14,9,Thursday,3,March,CUST0100,Central London,Oat Milk Upgrade,Add-ons,0.6,0.35,0.57,0.35,0.22
+ORD14752,2024-03-15,9,Friday,3,March,CUST0079,Canary Wharf,Flat White,Hot Coffee,3.5,0.85,3.36,0.85,2.51
+ORD14774,2024-03-15,8,Friday,3,March,CUST0101,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.35,0.88,2.47
+ORD14915,2024-03-15,8,Friday,3,March,CUST0089,Canary Wharf,Iced Mocha,Cold Drinks,4.8,1.9,4.72,1.9,2.82
+ORD14938,2024-03-15,7,Friday,3,March,CUST0162,Shoreditch,Croissant,Food,2.8,1.2,2.72,1.2,1.52
+ORD14896,2024-03-15,7,Friday,3,March,CUST0098,Central London,Iced Americano,Cold Drinks,3.2,0.5,3.17,0.5,2.67
+ORD15041,2024-03-16,8,Saturday,3,March,CUST0142,Canary Wharf,Americano,Hot Coffee,2.8,0.45,2.78,0.45,2.33
+ORD15029,2024-03-16,9,Saturday,3,March,CUST0163,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.41,0.88,2.53
+ORD15154,2024-03-17,12,Sunday,3,March,CUST0101,Shoreditch,Iced Americano,Cold Drinks,3.2,0.5,3.05,0.5,2.55
+ORD15131,2024-03-17,11,Sunday,3,March,CUST0090,Central London,Espresso,Hot Coffee,2.2,0.4,2.12,0.4,1.72
+ORD15168,2024-03-17,8,Sunday,3,March,CUST0045,Canary Wharf,Blueberry Muffin,Food,2.5,1.1,2.47,1.1,1.37
+ORD15254,2024-03-18,10,Monday,3,March,CUST0045,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.41,0.88,2.53
+ORD15545,2024-03-18,11,Monday,3,March,CUST0067,Canary Wharf,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD15562,2024-03-18,8,Monday,3,March,CUST0151,Central London,Extra Shot,Add-ons,0.8,0.15,0.79,0.15,0.64
+ORD15224,2024-03-18,8,Monday,3,March,CUST0027,Shoreditch,Flat White,Hot Coffee,3.5,0.85,3.48,0.85,2.63
+ORD15296,2024-03-18,8,Monday,3,March,CUST0122,Central London,Latte,Hot Coffee,3.8,0.9,3.78,0.9,2.88
+ORD15535,2024-03-18,13,Monday,3,March,CUST0030,Shoreditch,Oat Milk Upgrade,Add-ons,0.6,0.35,0.6,0.35,0.25
+ORD15486,2024-03-18,12,Monday,3,March,CUST0135,Canary Wharf,Banana Bread,Food,2.8,1.3,2.77,1.3,1.47
+ORD15479,2024-03-18,8,Monday,3,March,CUST0116,Central London,Blueberry Muffin,Food,2.5,1.1,2.41,1.1,1.31
+ORD15317,2024-03-18,10,Monday,3,March,CUST0139,Canary Wharf,Americano,Hot Coffee,2.8,0.45,2.69,0.45,2.24
+ORD15820,2024-03-19,17,Tuesday,3,March,CUST0073,Canary Wharf,Frappuccino,Cold Drinks,5.2,2.1,5.02,2.1,2.92
+ORD15729,2024-03-19,11,Tuesday,3,March,CUST0148,Shoreditch,Espresso,Hot Coffee,2.2,0.4,2.19,0.4,1.79
+ORD15644,2024-03-19,7,Tuesday,3,March,CUST0121,Canary Wharf,Cappuccino,Hot Coffee,3.5,0.88,3.48,0.88,2.6
+ORD15791,2024-03-19,7,Tuesday,3,March,CUST0084,Canary Wharf,Iced Latte,Cold Drinks,4.0,0.95,3.91,0.95,2.96
+ORD15649,2024-03-19,10,Tuesday,3,March,CUST0177,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.34,0.88,2.46
+ORD15818,2024-03-19,10,Tuesday,3,March,CUST0101,Central London,Iced Americano,Cold Drinks,3.2,0.5,3.16,0.5,2.66
+ORD15964,2024-03-20,8,Wednesday,3,March,CUST0015,Shoreditch,Flat White,Hot Coffee,3.5,0.85,3.46,0.85,2.61
+ORD16146,2024-03-20,13,Wednesday,3,March,CUST0098,Central London,Iced Americano,Cold Drinks,3.2,0.5,3.09,0.5,2.59
+ORD16480,2024-03-21,9,Thursday,3,March,CUST0101,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.85,0.95,2.9
+ORD16463,2024-03-21,7,Thursday,3,March,CUST0161,Canary Wharf,Iced Latte,Cold Drinks,4.0,0.95,3.83,0.95,2.88
+ORD16368,2024-03-21,10,Thursday,3,March,CUST0033,Shoreditch,Latte,Hot Coffee,3.8,0.9,3.66,0.9,2.76
+ORD16337,2024-03-21,13,Thursday,3,March,CUST0090,Canary Wharf,Flat White,Hot Coffee,3.5,0.85,3.49,0.85,2.64
+ORD16302,2024-03-21,11,Thursday,3,March,CUST0152,Central London,Flat White,Hot Coffee,3.5,0.85,3.5,0.85,2.65
+ORD16626,2024-03-21,14,Thursday,3,March,CUST0085,Central London,Extra Shot,Add-ons,0.8,0.15,0.76,0.15,0.61
+ORD16940,2024-03-22,8,Friday,3,March,CUST0012,Canary Wharf,Extra Shot,Add-ons,0.8,0.15,0.77,0.15,0.62
+ORD16820,2024-03-22,15,Friday,3,March,CUST0165,Central London,Iced Americano,Cold Drinks,3.2,0.5,3.14,0.5,2.64
+ORD16808,2024-03-22,12,Friday,3,March,CUST0122,Canary Wharf,Iced Americano,Cold Drinks,3.2,0.5,3.15,0.5,2.65
+ORD16756,2024-03-22,16,Friday,3,March,CUST0143,Central London,Americano,Hot Coffee,2.8,0.45,2.78,0.45,2.33
+ORD16666,2024-03-22,17,Friday,3,March,CUST0097,Central London,Flat White,Hot Coffee,3.5,0.85,3.42,0.85,2.57
+ORD16978,2024-03-23,10,Saturday,3,March,CUST0093,Central London,Americano,Hot Coffee,2.8,0.45,2.78,0.45,2.33
+ORD17100,2024-03-24,15,Sunday,3,March,CUST0078,Canary Wharf,Iced Latte,Cold Drinks,4.0,0.95,3.82,0.95,2.87
+ORD17123,2024-03-24,8,Sunday,3,March,CUST0088,Canary Wharf,Banana Bread,Food,2.8,1.3,2.76,1.3,1.46
+ORD17305,2024-03-25,11,Monday,3,March,CUST0056,Shoreditch,Caramel Macchiato,Hot Coffee,4.5,1.75,4.28,1.75,2.53
+ORD17420,2024-03-25,9,Monday,3,March,CUST0051,Canary Wharf,Granola Pot,Food,3.8,2.1,3.63,2.1,1.53
+ORD17301,2024-03-25,9,Monday,3,March,CUST0155,Shoreditch,Caramel Macchiato,Hot Coffee,4.5,1.75,4.28,1.75,2.53
+ORD17451,2024-03-25,7,Monday,3,March,CUST0006,Central London,Extra Shot,Add-ons,0.8,0.15,0.79,0.15,0.64
+ORD17644,2024-03-26,12,Tuesday,3,March,CUST0070,Canary Wharf,Chai Latte,Hot Coffee,3.9,1.5,3.75,1.5,2.25
+ORD17789,2024-03-26,12,Tuesday,3,March,CUST0113,Canary Wharf,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD17672,2024-03-26,9,Tuesday,3,March,CUST0035,Canary Wharf,Iced Latte,Cold Drinks,4.0,0.95,3.98,0.95,3.03
+ORD17638,2024-03-26,9,Tuesday,3,March,CUST0065,Canary Wharf,Mocha,Hot Coffee,4.2,1.6,4.15,1.6,2.55
+ORD17622,2024-03-26,8,Tuesday,3,March,CUST0021,Canary Wharf,Espresso,Hot Coffee,2.2,0.4,2.2,0.4,1.8
+ORD17527,2024-03-26,7,Tuesday,3,March,CUST0100,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.41,0.88,2.53
+ORD17853,2024-03-26,8,Tuesday,3,March,CUST0086,Central London,Syrup,Add-ons,0.5,0.08,0.5,0.08,0.42
+ORD18082,2024-03-27,17,Wednesday,3,March,CUST0162,Central London,Blueberry Muffin,Food,2.5,1.1,2.38,1.1,1.28
+ORD18136,2024-03-27,10,Wednesday,3,March,CUST0175,Central London,Oat Milk Upgrade,Add-ons,0.6,0.35,0.6,0.35,0.25
+ORD17869,2024-03-27,11,Wednesday,3,March,CUST0139,Shoreditch,Flat White,Hot Coffee,3.5,0.85,3.33,0.85,2.48
+ORD18163,2024-03-27,8,Wednesday,3,March,CUST0131,Canary Wharf,Syrup,Add-ons,0.5,0.08,0.48,0.08,0.4
+ORD18293,2024-03-28,12,Thursday,3,March,CUST0023,Central London,Latte,Hot Coffee,3.8,0.9,3.75,0.9,2.85
+ORD18502,2024-03-28,7,Thursday,3,March,CUST0010,Shoreditch,Matcha Latte,Specialty,4.8,2.3,4.79,2.3,2.49
+ORD18537,2024-03-28,8,Thursday,3,March,CUST0144,Canary Wharf,Oat Milk Upgrade,Add-ons,0.6,0.35,0.57,0.35,0.22
+ORD18201,2024-03-28,7,Thursday,3,March,CUST0124,Canary Wharf,Flat White,Hot Coffee,3.5,0.85,3.41,0.85,2.56
+ORD18364,2024-03-28,11,Thursday,3,March,CUST0133,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.95,0.95,3.0
+ORD18713,2024-03-29,15,Friday,3,March,CUST0167,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.81,0.95,2.86
+ORD18788,2024-03-29,7,Friday,3,March,CUST0005,Shoreditch,Blueberry Muffin,Food,2.5,1.1,2.42,1.1,1.32
+ORD18584,2024-03-29,13,Friday,3,March,CUST0030,Central London,Flat White,Hot Coffee,3.5,0.85,3.34,0.85,2.49
+ORD18708,2024-03-29,12,Friday,3,March,CUST0133,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.91,0.95,2.96
+ORD18849,2024-03-29,12,Friday,3,March,CUST0057,Central London,Extra Shot,Add-ons,0.8,0.15,0.78,0.15,0.63
+ORD18691,2024-03-29,8,Friday,3,March,CUST0173,Canary Wharf,Mocha,Hot Coffee,4.2,1.6,4.01,1.6,2.41
+ORD18588,2024-03-29,10,Friday,3,March,CUST0050,Canary Wharf,Cappuccino,Hot Coffee,3.5,0.88,3.35,0.88,2.47
+ORD18570,2024-03-29,8,Friday,3,March,CUST0073,Canary Wharf,Flat White,Hot Coffee,3.5,0.85,3.41,0.85,2.56
+ORD18613,2024-03-29,9,Friday,3,March,CUST0154,Shoreditch,Cappuccino,Hot Coffee,3.5,0.88,3.47,0.88,2.59
+ORD18715,2024-03-29,8,Friday,3,March,CUST0002,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.88,0.95,2.93
+ORD18976,2024-03-30,9,Saturday,3,March,CUST0098,Central London,Extra Shot,Add-ons,0.8,0.15,0.77,0.15,0.62
+ORD19022,2024-03-31,13,Sunday,3,March,CUST0014,Central London,Americano,Hot Coffee,2.8,0.45,2.72,0.45,2.27
+ORD19173,2024-04-01,10,Monday,4,April,CUST0124,Central London,Latte,Hot Coffee,3.8,0.9,3.78,0.9,2.88
+ORD19152,2024-04-01,8,Monday,4,April,CUST0011,Shoreditch,Cappuccino,Hot Coffee,3.5,0.88,3.43,0.88,2.55
+ORD19249,2024-04-01,10,Monday,4,April,CUST0132,Canary Wharf,Espresso,Hot Coffee,2.2,0.4,2.14,0.4,1.74
+ORD19448,2024-04-01,16,Monday,4,April,CUST0130,Shoreditch,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD19144,2024-04-01,7,Monday,4,April,CUST0109,Canary Wharf,Cappuccino,Hot Coffee,3.5,0.88,3.42,0.88,2.54
+ORD19342,2024-04-01,8,Monday,4,April,CUST0179,Shoreditch,Croissant,Food,2.8,1.2,2.67,1.2,1.47
+ORD19416,2024-04-01,10,Monday,4,April,CUST0074,Central London,Turmeric Latte,Specialty,4.5,2.2,4.3,2.2,2.1
+ORD19652,2024-04-02,12,Tuesday,4,April,CUST0044,Central London,Mocha,Hot Coffee,4.2,1.6,4.18,1.6,2.58
+ORD19573,2024-04-02,8,Tuesday,4,April,CUST0153,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.75,0.9,2.85
+ORD19804,2024-04-02,8,Tuesday,4,April,CUST0004,Canary Wharf,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD20210,2024-04-03,10,Wednesday,4,April,CUST0004,Central London,Extra Shot,Add-ons,0.8,0.15,0.78,0.15,0.63
+ORD20037,2024-04-03,7,Wednesday,4,April,CUST0139,Canary Wharf,Chai Latte,Hot Coffee,3.9,1.5,3.85,1.5,2.35
+ORD19965,2024-04-03,10,Wednesday,4,April,CUST0163,Central London,Latte,Hot Coffee,3.8,0.9,3.79,0.9,2.89
+ORD19967,2024-04-03,9,Wednesday,4,April,CUST0086,Central London,Latte,Hot Coffee,3.8,0.9,3.67,0.9,2.77
+ORD20181,2024-04-03,10,Wednesday,4,April,CUST0166,Canary Wharf,Oat Milk Upgrade,Add-ons,0.6,0.35,0.57,0.35,0.22
+ORD19933,2024-04-03,12,Wednesday,4,April,CUST0100,Shoreditch,Cappuccino,Hot Coffee,3.5,0.88,3.49,0.88,2.61
+ORD20090,2024-04-03,11,Wednesday,4,April,CUST0145,Canary Wharf,Iced Mocha,Cold Drinks,4.8,1.9,4.56,1.9,2.66
+ORD20409,2024-04-04,10,Thursday,4,April,CUST0008,Shoreditch,Iced Latte,Cold Drinks,4.0,0.95,3.83,0.95,2.88
+ORD20424,2024-04-04,7,Thursday,4,April,CUST0035,Shoreditch,Iced Latte,Cold Drinks,4.0,0.95,3.99,0.95,3.04
+ORD20415,2024-04-04,8,Thursday,4,April,CUST0045,Shoreditch,Iced Latte,Cold Drinks,4.0,0.95,3.95,0.95,3.0
+ORD20364,2024-04-04,16,Thursday,4,April,CUST0056,Canary Wharf,Espresso,Hot Coffee,2.2,0.4,2.15,0.4,1.75
+ORD20543,2024-04-04,10,Thursday,4,April,CUST0148,Central London,Oat Milk Upgrade,Add-ons,0.6,0.35,0.6,0.35,0.25
+ORD20765,2024-04-05,10,Friday,4,April,CUST0020,Central London,Croissant,Food,2.8,1.2,2.7,1.2,1.5
+ORD20663,2024-04-05,8,Friday,4,April,CUST0178,Shoreditch,Latte,Hot Coffee,3.8,0.9,3.64,0.9,2.74
+ORD20686,2024-04-05,9,Friday,4,April,CUST0161,Central London,Espresso,Hot Coffee,2.2,0.4,2.17,0.4,1.77
+ORD20849,2024-04-06,8,Saturday,4,April,CUST0159,Shoreditch,Flat White,Hot Coffee,3.5,0.85,3.43,0.85,2.58
+ORD20846,2024-04-06,7,Saturday,4,April,CUST0094,Shoreditch,Flat White,Hot Coffee,3.5,0.85,3.38,0.85,2.53
+ORD20981,2024-04-07,8,Sunday,4,April,CUST0026,Canary Wharf,Iced Latte,Cold Drinks,4.0,0.95,3.88,0.95,2.93
+ORD21000,2024-04-07,9,Sunday,4,April,CUST0102,Central London,Banana Bread,Food,2.8,1.3,2.77,1.3,1.47
+ORD21181,2024-04-08,7,Monday,4,April,CUST0022,Central London,Espresso,Hot Coffee,2.2,0.4,2.16,0.4,1.76
+ORD21170,2024-04-08,13,Monday,4,April,CUST0093,Central London,Espresso,Hot Coffee,2.2,0.4,2.12,0.4,1.72
+ORD21212,2024-04-08,7,Monday,4,April,CUST0161,Central London,Iced Americano,Cold Drinks,3.2,0.5,3.09,0.5,2.59
+ORD21164,2024-04-08,8,Monday,4,April,CUST0040,Shoreditch,Espresso,Hot Coffee,2.2,0.4,2.17,0.4,1.77
+ORD21340,2024-04-08,7,Monday,4,April,CUST0075,Canary Wharf,Extra Shot,Add-ons,0.8,0.15,0.8,0.15,0.65
+ORD21294,2024-04-08,8,Monday,4,April,CUST0076,Canary Wharf,Matcha Latte,Specialty,4.8,2.3,4.66,2.3,2.36
+ORD21112,2024-04-08,7,Monday,4,April,CUST0072,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.73,0.9,2.83
+ORD21068,2024-04-08,9,Monday,4,April,CUST0172,Shoreditch,Cappuccino,Hot Coffee,3.5,0.88,3.46,0.88,2.58
+ORD21127,2024-04-08,9,Monday,4,April,CUST0009,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.74,0.9,2.84
+ORD21573,2024-04-09,17,Tuesday,4,April,CUST0165,Central London,Iced Americano,Cold Drinks,3.2,0.5,3.14,0.5,2.64
+ORD21632,2024-04-09,8,Tuesday,4,April,CUST0047,Canary Wharf,Blueberry Muffin,Food,2.5,1.1,2.49,1.1,1.39
+ORD21602,2024-04-09,7,Tuesday,4,April,CUST0068,Central London,Croissant,Food,2.8,1.2,2.69,1.2,1.49
+ORD21686,2024-04-09,12,Tuesday,4,April,CUST0009,Central London,Extra Shot,Add-ons,0.8,0.15,0.78,0.15,0.63
+ORD21475,2024-04-09,9,Tuesday,4,April,CUST0102,Central London,Americano,Hot Coffee,2.8,0.45,2.68,0.45,2.23
+ORD21458,2024-04-09,8,Tuesday,4,April,CUST0004,Shoreditch,Americano,Hot Coffee,2.8,0.45,2.68,0.45,2.23
+ORD21749,2024-04-10,8,Wednesday,4,April,CUST0001,Canary Wharf,Cappuccino,Hot Coffee,3.5,0.88,3.4,0.88,2.52
+ORD22006,2024-04-10,15,Wednesday,4,April,CUST0118,Canary Wharf,Extra Shot,Add-ons,0.8,0.15,0.79,0.15,0.64
+ORD21738,2024-04-10,12,Wednesday,4,April,CUST0039,Canary Wharf,Flat White,Hot Coffee,3.5,0.85,3.34,0.85,2.49
+ORD21972,2024-04-10,11,Wednesday,4,April,CUST0096,Canary Wharf,Matcha Latte,Specialty,4.8,2.3,4.68,2.3,2.38
+ORD21727,2024-04-10,12,Wednesday,4,April,CUST0065,Shoreditch,Flat White,Hot Coffee,3.5,0.85,3.45,0.85,2.6
+ORD22010,2024-04-10,9,Wednesday,4,April,CUST0085,Shoreditch,Extra Shot,Add-ons,0.8,0.15,0.77,0.15,0.62
+ORD21797,2024-04-10,11,Wednesday,4,April,CUST0136,Canary Wharf,Americano,Hot Coffee,2.8,0.45,2.74,0.45,2.29
+ORD22368,2024-04-11,11,Thursday,4,April,CUST0064,Shoreditch,Syrup,Add-ons,0.5,0.08,0.48,0.08,0.4
+ORD22334,2024-04-11,13,Thursday,4,April,CUST0178,Canary Wharf,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD22289,2024-04-11,8,Thursday,4,April,CUST0023,Canary Wharf,Blueberry Muffin,Food,2.5,1.1,2.5,1.1,1.4
+ORD22362,2024-04-11,12,Thursday,4,April,CUST0031,Central London,Extra Shot,Add-ons,0.8,0.15,0.77,0.15,0.62
+ORD22374,2024-04-11,8,Thursday,4,April,CUST0043,Shoreditch,Syrup,Add-ons,0.5,0.08,0.5,0.08,0.42
+ORD22429,2024-04-12,8,Friday,4,April,CUST0022,Central London,Latte,Hot Coffee,3.8,0.9,3.72,0.9,2.82
+ORD22397,2024-04-12,13,Friday,4,April,CUST0019,Canary Wharf,Cappuccino,Hot Coffee,3.5,0.88,3.35,0.88,2.47
+ORD22615,2024-04-12,11,Friday,4,April,CUST0052,Canary Wharf,Egg & Cheese Wrap,Food,5.2,3.1,5.13,3.1,2.03
+ORD22543,2024-04-12,8,Friday,4,April,CUST0065,Canary Wharf,Frappuccino,Cold Drinks,5.2,2.1,5.06,2.1,2.96
+ORD22632,2024-04-12,10,Friday,4,April,CUST0169,Central London,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD22445,2024-04-12,9,Friday,4,April,CUST0027,Shoreditch,Americano,Hot Coffee,2.8,0.45,2.73,0.45,2.28
+ORD22811,2024-04-14,12,Sunday,4,April,CUST0137,Shoreditch,Cappuccino,Hot Coffee,3.5,0.88,3.46,0.88,2.58
+ORD22846,2024-04-14,12,Sunday,4,April,CUST0164,Canary Wharf,Iced Latte,Cold Drinks,4.0,0.95,3.99,0.95,3.04
+ORD22835,2024-04-14,17,Sunday,4,April,CUST0029,Central London,Espresso,Hot Coffee,2.2,0.4,2.14,0.4,1.74
+ORD23034,2024-04-15,10,Monday,4,April,CUST0067,Central London,Caramel Macchiato,Hot Coffee,4.5,1.75,4.32,1.75,2.57
+ORD23189,2024-04-15,8,Monday,4,April,CUST0051,Canary Wharf,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD23124,2024-04-15,13,Monday,4,April,CUST0039,Shoreditch,Blueberry Muffin,Food,2.5,1.1,2.49,1.1,1.39
+ORD23221,2024-04-15,11,Monday,4,April,CUST0066,Central London,Extra Shot,Add-ons,0.8,0.15,0.77,0.15,0.62
+ORD22921,2024-04-15,12,Monday,4,April,CUST0106,Shoreditch,Flat White,Hot Coffee,3.5,0.85,3.49,0.85,2.64
+ORD22908,2024-04-15,17,Monday,4,April,CUST0093,Central London,Flat White,Hot Coffee,3.5,0.85,3.46,0.85,2.61
+ORD23374,2024-04-16,7,Tuesday,4,April,CUST0124,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.95,0.95,3.0
+ORD23262,2024-04-16,11,Tuesday,4,April,CUST0066,Shoreditch,Flat White,Hot Coffee,3.5,0.85,3.41,0.85,2.56
+ORD23459,2024-04-16,11,Tuesday,4,April,CUST0123,Central London,Croissant,Food,2.8,1.2,2.67,1.2,1.47
+ORD23308,2024-04-16,7,Tuesday,4,April,CUST0016,Central London,Latte,Hot Coffee,3.8,0.9,3.79,0.9,2.89
+ORD23256,2024-04-16,16,Tuesday,4,April,CUST0009,Canary Wharf,Flat White,Hot Coffee,3.5,0.85,3.36,0.85,2.51
+ORD23367,2024-04-16,13,Tuesday,4,April,CUST0092,Canary Wharf,Caramel Macchiato,Hot Coffee,4.5,1.75,4.49,1.75,2.74
+ORD23306,2024-04-16,10,Tuesday,4,April,CUST0146,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.77,0.9,2.87
+ORD23273,2024-04-16,9,Tuesday,4,April,CUST0122,Central London,Flat White,Hot Coffee,3.5,0.85,3.46,0.85,2.61
+ORD23569,2024-04-17,8,Wednesday,4,April,CUST0035,Central London,Flat White,Hot Coffee,3.5,0.85,3.44,0.85,2.59
+ORD23868,2024-04-17,12,Wednesday,4,April,CUST0034,Central London,Granola Pot,Food,3.8,2.1,3.79,2.1,1.69
+ORD23675,2024-04-17,9,Wednesday,4,April,CUST0002,Shoreditch,Americano,Hot Coffee,2.8,0.45,2.71,0.45,2.26
+ORD23705,2024-04-17,7,Wednesday,4,April,CUST0144,Shoreditch,Espresso,Hot Coffee,2.2,0.4,2.18,0.4,1.78
+ORD23920,2024-04-17,10,Wednesday,4,April,CUST0119,Canary Wharf,Extra Shot,Add-ons,0.8,0.15,0.79,0.15,0.64
+ORD23731,2024-04-17,11,Wednesday,4,April,CUST0092,Canary Wharf,Chai Latte,Hot Coffee,3.9,1.5,3.77,1.5,2.27
+ORD23824,2024-04-17,13,Wednesday,4,April,CUST0101,Canary Wharf,Croissant,Food,2.8,1.2,2.79,1.2,1.59
+ORD23753,2024-04-17,12,Wednesday,4,April,CUST0024,Canary Wharf,Iced Latte,Cold Drinks,4.0,0.95,3.93,0.95,2.98
+ORD23609,2024-04-17,7,Wednesday,4,April,CUST0023,Canary Wharf,Cappuccino,Hot Coffee,3.5,0.88,3.37,0.88,2.49
+ORD24126,2024-04-18,13,Thursday,4,April,CUST0179,Canary Wharf,Iced Latte,Cold Drinks,4.0,0.95,3.87,0.95,2.92
+ORD24062,2024-04-18,8,Thursday,4,April,CUST0132,Central London,Americano,Hot Coffee,2.8,0.45,2.69,0.45,2.24
+ORD24590,2024-04-19,9,Friday,4,April,CUST0100,Canary Wharf,Extra Shot,Add-ons,0.8,0.15,0.78,0.15,0.63
+ORD24529,2024-04-19,13,Friday,4,April,CUST0176,Central London,Egg & Cheese Wrap,Food,5.2,3.1,4.96,3.1,1.86
+ORD24607,2024-04-19,8,Friday,4,April,CUST0111,Central London,Syrup,Add-ons,0.5,0.08,0.5,0.08,0.42
+ORD24339,2024-04-19,8,Friday,4,April,CUST0114,Central London,Latte,Hot Coffee,3.8,0.9,3.63,0.9,2.73
+ORD24343,2024-04-19,15,Friday,4,April,CUST0076,Central London,Latte,Hot Coffee,3.8,0.9,3.62,0.9,2.72
+ORD24531,2024-04-19,9,Friday,4,April,CUST0126,Central London,Matcha Latte,Specialty,4.8,2.3,4.74,2.3,2.44
+ORD24606,2024-04-19,11,Friday,4,April,CUST0175,Central London,Syrup,Add-ons,0.5,0.08,0.48,0.08,0.4
+ORD24351,2024-04-19,17,Friday,4,April,CUST0044,Shoreditch,Latte,Hot Coffee,3.8,0.9,3.74,0.9,2.84
+ORD24708,2024-04-21,7,Sunday,4,April,CUST0106,Shoreditch,Flat White,Hot Coffee,3.5,0.85,3.42,0.85,2.57
+ORD24721,2024-04-21,10,Sunday,4,April,CUST0039,Canary Wharf,Cappuccino,Hot Coffee,3.5,0.88,3.45,0.88,2.57
+ORD24785,2024-04-22,13,Monday,4,April,CUST0038,Canary Wharf,Flat White,Hot Coffee,3.5,0.85,3.39,0.85,2.54
+ORD24967,2024-04-22,9,Monday,4,April,CUST0069,Central London,Iced Americano,Cold Drinks,3.2,0.5,3.19,0.5,2.69
+ORD25382,2024-04-23,10,Tuesday,4,April,CUST0076,Shoreditch,Granola Pot,Food,3.8,2.1,3.77,2.1,1.67
+ORD25429,2024-04-23,7,Tuesday,4,April,CUST0051,Canary Wharf,Oat Milk Upgrade,Add-ons,0.6,0.35,0.58,0.35,0.23
+ORD25141,2024-04-23,7,Tuesday,4,April,CUST0126,Central London,Flat White,Hot Coffee,3.5,0.85,3.44,0.85,2.59
+ORD25213,2024-04-23,9,Tuesday,4,April,CUST0002,Canary Wharf,Americano,Hot Coffee,2.8,0.45,2.68,0.45,2.23
+ORD25447,2024-04-23,13,Tuesday,4,April,CUST0029,Central London,Extra Shot,Add-ons,0.8,0.15,0.8,0.15,0.65
+ORD25410,2024-04-23,12,Tuesday,4,April,CUST0008,Canary Wharf,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD25155,2024-04-23,15,Tuesday,4,April,CUST0138,Shoreditch,Flat White,Hot Coffee,3.5,0.85,3.33,0.85,2.48
+ORD25196,2024-04-23,8,Tuesday,4,April,CUST0001,Central London,Latte,Hot Coffee,3.8,0.9,3.61,0.9,2.71
+ORD25159,2024-04-23,9,Tuesday,4,April,CUST0119,Canary Wharf,Flat White,Hot Coffee,3.5,0.85,3.39,0.85,2.54
+ORD25481,2024-04-23,9,Tuesday,4,April,CUST0019,Central London,Syrup,Add-ons,0.5,0.08,0.48,0.08,0.4
+ORD25697,2024-04-24,12,Wednesday,4,April,CUST0107,Central London,Iced Americano,Cold Drinks,3.2,0.5,3.18,0.5,2.68
+ORD25799,2024-04-24,12,Wednesday,4,April,CUST0112,Central London,Oat Milk Upgrade,Add-ons,0.6,0.35,0.58,0.35,0.23
+ORD25828,2024-04-24,12,Wednesday,4,April,CUST0077,Shoreditch,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD25665,2024-04-24,9,Wednesday,4,April,CUST0031,Canary Wharf,Iced Latte,Cold Drinks,4.0,0.95,3.89,0.95,2.94
+ORD25566,2024-04-24,10,Wednesday,4,April,CUST0175,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.47,0.88,2.59
+ORD25511,2024-04-24,10,Wednesday,4,April,CUST0084,Central London,Flat White,Hot Coffee,3.5,0.85,3.41,0.85,2.56
+ORD25528,2024-04-24,11,Wednesday,4,April,CUST0083,Canary Wharf,Flat White,Hot Coffee,3.5,0.85,3.34,0.85,2.49
+ORD25542,2024-04-24,8,Wednesday,4,April,CUST0120,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.49,0.88,2.61
+ORD25969,2024-04-25,8,Thursday,4,April,CUST0106,Canary Wharf,Espresso,Hot Coffee,2.2,0.4,2.16,0.4,1.76
+ORD25954,2024-04-25,9,Thursday,4,April,CUST0077,Central London,Americano,Hot Coffee,2.8,0.45,2.71,0.45,2.26
+ORD25910,2024-04-25,9,Thursday,4,April,CUST0177,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.66,0.9,2.76
+ORD25948,2024-04-25,9,Thursday,4,April,CUST0032,Shoreditch,Americano,Hot Coffee,2.8,0.45,2.73,0.45,2.28
+ORD25922,2024-04-25,8,Thursday,4,April,CUST0156,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.69,0.9,2.79
+ORD25888,2024-04-25,9,Thursday,4,April,CUST0133,Canary Wharf,Cappuccino,Hot Coffee,3.5,0.88,3.38,0.88,2.5
+ORD26007,2024-04-25,9,Thursday,4,April,CUST0144,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.97,0.95,3.02
+ORD26082,2024-04-25,17,Thursday,4,April,CUST0061,Central London,Blueberry Muffin,Food,2.5,1.1,2.48,1.1,1.38
+ORD26513,2024-04-26,9,Friday,4,April,CUST0031,Shoreditch,Oat Milk Upgrade,Add-ons,0.6,0.35,0.6,0.35,0.25
+ORD26210,2024-04-26,9,Friday,4,April,CUST0165,Central London,Flat White,Hot Coffee,3.5,0.85,3.37,0.85,2.52
+ORD26466,2024-04-26,8,Friday,4,April,CUST0008,Canary Wharf,Granola Pot,Food,3.8,2.1,3.8,2.1,1.7
+ORD26231,2024-04-26,10,Friday,4,April,CUST0038,Shoreditch,Flat White,Hot Coffee,3.5,0.85,3.43,0.85,2.58
+ORD26324,2024-04-26,8,Friday,4,April,CUST0105,Canary Wharf,Espresso,Hot Coffee,2.2,0.4,2.12,0.4,1.72
+ORD26630,2024-04-27,10,Saturday,4,April,CUST0013,Shoreditch,Syrup,Add-ons,0.5,0.08,0.48,0.08,0.4
+ORD26620,2024-04-27,10,Saturday,4,April,CUST0085,Central London,Egg & Cheese Wrap,Food,5.2,3.1,5.14,3.1,2.04
+ORD26690,2024-04-28,11,Sunday,4,April,CUST0121,Central London,Iced Americano,Cold Drinks,3.2,0.5,3.11,0.5,2.61
+ORD26725,2024-04-28,8,Sunday,4,April,CUST0144,Shoreditch,Oat Milk Upgrade,Add-ons,0.6,0.35,0.6,0.35,0.25
+ORD26643,2024-04-28,17,Sunday,4,April,CUST0106,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.43,0.88,2.55
+ORD26687,2024-04-28,7,Sunday,4,April,CUST0065,Canary Wharf,Iced Americano,Cold Drinks,3.2,0.5,3.13,0.5,2.63
+ORD26974,2024-04-29,7,Monday,4,April,CUST0052,Shoreditch,Avocado Toast,Food,6.5,3.8,6.24,3.8,2.44
+ORD26884,2024-04-29,13,Monday,4,April,CUST0111,Central London,Iced Americano,Cold Drinks,3.2,0.5,3.19,0.5,2.69
+ORD26997,2024-04-29,15,Monday,4,April,CUST0061,Shoreditch,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD27053,2024-04-30,7,Tuesday,4,April,CUST0116,Canary Wharf,Flat White,Hot Coffee,3.5,0.85,3.38,0.85,2.53
+ORD27344,2024-04-30,7,Tuesday,4,April,CUST0052,Canary Wharf,Oat Milk Upgrade,Add-ons,0.6,0.35,0.6,0.35,0.25
+ORD27126,2024-04-30,8,Tuesday,4,April,CUST0038,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.8,0.9,2.9
+ORD27120,2024-04-30,12,Tuesday,4,April,CUST0131,Central London,Latte,Hot Coffee,3.8,0.9,3.8,0.9,2.9
+ORD27267,2024-04-30,7,Tuesday,4,April,CUST0117,Shoreditch,Croissant,Food,2.8,1.2,2.67,1.2,1.47
+ORD27079,2024-04-30,12,Tuesday,4,April,CUST0107,Canary Wharf,Cappuccino,Hot Coffee,3.5,0.88,3.47,0.88,2.59
+ORD27258,2024-04-30,12,Tuesday,4,April,CUST0145,Central London,Croissant,Food,2.8,1.2,2.71,1.2,1.51
+ORD27276,2024-04-30,9,Tuesday,4,April,CUST0156,Central London,Croissant,Food,2.8,1.2,2.79,1.2,1.59
+ORD27387,2024-05-01,12,Wednesday,5,May,CUST0029,Central London,Flat White,Hot Coffee,3.5,0.85,3.35,0.85,2.5
+ORD27537,2024-05-01,9,Wednesday,5,May,CUST0146,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.9,0.95,2.95
+ORD27464,2024-05-01,11,Wednesday,5,May,CUST0113,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.75,0.9,2.85
+ORD27647,2024-05-01,7,Wednesday,5,May,CUST0057,Canary Wharf,Avocado Toast,Food,6.5,3.8,6.48,3.8,2.68
+ORD27706,2024-05-01,7,Wednesday,5,May,CUST0129,Central London,Extra Shot,Add-ons,0.8,0.15,0.8,0.15,0.65
+ORD27486,2024-05-01,11,Wednesday,5,May,CUST0078,Central London,Americano,Hot Coffee,2.8,0.45,2.79,0.45,2.34
+ORD27774,2024-05-02,8,Thursday,5,May,CUST0068,Shoreditch,Flat White,Hot Coffee,3.5,0.85,3.34,0.85,2.49
+ORD27827,2024-05-02,11,Thursday,5,May,CUST0051,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.64,0.9,2.74
+ORD27818,2024-05-02,12,Thursday,5,May,CUST0059,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.4,0.88,2.52
+ORD28070,2024-05-02,7,Thursday,5,May,CUST0085,Canary Wharf,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD27792,2024-05-02,10,Thursday,5,May,CUST0130,Central London,Flat White,Hot Coffee,3.5,0.85,3.4,0.85,2.55
+ORD28329,2024-05-03,7,Friday,5,May,CUST0015,Canary Wharf,Iced Americano,Cold Drinks,3.2,0.5,3.14,0.5,2.64
+ORD28373,2024-05-03,10,Friday,5,May,CUST0037,Central London,Croissant,Food,2.8,1.2,2.68,1.2,1.48
+ORD28148,2024-05-03,10,Friday,5,May,CUST0091,Central London,Flat White,Hot Coffee,3.5,0.85,3.43,0.85,2.58
+ORD28352,2024-05-03,16,Friday,5,May,CUST0161,Canary Wharf,Smoothie,Cold Drinks,4.5,2.2,4.48,2.2,2.28
+ORD28451,2024-05-03,8,Friday,5,May,CUST0001,Canary Wharf,Oat Milk Upgrade,Add-ons,0.6,0.35,0.6,0.35,0.25
+ORD28570,2024-05-04,7,Saturday,5,May,CUST0124,Central London,Syrup,Add-ons,0.5,0.08,0.48,0.08,0.4
+ORD28507,2024-05-04,10,Saturday,5,May,CUST0020,Canary Wharf,Americano,Hot Coffee,2.8,0.45,2.67,0.45,2.22
+ORD28529,2024-05-04,8,Saturday,5,May,CUST0174,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.83,0.95,2.88
+ORD28616,2024-05-05,11,Sunday,5,May,CUST0106,Central London,Espresso,Hot Coffee,2.2,0.4,2.15,0.4,1.75
+ORD28695,2024-05-06,10,Monday,5,May,CUST0036,Shoreditch,Cappuccino,Hot Coffee,3.5,0.88,3.5,0.88,2.62
+ORD28758,2024-05-06,10,Monday,5,May,CUST0067,Central London,Latte,Hot Coffee,3.8,0.9,3.66,0.9,2.76
+ORD28965,2024-05-06,10,Monday,5,May,CUST0116,Shoreditch,Oat Milk Upgrade,Add-ons,0.6,0.35,0.6,0.35,0.25
+ORD28914,2024-05-06,8,Monday,5,May,CUST0163,Central London,Croissant,Food,2.8,1.2,2.78,1.2,1.58
+ORD28896,2024-05-06,17,Monday,5,May,CUST0142,Central London,Croissant,Food,2.8,1.2,2.78,1.2,1.58
+ORD28803,2024-05-06,11,Monday,5,May,CUST0109,Shoreditch,Espresso,Hot Coffee,2.2,0.4,2.16,0.4,1.76
+ORD29097,2024-05-07,8,Tuesday,5,May,CUST0011,Canary Wharf,Americano,Hot Coffee,2.8,0.45,2.71,0.45,2.26
+ORD29171,2024-05-07,9,Tuesday,5,May,CUST0074,Canary Wharf,Iced Latte,Cold Drinks,4.0,0.95,3.89,0.95,2.94
+ORD29047,2024-05-07,12,Tuesday,5,May,CUST0073,Central London,Flat White,Hot Coffee,3.5,0.85,3.49,0.85,2.64
+ORD29211,2024-05-07,12,Tuesday,5,May,CUST0131,Central London,Croissant,Food,2.8,1.2,2.79,1.2,1.59
+ORD29065,2024-05-07,7,Tuesday,5,May,CUST0147,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.43,0.88,2.55
+ORD29303,2024-05-07,9,Tuesday,5,May,CUST0148,Central London,Extra Shot,Add-ons,0.8,0.15,0.76,0.15,0.61
+ORD29166,2024-05-07,7,Tuesday,5,May,CUST0072,Canary Wharf,Iced Latte,Cold Drinks,4.0,0.95,3.9,0.95,2.95
+ORD29078,2024-05-07,7,Tuesday,5,May,CUST0031,Central London,Latte,Hot Coffee,3.8,0.9,3.64,0.9,2.74
+ORD29272,2024-05-07,17,Tuesday,5,May,CUST0136,Canary Wharf,Oat Milk Upgrade,Add-ons,0.6,0.35,0.58,0.35,0.23
+ORD29023,2024-05-07,9,Tuesday,5,May,CUST0115,Central London,Flat White,Hot Coffee,3.5,0.85,3.42,0.85,2.57
+ORD29591,2024-05-08,13,Wednesday,5,May,CUST0089,Canary Wharf,Croissant,Food,2.8,1.2,2.7,1.2,1.5
+ORD29382,2024-05-08,13,Wednesday,5,May,CUST0036,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.42,0.88,2.54
+ORD29399,2024-05-08,15,Wednesday,5,May,CUST0116,Central London,Latte,Hot Coffee,3.8,0.9,3.64,0.9,2.74
+ORD29495,2024-05-08,10,Wednesday,5,May,CUST0015,Canary Wharf,Caramel Macchiato,Hot Coffee,4.5,1.75,4.32,1.75,2.57
+ORD29500,2024-05-08,8,Wednesday,5,May,CUST0089,Canary Wharf,Chai Latte,Hot Coffee,3.9,1.5,3.78,1.5,2.28
+ORD29531,2024-05-08,16,Wednesday,5,May,CUST0007,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.87,0.95,2.92
+ORD29861,2024-05-09,11,Thursday,5,May,CUST0151,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.89,0.95,2.94
+ORD29801,2024-05-09,10,Thursday,5,May,CUST0101,Central London,Americano,Hot Coffee,2.8,0.45,2.8,0.45,2.35
+ORD29988,2024-05-09,8,Thursday,5,May,CUST0131,Canary Wharf,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD29763,2024-05-09,8,Thursday,5,May,CUST0029,Central London,Flat White,Hot Coffee,3.5,0.85,3.34,0.85,2.49
+ORD29866,2024-05-09,13,Thursday,5,May,CUST0032,Canary Wharf,Iced Latte,Cold Drinks,4.0,0.95,3.88,0.95,2.93
+ORD29977,2024-05-09,13,Thursday,5,May,CUST0062,Central London,Turmeric Latte,Specialty,4.5,2.2,4.46,2.2,2.26
+ORD30127,2024-05-10,8,Friday,5,May,CUST0135,Central London,Caramel Macchiato,Hot Coffee,4.5,1.75,4.46,1.75,2.71
+ORD30302,2024-05-10,8,Friday,5,May,CUST0122,Shoreditch,Extra Shot,Add-ons,0.8,0.15,0.78,0.15,0.63
+ORD30221,2024-05-10,9,Friday,5,May,CUST0013,Canary Wharf,Croissant,Food,2.8,1.2,2.77,1.2,1.57
+ORD30176,2024-05-10,12,Friday,5,May,CUST0128,Central London,Iced Americano,Cold Drinks,3.2,0.5,3.08,0.5,2.58
+ORD30284,2024-05-10,8,Friday,5,May,CUST0039,Canary Wharf,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD30035,2024-05-10,7,Friday,5,May,CUST0162,Central London,Flat White,Hot Coffee,3.5,0.85,3.39,0.85,2.54
+ORD30247,2024-05-10,7,Friday,5,May,CUST0103,Central London,Avocado Toast,Food,6.5,3.8,6.28,3.8,2.48
+ORD30419,2024-05-11,8,Saturday,5,May,CUST0009,Canary Wharf,Extra Shot,Add-ons,0.8,0.15,0.77,0.15,0.62
+ORD30417,2024-05-11,8,Saturday,5,May,CUST0104,Shoreditch,Extra Shot,Add-ons,0.8,0.15,0.79,0.15,0.64
+ORD30490,2024-05-12,7,Sunday,5,May,CUST0156,Central London,Iced Mocha,Cold Drinks,4.8,1.9,4.64,1.9,2.74
+ORD30528,2024-05-13,8,Monday,5,May,CUST0058,Shoreditch,Flat White,Hot Coffee,3.5,0.85,3.37,0.85,2.52
+ORD30828,2024-05-13,8,Monday,5,May,CUST0165,Canary Wharf,Granola Pot,Food,3.8,2.1,3.74,2.1,1.64
+ORD30862,2024-05-13,12,Monday,5,May,CUST0077,Central London,Oat Milk Upgrade,Add-ons,0.6,0.35,0.58,0.35,0.23
+ORD30674,2024-05-13,8,Monday,5,May,CUST0115,Central London,Espresso,Hot Coffee,2.2,0.4,2.17,0.4,1.77
+ORD30887,2024-05-13,11,Monday,5,May,CUST0037,Central London,Extra Shot,Add-ons,0.8,0.15,0.8,0.15,0.65
+ORD30578,2024-05-13,14,Monday,5,May,CUST0151,Canary Wharf,Cappuccino,Hot Coffee,3.5,0.88,3.43,0.88,2.55
+ORD31081,2024-05-14,9,Tuesday,5,May,CUST0168,Canary Wharf,Iced Mocha,Cold Drinks,4.8,1.9,4.66,1.9,2.76
+ORD31162,2024-05-14,11,Tuesday,5,May,CUST0066,Shoreditch,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD30916,2024-05-14,12,Tuesday,5,May,CUST0034,Central London,Flat White,Hot Coffee,3.5,0.85,3.33,0.85,2.48
+ORD31082,2024-05-14,7,Tuesday,5,May,CUST0025,Canary Wharf,Iced Mocha,Cold Drinks,4.8,1.9,4.65,1.9,2.75
+ORD31187,2024-05-14,9,Tuesday,5,May,CUST0177,Canary Wharf,Extra Shot,Add-ons,0.8,0.15,0.8,0.15,0.65
+ORD31144,2024-05-14,7,Tuesday,5,May,CUST0148,Shoreditch,Oat Milk Upgrade,Add-ons,0.6,0.35,0.58,0.35,0.23
+ORD31520,2024-05-15,11,Wednesday,5,May,CUST0146,Shoreditch,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD31376,2024-05-15,10,Wednesday,5,May,CUST0034,Canary Wharf,Caramel Macchiato,Hot Coffee,4.5,1.75,4.49,1.75,2.74
+ORD31390,2024-05-15,8,Wednesday,5,May,CUST0051,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.99,0.95,3.04
+ORD31458,2024-05-15,11,Wednesday,5,May,CUST0106,Central London,Croissant,Food,2.8,1.2,2.7,1.2,1.5
+ORD31526,2024-05-15,8,Wednesday,5,May,CUST0014,Central London,Oat Milk Upgrade,Add-ons,0.6,0.35,0.57,0.35,0.22
+ORD31821,2024-05-16,11,Thursday,5,May,CUST0151,Shoreditch,Blueberry Muffin,Food,2.5,1.1,2.48,1.1,1.38
+ORD31849,2024-05-16,10,Thursday,5,May,CUST0006,Central London,Matcha Latte,Specialty,4.8,2.3,4.67,2.3,2.37
+ORD31799,2024-05-16,9,Thursday,5,May,CUST0075,Shoreditch,Croissant,Food,2.8,1.2,2.77,1.2,1.57
+ORD31673,2024-05-16,9,Thursday,5,May,CUST0117,Central London,Americano,Hot Coffee,2.8,0.45,2.77,0.45,2.32
+ORD31756,2024-05-16,7,Thursday,5,May,CUST0176,Canary Wharf,Iced Americano,Cold Drinks,3.2,0.5,3.16,0.5,2.66
+ORD31650,2024-05-16,7,Thursday,5,May,CUST0090,Central London,Latte,Hot Coffee,3.8,0.9,3.75,0.9,2.85
+ORD31813,2024-05-16,15,Thursday,5,May,CUST0176,Central London,Blueberry Muffin,Food,2.5,1.1,2.42,1.1,1.32
+ORD32057,2024-05-17,12,Friday,5,May,CUST0141,Canary Wharf,Iced Latte,Cold Drinks,4.0,0.95,3.82,0.95,2.87
+ORD32068,2024-05-17,10,Friday,5,May,CUST0046,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.89,0.95,2.94
+ORD31948,2024-05-17,8,Friday,5,May,CUST0070,Canary Wharf,Flat White,Hot Coffee,3.5,0.85,3.33,0.85,2.48
+ORD32098,2024-05-17,10,Friday,5,May,CUST0174,Shoreditch,Iced Mocha,Cold Drinks,4.8,1.9,4.57,1.9,2.67
+ORD32269,2024-05-18,16,Saturday,5,May,CUST0059,Canary Wharf,Chai Latte,Hot Coffee,3.9,1.5,3.87,1.5,2.37
+ORD32319,2024-05-18,8,Saturday,5,May,CUST0167,Shoreditch,Syrup,Add-ons,0.5,0.08,0.48,0.08,0.4
+ORD32345,2024-05-19,12,Sunday,5,May,CUST0022,Canary Wharf,Cappuccino,Hot Coffee,3.5,0.88,3.37,0.88,2.49
+ORD32333,2024-05-19,17,Sunday,5,May,CUST0027,Central London,Flat White,Hot Coffee,3.5,0.85,3.4,0.85,2.55
+ORD32398,2024-05-19,16,Sunday,5,May,CUST0109,Central London,Croissant,Food,2.8,1.2,2.68,1.2,1.48
+ORD32341,2024-05-19,8,Sunday,5,May,CUST0173,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.48,0.88,2.6
+ORD32531,2024-05-20,8,Monday,5,May,CUST0176,Shoreditch,Latte,Hot Coffee,3.8,0.9,3.68,0.9,2.78
+ORD32511,2024-05-20,8,Monday,5,May,CUST0087,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.61,0.9,2.71
+ORD32605,2024-05-20,8,Monday,5,May,CUST0059,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.85,0.95,2.9
+ORD32463,2024-05-20,10,Monday,5,May,CUST0002,Central London,Flat White,Hot Coffee,3.5,0.85,3.43,0.85,2.58
+ORD32612,2024-05-20,7,Monday,5,May,CUST0096,Canary Wharf,Iced Americano,Cold Drinks,3.2,0.5,3.04,0.5,2.54
+ORD33047,2024-05-21,11,Tuesday,5,May,CUST0131,Central London,Egg & Cheese Wrap,Food,5.2,3.1,4.95,3.1,1.85
+ORD32998,2024-05-21,12,Tuesday,5,May,CUST0053,Central London,Croissant,Food,2.8,1.2,2.73,1.2,1.53
+ORD33000,2024-05-21,10,Tuesday,5,May,CUST0065,Canary Wharf,Croissant,Food,2.8,1.2,2.71,1.2,1.51
+ORD33120,2024-05-21,10,Tuesday,5,May,CUST0148,Shoreditch,Syrup,Add-ons,0.5,0.08,0.48,0.08,0.4
+ORD33032,2024-05-21,13,Tuesday,5,May,CUST0110,Shoreditch,Banana Bread,Food,2.8,1.3,2.74,1.3,1.44
+ORD32934,2024-05-21,8,Tuesday,5,May,CUST0099,Shoreditch,Iced Latte,Cold Drinks,4.0,0.95,3.88,0.95,2.93
+ORD32920,2024-05-21,17,Tuesday,5,May,CUST0161,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.89,0.95,2.94
+ORD32870,2024-05-21,15,Tuesday,5,May,CUST0139,Canary Wharf,Americano,Hot Coffee,2.8,0.45,2.74,0.45,2.29
+ORD33110,2024-05-21,17,Tuesday,5,May,CUST0020,Central London,Extra Shot,Add-ons,0.8,0.15,0.78,0.15,0.63
+ORD33384,2024-05-22,11,Wednesday,5,May,CUST0178,Central London,Turmeric Latte,Specialty,4.5,2.2,4.37,2.2,2.17
+ORD33271,2024-05-22,8,Wednesday,5,May,CUST0109,Canary Wharf,Iced Latte,Cold Drinks,4.0,0.95,3.84,0.95,2.89
+ORD33418,2024-05-22,8,Wednesday,5,May,CUST0132,Central London,Extra Shot,Add-ons,0.8,0.15,0.79,0.15,0.64
+ORD33300,2024-05-22,8,Wednesday,5,May,CUST0129,Central London,Frappuccino,Cold Drinks,5.2,2.1,5.04,2.1,2.94
+ORD33404,2024-05-22,9,Wednesday,5,May,CUST0046,Shoreditch,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD33226,2024-05-22,12,Wednesday,5,May,CUST0162,Shoreditch,Espresso,Hot Coffee,2.2,0.4,2.19,0.4,1.79
+ORD33631,2024-05-23,8,Thursday,5,May,CUST0030,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.88,0.95,2.93
+ORD33541,2024-05-23,9,Thursday,5,May,CUST0087,Shoreditch,Latte,Hot Coffee,3.8,0.9,3.79,0.9,2.89
+ORD33807,2024-05-23,8,Thursday,5,May,CUST0135,Central London,Extra Shot,Add-ons,0.8,0.15,0.76,0.15,0.61
+ORD33561,2024-05-23,11,Thursday,5,May,CUST0078,Central London,Latte,Hot Coffee,3.8,0.9,3.79,0.9,2.89
+ORD33710,2024-05-23,8,Thursday,5,May,CUST0160,Canary Wharf,Croissant,Food,2.8,1.2,2.73,1.2,1.53
+ORD33608,2024-05-23,9,Thursday,5,May,CUST0025,Central London,Mocha,Hot Coffee,4.2,1.6,4.15,1.6,2.55
+ORD33595,2024-05-23,9,Thursday,5,May,CUST0091,Canary Wharf,Espresso,Hot Coffee,2.2,0.4,2.15,0.4,1.75
+ORD33681,2024-05-23,9,Thursday,5,May,CUST0141,Central London,Smoothie,Cold Drinks,4.5,2.2,4.47,2.2,2.27
+ORD33730,2024-05-23,11,Thursday,5,May,CUST0172,Canary Wharf,Blueberry Muffin,Food,2.5,1.1,2.46,1.1,1.36
+ORD33842,2024-05-24,9,Friday,5,May,CUST0122,Canary Wharf,Flat White,Hot Coffee,3.5,0.85,3.35,0.85,2.5
+ORD34078,2024-05-24,12,Friday,5,May,CUST0090,Central London,Matcha Latte,Specialty,4.8,2.3,4.68,2.3,2.38
+ORD33911,2024-05-24,9,Friday,5,May,CUST0026,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.73,0.9,2.83
+ORD34082,2024-05-24,16,Friday,5,May,CUST0068,Canary Wharf,Turmeric Latte,Specialty,4.5,2.2,4.42,2.2,2.22
+ORD33847,2024-05-24,10,Friday,5,May,CUST0054,Central London,Flat White,Hot Coffee,3.5,0.85,3.48,0.85,2.63
+ORD34086,2024-05-24,7,Friday,5,May,CUST0067,Central London,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD34100,2024-05-24,8,Friday,5,May,CUST0120,Central London,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD34112,2024-05-24,10,Friday,5,May,CUST0166,Shoreditch,Extra Shot,Add-ons,0.8,0.15,0.79,0.15,0.64
+ORD34295,2024-05-26,9,Sunday,5,May,CUST0101,Canary Wharf,Iced Latte,Cold Drinks,4.0,0.95,3.99,0.95,3.04
+ORD34408,2024-05-27,9,Monday,5,May,CUST0065,Canary Wharf,Cappuccino,Hot Coffee,3.5,0.88,3.4,0.88,2.52
+ORD34614,2024-05-27,7,Monday,5,May,CUST0056,Central London,Matcha Latte,Specialty,4.8,2.3,4.73,2.3,2.43
+ORD34424,2024-05-27,9,Monday,5,May,CUST0093,Central London,Latte,Hot Coffee,3.8,0.9,3.79,0.9,2.89
+ORD34571,2024-05-27,7,Monday,5,May,CUST0164,Canary Wharf,Croissant,Food,2.8,1.2,2.7,1.2,1.5
+ORD34587,2024-05-27,10,Monday,5,May,CUST0032,Central London,Blueberry Muffin,Food,2.5,1.1,2.41,1.1,1.31
+ORD34372,2024-05-27,15,Monday,5,May,CUST0014,Central London,Flat White,Hot Coffee,3.5,0.85,3.49,0.85,2.64
+ORD34968,2024-05-28,9,Tuesday,5,May,CUST0068,Canary Wharf,Turmeric Latte,Specialty,4.5,2.2,4.47,2.2,2.27
+ORD34804,2024-05-28,12,Tuesday,5,May,CUST0042,Central London,Espresso,Hot Coffee,2.2,0.4,2.12,0.4,1.72
+ORD34851,2024-05-28,8,Tuesday,5,May,CUST0047,Central London,Iced Americano,Cold Drinks,3.2,0.5,3.15,0.5,2.65
+ORD34982,2024-05-28,12,Tuesday,5,May,CUST0042,Shoreditch,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD34976,2024-05-28,9,Tuesday,5,May,CUST0049,Central London,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD35015,2024-05-28,8,Tuesday,5,May,CUST0116,Central London,Extra Shot,Add-ons,0.8,0.15,0.79,0.15,0.64
+ORD34794,2024-05-28,16,Tuesday,5,May,CUST0163,Central London,Americano,Hot Coffee,2.8,0.45,2.67,0.45,2.22
+ORD34868,2024-05-28,7,Tuesday,5,May,CUST0060,Central London,Iced Americano,Cold Drinks,3.2,0.5,3.06,0.5,2.56
+ORD34775,2024-05-28,13,Tuesday,5,May,CUST0113,Shoreditch,Americano,Hot Coffee,2.8,0.45,2.67,0.45,2.22
+ORD35071,2024-05-29,8,Wednesday,5,May,CUST0168,Central London,Flat White,Hot Coffee,3.5,0.85,3.47,0.85,2.62
+ORD35053,2024-05-29,7,Wednesday,5,May,CUST0166,Central London,Flat White,Hot Coffee,3.5,0.85,3.4,0.85,2.55
+ORD35138,2024-05-29,16,Wednesday,5,May,CUST0076,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.65,0.9,2.75
+ORD35059,2024-05-29,10,Wednesday,5,May,CUST0060,Central London,Flat White,Hot Coffee,3.5,0.85,3.38,0.85,2.53
+ORD35258,2024-05-29,12,Wednesday,5,May,CUST0006,Central London,Iced Mocha,Cold Drinks,4.8,1.9,4.8,1.9,2.9
+ORD35274,2024-05-29,10,Wednesday,5,May,CUST0157,Canary Wharf,Croissant,Food,2.8,1.2,2.7,1.2,1.5
+ORD35345,2024-05-29,12,Wednesday,5,May,CUST0165,Central London,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD35101,2024-05-29,12,Wednesday,5,May,CUST0139,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.38,0.88,2.5
+ORD35399,2024-05-30,15,Thursday,5,May,CUST0130,Central London,Flat White,Hot Coffee,3.5,0.85,3.49,0.85,2.64
+ORD35661,2024-05-30,7,Thursday,5,May,CUST0102,Canary Wharf,Turmeric Latte,Specialty,4.5,2.2,4.39,2.2,2.19
+ORD35504,2024-05-30,12,Thursday,5,May,CUST0098,Canary Wharf,Caramel Macchiato,Hot Coffee,4.5,1.75,4.45,1.75,2.7
+ORD35513,2024-05-30,11,Thursday,5,May,CUST0066,Central London,Chai Latte,Hot Coffee,3.9,1.5,3.89,1.5,2.39
+ORD35580,2024-05-30,13,Thursday,5,May,CUST0179,Canary Wharf,Frappuccino,Cold Drinks,5.2,2.1,4.95,2.1,2.85
+ORD35463,2024-05-30,8,Thursday,5,May,CUST0062,Central London,Latte,Hot Coffee,3.8,0.9,3.76,0.9,2.86
+ORD35871,2024-05-31,8,Friday,5,May,CUST0146,Central London,Iced Americano,Cold Drinks,3.2,0.5,3.07,0.5,2.57
+ORD35809,2024-05-31,8,Friday,5,May,CUST0113,Canary Wharf,Espresso,Hot Coffee,2.2,0.4,2.2,0.4,1.8
+ORD35906,2024-05-31,7,Friday,5,May,CUST0120,Central London,Banana Bread,Food,2.8,1.3,2.67,1.3,1.37
+ORD35916,2024-05-31,7,Friday,5,May,CUST0158,Central London,Granola Pot,Food,3.8,2.1,3.79,2.1,1.69
+ORD35857,2024-05-31,8,Friday,5,May,CUST0150,Shoreditch,Iced Latte,Cold Drinks,4.0,0.95,3.8,0.95,2.85
+ORD35719,2024-05-31,11,Friday,5,May,CUST0025,Central London,Flat White,Hot Coffee,3.5,0.85,3.36,0.85,2.51
+ORD35776,2024-05-31,17,Friday,5,May,CUST0081,Central London,Americano,Hot Coffee,2.8,0.45,2.72,0.45,2.27
+ORD36066,2024-06-01,9,Saturday,6,June,CUST0146,Canary Wharf,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD36023,2024-06-01,8,Saturday,6,June,CUST0021,Central London,Espresso,Hot Coffee,2.2,0.4,2.1,0.4,1.7
+ORD36106,2024-06-02,8,Sunday,6,June,CUST0161,Canary Wharf,Espresso,Hot Coffee,2.2,0.4,2.18,0.4,1.78
+ORD36131,2024-06-02,11,Sunday,6,June,CUST0091,Central London,Croissant,Food,2.8,1.2,2.69,1.2,1.49
+ORD36373,2024-06-03,9,Monday,6,June,CUST0144,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.88,0.95,2.93
+ORD36261,2024-06-03,17,Monday,6,June,CUST0025,Central London,Latte,Hot Coffee,3.8,0.9,3.76,0.9,2.86
+ORD36317,2024-06-03,9,Monday,6,June,CUST0127,Central London,Espresso,Hot Coffee,2.2,0.4,2.1,0.4,1.7
+ORD36269,2024-06-03,17,Monday,6,June,CUST0073,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.75,0.9,2.85
+ORD36499,2024-06-03,9,Monday,6,June,CUST0173,Shoreditch,Egg & Cheese Wrap,Food,5.2,3.1,5.18,3.1,2.08
+ORD36458,2024-06-03,7,Monday,6,June,CUST0114,Canary Wharf,Croissant,Food,2.8,1.2,2.67,1.2,1.47
+ORD36347,2024-06-03,15,Monday,6,June,CUST0020,Central London,Chai Latte,Hot Coffee,3.9,1.5,3.89,1.5,2.39
+ORD36257,2024-06-03,10,Monday,6,June,CUST0174,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.66,0.9,2.76
+ORD36376,2024-06-03,8,Monday,6,June,CUST0032,Canary Wharf,Iced Latte,Cold Drinks,4.0,0.95,3.89,0.95,2.94
+ORD36337,2024-06-03,14,Monday,6,June,CUST0094,Central London,Mocha,Hot Coffee,4.2,1.6,4.17,1.6,2.57
+ORD36456,2024-06-03,10,Monday,6,June,CUST0142,Canary Wharf,Croissant,Food,2.8,1.2,2.77,1.2,1.57
+ORD36882,2024-06-04,12,Tuesday,6,June,CUST0158,Canary Wharf,Extra Shot,Add-ons,0.8,0.15,0.76,0.15,0.61
+ORD36871,2024-06-04,12,Tuesday,6,June,CUST0053,Canary Wharf,Oat Milk Upgrade,Add-ons,0.6,0.35,0.58,0.35,0.23
+ORD36881,2024-06-04,12,Tuesday,6,June,CUST0097,Central London,Extra Shot,Add-ons,0.8,0.15,0.78,0.15,0.63
+ORD36745,2024-06-04,11,Tuesday,6,June,CUST0025,Central London,Iced Americano,Cold Drinks,3.2,0.5,3.09,0.5,2.59
+ORD36943,2024-06-05,8,Wednesday,6,June,CUST0104,Shoreditch,Cappuccino,Hot Coffee,3.5,0.88,3.36,0.88,2.48
+ORD36908,2024-06-05,10,Wednesday,6,June,CUST0101,Canary Wharf,Flat White,Hot Coffee,3.5,0.85,3.44,0.85,2.59
+ORD36952,2024-06-05,12,Wednesday,6,June,CUST0145,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.71,0.9,2.81
+ORD36926,2024-06-05,9,Wednesday,6,June,CUST0178,Canary Wharf,Cappuccino,Hot Coffee,3.5,0.88,3.34,0.88,2.46
+ORD37150,2024-06-05,7,Wednesday,6,June,CUST0042,Canary Wharf,Egg & Cheese Wrap,Food,5.2,3.1,5.08,3.1,1.98
+ORD37061,2024-06-05,8,Wednesday,6,June,CUST0130,Canary Wharf,Iced Latte,Cold Drinks,4.0,0.95,3.87,0.95,2.92
+ORD37341,2024-06-06,8,Thursday,6,June,CUST0106,Central London,Espresso,Hot Coffee,2.2,0.4,2.11,0.4,1.71
+ORD37291,2024-06-06,8,Thursday,6,June,CUST0140,Canary Wharf,Americano,Hot Coffee,2.8,0.45,2.66,0.45,2.21
+ORD37240,2024-06-06,13,Thursday,6,June,CUST0150,Central London,Flat White,Hot Coffee,3.5,0.85,3.38,0.85,2.53
+ORD37785,2024-06-07,8,Friday,6,June,CUST0006,Canary Wharf,Blueberry Muffin,Food,2.5,1.1,2.41,1.1,1.31
+ORD37762,2024-06-07,8,Friday,6,June,CUST0050,Central London,Croissant,Food,2.8,1.2,2.7,1.2,1.5
+ORD37600,2024-06-07,10,Friday,6,June,CUST0120,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.41,0.88,2.53
+ORD37946,2024-06-08,12,Saturday,6,June,CUST0060,Shoreditch,Oat Milk Upgrade,Add-ons,0.6,0.35,0.57,0.35,0.22
+ORD38020,2024-06-09,12,Sunday,6,June,CUST0103,Central London,Croissant,Food,2.8,1.2,2.67,1.2,1.47
+ORD37970,2024-06-09,9,Sunday,6,June,CUST0108,Shoreditch,Flat White,Hot Coffee,3.5,0.85,3.35,0.85,2.5
+ORD38288,2024-06-10,11,Monday,6,June,CUST0099,Central London,Avocado Toast,Food,6.5,3.8,6.24,3.8,2.44
+ORD38216,2024-06-10,9,Monday,6,June,CUST0159,Central London,Iced Americano,Cold Drinks,3.2,0.5,3.17,0.5,2.67
+ORD38243,2024-06-10,13,Monday,6,June,CUST0156,Central London,Croissant,Food,2.8,1.2,2.75,1.2,1.55
+ORD38237,2024-06-10,8,Monday,6,June,CUST0005,Canary Wharf,Croissant,Food,2.8,1.2,2.69,1.2,1.49
+ORD38104,2024-06-10,7,Monday,6,June,CUST0132,Shoreditch,Latte,Hot Coffee,3.8,0.9,3.67,0.9,2.77
+ORD38687,2024-06-11,8,Tuesday,6,June,CUST0119,Central London,Avocado Toast,Food,6.5,3.8,6.33,3.8,2.53
+ORD38453,2024-06-11,11,Tuesday,6,June,CUST0178,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.37,0.88,2.49
+ORD38482,2024-06-11,7,Tuesday,6,June,CUST0070,Central London,Latte,Hot Coffee,3.8,0.9,3.61,0.9,2.71
+ORD38728,2024-06-11,8,Tuesday,6,June,CUST0082,Central London,Extra Shot,Add-ons,0.8,0.15,0.77,0.15,0.62
+ORD39096,2024-06-12,15,Wednesday,6,June,CUST0034,Canary Wharf,Syrup,Add-ons,0.5,0.08,0.48,0.08,0.4
+ORD39043,2024-06-12,9,Wednesday,6,June,CUST0008,Canary Wharf,Egg & Cheese Wrap,Food,5.2,3.1,4.95,3.1,1.85
+ORD39277,2024-06-13,13,Thursday,6,June,CUST0166,Shoreditch,Iced Mocha,Cold Drinks,4.8,1.9,4.75,1.9,2.85
+ORD39376,2024-06-13,11,Thursday,6,June,CUST0045,Shoreditch,Extra Shot,Add-ons,0.8,0.15,0.78,0.15,0.63
+ORD39140,2024-06-13,7,Thursday,6,June,CUST0064,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.47,0.88,2.59
+ORD39454,2024-06-14,7,Friday,6,June,CUST0142,Central London,Latte,Hot Coffee,3.8,0.9,3.68,0.9,2.78
+ORD39536,2024-06-14,13,Friday,6,June,CUST0141,Shoreditch,Iced Americano,Cold Drinks,3.2,0.5,3.05,0.5,2.55
+ORD39615,2024-06-14,8,Friday,6,June,CUST0061,Canary Wharf,Egg & Cheese Wrap,Food,5.2,3.1,5.0,3.1,1.9
+ORD39702,2024-06-15,8,Saturday,6,June,CUST0002,Canary Wharf,Cappuccino,Hot Coffee,3.5,0.88,3.41,0.88,2.53
+ORD39685,2024-06-15,8,Saturday,6,June,CUST0124,Central London,Flat White,Hot Coffee,3.5,0.85,3.37,0.85,2.52
+ORD39764,2024-06-15,7,Saturday,6,June,CUST0118,Central London,Extra Shot,Add-ons,0.8,0.15,0.77,0.15,0.62
+ORD39796,2024-06-16,8,Sunday,6,June,CUST0137,Central London,Americano,Hot Coffee,2.8,0.45,2.69,0.45,2.24
+ORD40086,2024-06-17,7,Monday,6,June,CUST0027,Canary Wharf,Frappuccino,Cold Drinks,5.2,2.1,5.0,2.1,2.9
+ORD39873,2024-06-17,10,Monday,6,June,CUST0051,Canary Wharf,Flat White,Hot Coffee,3.5,0.85,3.48,0.85,2.63
+ORD39943,2024-06-17,12,Monday,6,June,CUST0158,Shoreditch,Latte,Hot Coffee,3.8,0.9,3.79,0.9,2.89
+ORD39879,2024-06-17,11,Monday,6,June,CUST0031,Central London,Flat White,Hot Coffee,3.5,0.85,3.38,0.85,2.53
+ORD39936,2024-06-17,8,Monday,6,June,CUST0103,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.71,0.9,2.81
+ORD40573,2024-06-18,10,Tuesday,6,June,CUST0071,Canary Wharf,Extra Shot,Add-ons,0.8,0.15,0.78,0.15,0.63
+ORD40233,2024-06-18,9,Tuesday,6,June,CUST0065,Central London,Flat White,Hot Coffee,3.5,0.85,3.43,0.85,2.58
+ORD40485,2024-06-18,7,Tuesday,6,June,CUST0007,Central London,Croissant,Food,2.8,1.2,2.73,1.2,1.53
+ORD40907,2024-06-19,7,Wednesday,6,June,CUST0177,Canary Wharf,Oat Milk Upgrade,Add-ons,0.6,0.35,0.6,0.35,0.25
+ORD40838,2024-06-19,8,Wednesday,6,June,CUST0136,Central London,Croissant,Food,2.8,1.2,2.77,1.2,1.57
+ORD40930,2024-06-19,10,Wednesday,6,June,CUST0037,Central London,Syrup,Add-ons,0.5,0.08,0.5,0.08,0.42
+ORD40703,2024-06-19,10,Wednesday,6,June,CUST0079,Central London,Americano,Hot Coffee,2.8,0.45,2.74,0.45,2.29
+ORD41085,2024-06-20,9,Thursday,6,June,CUST0093,Central London,Espresso,Hot Coffee,2.2,0.4,2.13,0.4,1.73
+ORD41175,2024-06-20,8,Thursday,6,June,CUST0143,Canary Wharf,Blueberry Muffin,Food,2.5,1.1,2.46,1.1,1.36
+ORD41026,2024-06-20,11,Thursday,6,June,CUST0009,Central London,Latte,Hot Coffee,3.8,0.9,3.63,0.9,2.73
+ORD40964,2024-06-20,8,Thursday,6,June,CUST0147,Central London,Flat White,Hot Coffee,3.5,0.85,3.44,0.85,2.59
+ORD41086,2024-06-20,10,Thursday,6,June,CUST0080,Canary Wharf,Mocha,Hot Coffee,4.2,1.6,4.13,1.6,2.53
+ORD41303,2024-06-21,12,Friday,6,June,CUST0027,Shoreditch,Flat White,Hot Coffee,3.5,0.85,3.42,0.85,2.57
+ORD41336,2024-06-21,17,Friday,6,June,CUST0156,Central London,Latte,Hot Coffee,3.8,0.9,3.66,0.9,2.76
+ORD41398,2024-06-21,9,Friday,6,June,CUST0164,Central London,Caramel Macchiato,Hot Coffee,4.5,1.75,4.37,1.75,2.62
+ORD41531,2024-06-21,12,Friday,6,June,CUST0067,Central London,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD41381,2024-06-21,9,Friday,6,June,CUST0143,Canary Wharf,Espresso,Hot Coffee,2.2,0.4,2.09,0.4,1.69
+ORD41395,2024-06-21,9,Friday,6,June,CUST0125,Central London,Caramel Macchiato,Hot Coffee,4.5,1.75,4.37,1.75,2.62
+ORD41512,2024-06-21,7,Friday,6,June,CUST0139,Shoreditch,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD41557,2024-06-22,11,Saturday,6,June,CUST0056,Central London,Flat White,Hot Coffee,3.5,0.85,3.39,0.85,2.54
+ORD41717,2024-06-23,8,Sunday,6,June,CUST0008,Shoreditch,Banana Bread,Food,2.8,1.3,2.78,1.3,1.48
+ORD41833,2024-06-24,11,Monday,6,June,CUST0058,Canary Wharf,Americano,Hot Coffee,2.8,0.45,2.67,0.45,2.22
+ORD42075,2024-06-24,9,Monday,6,June,CUST0071,Central London,Syrup,Add-ons,0.5,0.08,0.5,0.08,0.42
+ORD41855,2024-06-24,16,Monday,6,June,CUST0059,Central London,Americano,Hot Coffee,2.8,0.45,2.71,0.45,2.26
+ORD41987,2024-06-24,13,Monday,6,June,CUST0120,Canary Wharf,Egg & Cheese Wrap,Food,5.2,3.1,5.12,3.1,2.02
+ORD41827,2024-06-24,14,Monday,6,June,CUST0004,Central London,Americano,Hot Coffee,2.8,0.45,2.68,0.45,2.23
+ORD41823,2024-06-24,13,Monday,6,June,CUST0023,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.62,0.9,2.72
+ORD41892,2024-06-24,10,Monday,6,June,CUST0059,Central London,Chai Latte,Hot Coffee,3.9,1.5,3.71,1.5,2.21
+ORD41886,2024-06-24,8,Monday,6,June,CUST0125,Central London,Caramel Macchiato,Hot Coffee,4.5,1.75,4.31,1.75,2.56
+ORD42403,2024-06-25,11,Tuesday,6,June,CUST0171,Canary Wharf,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD42110,2024-06-25,13,Tuesday,6,June,CUST0107,Central London,Flat White,Hot Coffee,3.5,0.85,3.36,0.85,2.51
+ORD42233,2024-06-25,8,Tuesday,6,June,CUST0080,Central London,Mocha,Hot Coffee,4.2,1.6,3.99,1.6,2.39
+ORD42131,2024-06-25,8,Tuesday,6,June,CUST0093,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.33,0.88,2.45
+ORD42365,2024-06-25,17,Tuesday,6,June,CUST0070,Shoreditch,Granola Pot,Food,3.8,2.1,3.72,2.1,1.62
+ORD42305,2024-06-25,8,Tuesday,6,June,CUST0026,Shoreditch,Croissant,Food,2.8,1.2,2.73,1.2,1.53
+ORD42311,2024-06-25,9,Tuesday,6,June,CUST0060,Central London,Croissant,Food,2.8,1.2,2.75,1.2,1.55
+ORD42729,2024-06-26,9,Wednesday,6,June,CUST0111,Shoreditch,Egg & Cheese Wrap,Food,5.2,3.1,4.97,3.1,1.87
+ORD42841,2024-06-27,17,Thursday,6,June,CUST0015,Central London,Flat White,Hot Coffee,3.5,0.85,3.46,0.85,2.61
+ORD42837,2024-06-27,16,Thursday,6,June,CUST0049,Central London,Flat White,Hot Coffee,3.5,0.85,3.34,0.85,2.49
+ORD42859,2024-06-27,7,Thursday,6,June,CUST0144,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.48,0.88,2.6
+ORD43161,2024-06-27,8,Thursday,6,June,CUST0165,Shoreditch,Syrup,Add-ons,0.5,0.08,0.48,0.08,0.4
+ORD43355,2024-06-28,14,Friday,6,June,CUST0004,Central London,Croissant,Food,2.8,1.2,2.72,1.2,1.52
+ORD43389,2024-06-28,8,Friday,6,June,CUST0019,Shoreditch,Egg & Cheese Wrap,Food,5.2,3.1,5.1,3.1,2.0
+ORD43283,2024-06-28,10,Friday,6,June,CUST0076,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.97,0.95,3.02
+ORD43275,2024-06-28,7,Friday,6,June,CUST0031,Central London,Chai Latte,Hot Coffee,3.9,1.5,3.8,1.5,2.3
+ORD43252,2024-06-28,9,Friday,6,June,CUST0098,Central London,Espresso,Hot Coffee,2.2,0.4,2.17,0.4,1.77
+ORD43550,2024-06-30,11,Sunday,6,June,CUST0055,Canary Wharf,Flat White,Hot Coffee,3.5,0.85,3.46,0.85,2.61
+ORD43716,2024-07-01,12,Monday,7,July,CUST0128,Canary Wharf,Espresso,Hot Coffee,2.2,0.4,2.16,0.4,1.76
+ORD43820,2024-07-01,12,Monday,7,July,CUST0024,Central London,Matcha Latte,Specialty,4.8,2.3,4.68,2.3,2.38
+ORD43705,2024-07-01,9,Monday,7,July,CUST0069,Canary Wharf,Americano,Hot Coffee,2.8,0.45,2.72,0.45,2.27
+ORD43686,2024-07-01,12,Monday,7,July,CUST0145,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.62,0.9,2.72
+ORD43735,2024-07-01,11,Monday,7,July,CUST0104,Shoreditch,Iced Latte,Cold Drinks,4.0,0.95,3.95,0.95,3.0
+ORD43684,2024-07-01,13,Monday,7,July,CUST0075,Shoreditch,Latte,Hot Coffee,3.8,0.9,3.65,0.9,2.75
+ORD43947,2024-07-02,9,Tuesday,7,July,CUST0139,Shoreditch,Americano,Hot Coffee,2.8,0.45,2.75,0.45,2.3
+ORD44028,2024-07-02,10,Tuesday,7,July,CUST0108,Central London,Croissant,Food,2.8,1.2,2.67,1.2,1.47
+ORD43979,2024-07-02,8,Tuesday,7,July,CUST0079,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.98,0.95,3.03
+ORD44260,2024-07-03,8,Wednesday,7,July,CUST0079,Central London,Croissant,Food,2.8,1.2,2.8,1.2,1.6
+ORD44269,2024-07-03,13,Wednesday,7,July,CUST0059,Shoreditch,Croissant,Food,2.8,1.2,2.76,1.2,1.56
+ORD44405,2024-07-04,7,Thursday,7,July,CUST0056,Central London,Flat White,Hot Coffee,3.5,0.85,3.34,0.85,2.49
+ORD44471,2024-07-04,14,Thursday,7,July,CUST0023,Canary Wharf,Americano,Hot Coffee,2.8,0.45,2.69,0.45,2.24
+ORD44643,2024-07-04,7,Thursday,7,July,CUST0041,Canary Wharf,Extra Shot,Add-ons,0.8,0.15,0.77,0.15,0.62
+ORD44536,2024-07-04,11,Thursday,7,July,CUST0019,Canary Wharf,Iced Americano,Cold Drinks,3.2,0.5,3.14,0.5,2.64
+ORD44456,2024-07-04,8,Thursday,7,July,CUST0175,Central London,Latte,Hot Coffee,3.8,0.9,3.69,0.9,2.79
+ORD44512,2024-07-04,9,Thursday,7,July,CUST0164,Canary Wharf,Iced Latte,Cold Drinks,4.0,0.95,3.96,0.95,3.01
+ORD44466,2024-07-04,17,Thursday,7,July,CUST0051,Canary Wharf,Americano,Hot Coffee,2.8,0.45,2.71,0.45,2.26
+ORD44486,2024-07-04,13,Thursday,7,July,CUST0090,Canary Wharf,Espresso,Hot Coffee,2.2,0.4,2.15,0.4,1.75
+ORD44588,2024-07-04,11,Thursday,7,July,CUST0143,Central London,Blueberry Muffin,Food,2.5,1.1,2.4,1.1,1.3
+ORD44873,2024-07-05,17,Friday,7,July,CUST0057,Canary Wharf,Extra Shot,Add-ons,0.8,0.15,0.8,0.15,0.65
+ORD44800,2024-07-05,8,Friday,7,July,CUST0137,Central London,Frappuccino,Cold Drinks,5.2,2.1,5.06,2.1,2.96
+ORD44797,2024-07-05,8,Friday,7,July,CUST0153,Central London,Frappuccino,Cold Drinks,5.2,2.1,5.16,2.1,3.06
+ORD44904,2024-07-06,11,Saturday,7,July,CUST0177,Canary Wharf,Cappuccino,Hot Coffee,3.5,0.88,3.38,0.88,2.5
+ORD44911,2024-07-06,12,Saturday,7,July,CUST0083,Shoreditch,Latte,Hot Coffee,3.8,0.9,3.62,0.9,2.72
+ORD45017,2024-07-07,13,Sunday,7,July,CUST0085,Central London,Banana Bread,Food,2.8,1.3,2.69,1.3,1.39
+ORD44983,2024-07-07,10,Sunday,7,July,CUST0063,Shoreditch,Americano,Hot Coffee,2.8,0.45,2.67,0.45,2.22
+ORD45090,2024-07-08,8,Monday,7,July,CUST0006,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.64,0.9,2.74
+ORD45160,2024-07-08,9,Monday,7,July,CUST0036,Canary Wharf,Iced Americano,Cold Drinks,3.2,0.5,3.11,0.5,2.61
+ORD45246,2024-07-08,10,Monday,7,July,CUST0007,Central London,Oat Milk Upgrade,Add-ons,0.6,0.35,0.58,0.35,0.23
+ORD45265,2024-07-08,9,Monday,7,July,CUST0052,Central London,Extra Shot,Add-ons,0.8,0.15,0.78,0.15,0.63
+ORD45330,2024-07-09,8,Tuesday,7,July,CUST0002,Canary Wharf,Flat White,Hot Coffee,3.5,0.85,3.42,0.85,2.57
+ORD45382,2024-07-09,9,Tuesday,7,July,CUST0066,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.62,0.9,2.72
+ORD45336,2024-07-09,10,Tuesday,7,July,CUST0012,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.34,0.88,2.46
+ORD45332,2024-07-09,16,Tuesday,7,July,CUST0021,Central London,Flat White,Hot Coffee,3.5,0.85,3.36,0.85,2.51
+ORD45375,2024-07-09,13,Tuesday,7,July,CUST0064,Central London,Latte,Hot Coffee,3.8,0.9,3.7,0.9,2.8
+ORD45826,2024-07-10,13,Wednesday,7,July,CUST0012,Canary Wharf,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD45798,2024-07-10,8,Wednesday,7,July,CUST0161,Central London,Matcha Latte,Specialty,4.8,2.3,4.73,2.3,2.43
+ORD45801,2024-07-10,8,Wednesday,7,July,CUST0051,Central London,Turmeric Latte,Specialty,4.5,2.2,4.34,2.2,2.14
+ORD45712,2024-07-10,12,Wednesday,7,July,CUST0048,Central London,Chai Latte,Hot Coffee,3.9,1.5,3.89,1.5,2.39
+ORD45794,2024-07-10,8,Wednesday,7,July,CUST0139,Canary Wharf,Egg & Cheese Wrap,Food,5.2,3.1,4.94,3.1,1.84
+ORD45607,2024-07-10,9,Wednesday,7,July,CUST0031,Canary Wharf,Flat White,Hot Coffee,3.5,0.85,3.37,0.85,2.52
+ORD45873,2024-07-11,11,Thursday,7,July,CUST0088,Central London,Flat White,Hot Coffee,3.5,0.85,3.45,0.85,2.6
+ORD45878,2024-07-11,12,Thursday,7,July,CUST0014,Canary Wharf,Flat White,Hot Coffee,3.5,0.85,3.41,0.85,2.56
+ORD46122,2024-07-11,16,Thursday,7,July,CUST0057,Canary Wharf,Syrup,Add-ons,0.5,0.08,0.5,0.08,0.42
+ORD45973,2024-07-11,8,Thursday,7,July,CUST0107,Central London,Caramel Macchiato,Hot Coffee,4.5,1.75,4.36,1.75,2.61
+ORD45991,2024-07-11,9,Thursday,7,July,CUST0044,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.91,0.95,2.96
+ORD46144,2024-07-12,8,Friday,7,July,CUST0143,Central London,Flat White,Hot Coffee,3.5,0.85,3.45,0.85,2.6
+ORD46354,2024-07-12,10,Friday,7,July,CUST0072,Canary Wharf,Oat Milk Upgrade,Add-ons,0.6,0.35,0.58,0.35,0.23
+ORD46325,2024-07-12,8,Friday,7,July,CUST0046,Central London,Blueberry Muffin,Food,2.5,1.1,2.5,1.1,1.4
+ORD46403,2024-07-13,9,Saturday,7,July,CUST0133,Central London,Flat White,Hot Coffee,3.5,0.85,3.35,0.85,2.5
+ORD46660,2024-07-15,11,Monday,7,July,CUST0174,Shoreditch,Mocha,Hot Coffee,4.2,1.6,4.02,1.6,2.42
+ORD46718,2024-07-15,8,Monday,7,July,CUST0014,Central London,Croissant,Food,2.8,1.2,2.69,1.2,1.49
+ORD46559,2024-07-15,7,Monday,7,July,CUST0121,Central London,Flat White,Hot Coffee,3.5,0.85,3.44,0.85,2.59
+ORD46710,2024-07-15,13,Monday,7,July,CUST0005,Central London,Iced Mocha,Cold Drinks,4.8,1.9,4.76,1.9,2.86
+ORD46868,2024-07-16,8,Tuesday,7,July,CUST0059,Shoreditch,Cappuccino,Hot Coffee,3.5,0.88,3.36,0.88,2.48
+ORD47044,2024-07-16,13,Tuesday,7,July,CUST0176,Shoreditch,Extra Shot,Add-ons,0.8,0.15,0.78,0.15,0.63
+ORD46961,2024-07-16,17,Tuesday,7,July,CUST0078,Central London,Frappuccino,Cold Drinks,5.2,2.1,5.11,2.1,3.01
+ORD47016,2024-07-16,9,Tuesday,7,July,CUST0022,Central London,Oat Milk Upgrade,Add-ons,0.6,0.35,0.57,0.35,0.22
+ORD47058,2024-07-16,9,Tuesday,7,July,CUST0038,Central London,Syrup,Add-ons,0.5,0.08,0.49,0.08,0.41
+ORD47264,2024-07-17,9,Wednesday,7,July,CUST0155,Central London,Croissant,Food,2.8,1.2,2.69,1.2,1.49
+ORD47320,2024-07-17,12,Wednesday,7,July,CUST0022,Canary Wharf,Oat Milk Upgrade,Add-ons,0.6,0.35,0.6,0.35,0.25
+ORD47189,2024-07-17,7,Wednesday,7,July,CUST0004,Central London,Mocha,Hot Coffee,4.2,1.6,4.12,1.6,2.52
+ORD47180,2024-07-17,8,Wednesday,7,July,CUST0078,Canary Wharf,Espresso,Hot Coffee,2.2,0.4,2.15,0.4,1.75
+ORD47277,2024-07-17,9,Wednesday,7,July,CUST0060,Central London,Croissant,Food,2.8,1.2,2.71,1.2,1.51
+ORD47188,2024-07-17,8,Wednesday,7,July,CUST0155,Central London,Mocha,Hot Coffee,4.2,1.6,4.0,1.6,2.4
+ORD47321,2024-07-17,11,Wednesday,7,July,CUST0014,Canary Wharf,Oat Milk Upgrade,Add-ons,0.6,0.35,0.58,0.35,0.23
+ORD47587,2024-07-18,9,Thursday,7,July,CUST0114,Canary Wharf,Syrup,Add-ons,0.5,0.08,0.48,0.08,0.4
+ORD47494,2024-07-18,8,Thursday,7,July,CUST0120,Canary Wharf,Iced Mocha,Cold Drinks,4.8,1.9,4.57,1.9,2.67
+ORD47417,2024-07-18,9,Thursday,7,July,CUST0111,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.63,0.9,2.73
+ORD47502,2024-07-18,9,Thursday,7,July,CUST0006,Central London,Croissant,Food,2.8,1.2,2.74,1.2,1.54
+ORD47476,2024-07-18,10,Thursday,7,July,CUST0127,Central London,Iced Americano,Cold Drinks,3.2,0.5,3.05,0.5,2.55
+ORD47432,2024-07-18,9,Thursday,7,July,CUST0048,Canary Wharf,Americano,Hot Coffee,2.8,0.45,2.68,0.45,2.23
+ORD47625,2024-07-19,12,Friday,7,July,CUST0096,Central London,Latte,Hot Coffee,3.8,0.9,3.7,0.9,2.8
+ORD47711,2024-07-19,7,Friday,7,July,CUST0143,Central London,Iced Americano,Cold Drinks,3.2,0.5,3.04,0.5,2.54
+ORD47616,2024-07-19,7,Friday,7,July,CUST0169,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.48,0.88,2.6
+ORD47848,2024-07-20,8,Saturday,7,July,CUST0001,Central London,Chai Latte,Hot Coffee,3.9,1.5,3.89,1.5,2.39
+ORD48123,2024-07-22,8,Monday,7,July,CUST0014,Shoreditch,Croissant,Food,2.8,1.2,2.76,1.2,1.56
+ORD47964,2024-07-22,8,Monday,7,July,CUST0025,Central London,Flat White,Hot Coffee,3.5,0.85,3.46,0.85,2.61
+ORD48186,2024-07-22,10,Monday,7,July,CUST0034,Canary Wharf,Extra Shot,Add-ons,0.8,0.15,0.77,0.15,0.62
+ORD48179,2024-07-22,11,Monday,7,July,CUST0158,Canary Wharf,Extra Shot,Add-ons,0.8,0.15,0.76,0.15,0.61
+ORD48450,2024-07-23,11,Tuesday,7,July,CUST0060,Central London,Syrup,Add-ons,0.5,0.08,0.49,0.08,0.41
+ORD48988,2024-07-25,9,Thursday,7,July,CUST0055,Central London,Blueberry Muffin,Food,2.5,1.1,2.38,1.1,1.28
+ORD48828,2024-07-25,8,Thursday,7,July,CUST0070,Shoreditch,Cappuccino,Hot Coffee,3.5,0.88,3.46,0.88,2.58
+ORD49041,2024-07-25,10,Thursday,7,July,CUST0166,Central London,Extra Shot,Add-ons,0.8,0.15,0.79,0.15,0.64
+ORD48885,2024-07-25,10,Thursday,7,July,CUST0013,Canary Wharf,Espresso,Hot Coffee,2.2,0.4,2.14,0.4,1.74
+ORD49163,2024-07-26,11,Friday,7,July,CUST0009,Canary Wharf,Americano,Hot Coffee,2.8,0.45,2.68,0.45,2.23
+ORD49254,2024-07-26,8,Friday,7,July,CUST0167,Shoreditch,Avocado Toast,Food,6.5,3.8,6.34,3.8,2.54
+ORD49143,2024-07-26,12,Friday,7,July,CUST0172,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.71,0.9,2.81
+ORD49184,2024-07-26,8,Friday,7,July,CUST0121,Shoreditch,Mocha,Hot Coffee,4.2,1.6,4.07,1.6,2.47
+ORD49366,2024-07-27,8,Saturday,7,July,CUST0046,Canary Wharf,Iced Mocha,Cold Drinks,4.8,1.9,4.74,1.9,2.84
+ORD49400,2024-07-28,8,Sunday,7,July,CUST0083,Shoreditch,Latte,Hot Coffee,3.8,0.9,3.69,0.9,2.79
+ORD49694,2024-07-29,8,Monday,7,July,CUST0128,Central London,Oat Milk Upgrade,Add-ons,0.6,0.35,0.6,0.35,0.25
+ORD49701,2024-07-29,11,Monday,7,July,CUST0087,Shoreditch,Oat Milk Upgrade,Add-ons,0.6,0.35,0.6,0.35,0.25
+ORD49622,2024-07-29,10,Monday,7,July,CUST0048,Central London,Iced Americano,Cold Drinks,3.2,0.5,3.2,0.5,2.7
+ORD49549,2024-07-29,8,Monday,7,July,CUST0160,Canary Wharf,Americano,Hot Coffee,2.8,0.45,2.76,0.45,2.31
+ORD49558,2024-07-29,12,Monday,7,July,CUST0154,Canary Wharf,Americano,Hot Coffee,2.8,0.45,2.71,0.45,2.26
+ORD49902,2024-07-30,16,Tuesday,7,July,CUST0047,Canary Wharf,Croissant,Food,2.8,1.2,2.68,1.2,1.48
+ORD49794,2024-07-30,8,Tuesday,7,July,CUST0016,Shoreditch,Latte,Hot Coffee,3.8,0.9,3.64,0.9,2.74
+ORD49939,2024-07-30,8,Tuesday,7,July,CUST0158,Shoreditch,Matcha Latte,Specialty,4.8,2.3,4.75,2.3,2.45
+ORD50106,2024-07-31,12,Wednesday,7,July,CUST0106,Shoreditch,Iced Americano,Cold Drinks,3.2,0.5,3.1,0.5,2.6
+ORD50560,2024-08-02,8,Friday,8,August,CUST0057,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.72,0.9,2.82
+ORD50590,2024-08-02,7,Friday,8,August,CUST0027,Canary Wharf,Americano,Hot Coffee,2.8,0.45,2.68,0.45,2.23
+ORD50719,2024-08-02,10,Friday,8,August,CUST0160,Shoreditch,Turmeric Latte,Specialty,4.5,2.2,4.49,2.2,2.29
+ORD50611,2024-08-02,12,Friday,8,August,CUST0070,Central London,Espresso,Hot Coffee,2.2,0.4,2.14,0.4,1.74
+ORD50602,2024-08-02,8,Friday,8,August,CUST0028,Canary Wharf,Americano,Hot Coffee,2.8,0.45,2.71,0.45,2.26
+ORD50686,2024-08-02,17,Friday,8,August,CUST0050,Canary Wharf,Croissant,Food,2.8,1.2,2.77,1.2,1.57
+ORD50778,2024-08-03,9,Saturday,8,August,CUST0044,Central London,Latte,Hot Coffee,3.8,0.9,3.73,0.9,2.83
+ORD50826,2024-08-03,9,Saturday,8,August,CUST0102,Canary Wharf,Syrup,Add-ons,0.5,0.08,0.5,0.08,0.42
+ORD50842,2024-08-04,9,Sunday,8,August,CUST0017,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.42,0.88,2.54
+ORD50897,2024-08-04,17,Sunday,8,August,CUST0068,Shoreditch,Oat Milk Upgrade,Add-ons,0.6,0.35,0.58,0.35,0.23
+ORD51178,2024-08-05,9,Monday,8,August,CUST0094,Central London,Syrup,Add-ons,0.5,0.08,0.48,0.08,0.4
+ORD50924,2024-08-05,7,Monday,8,August,CUST0143,Central London,Flat White,Hot Coffee,3.5,0.85,3.42,0.85,2.57
+ORD51147,2024-08-05,15,Monday,8,August,CUST0090,Shoreditch,Oat Milk Upgrade,Add-ons,0.6,0.35,0.6,0.35,0.25
+ORD51067,2024-08-05,10,Monday,8,August,CUST0047,Canary Wharf,Iced Americano,Cold Drinks,3.2,0.5,3.12,0.5,2.62
+ORD51319,2024-08-06,11,Tuesday,8,August,CUST0127,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.89,0.95,2.94
+ORD51364,2024-08-06,8,Tuesday,8,August,CUST0049,Central London,Croissant,Food,2.8,1.2,2.69,1.2,1.49
+ORD51306,2024-08-06,9,Tuesday,8,August,CUST0016,Canary Wharf,Iced Latte,Cold Drinks,4.0,0.95,3.95,0.95,3.0
+ORD51363,2024-08-06,7,Tuesday,8,August,CUST0064,Central London,Croissant,Food,2.8,1.2,2.77,1.2,1.57
+ORD51269,2024-08-06,8,Tuesday,8,August,CUST0061,Shoreditch,Espresso,Hot Coffee,2.2,0.4,2.18,0.4,1.78
+ORD51369,2024-08-06,8,Tuesday,8,August,CUST0153,Central London,Croissant,Food,2.8,1.2,2.71,1.2,1.51
+ORD51679,2024-08-07,15,Wednesday,8,August,CUST0100,Central London,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD51712,2024-08-07,12,Wednesday,8,August,CUST0005,Central London,Syrup,Add-ons,0.5,0.08,0.48,0.08,0.4
+ORD51590,2024-08-07,8,Wednesday,8,August,CUST0077,Canary Wharf,Iced Latte,Cold Drinks,4.0,0.95,3.96,0.95,3.01
+ORD51540,2024-08-07,9,Wednesday,8,August,CUST0179,Canary Wharf,Americano,Hot Coffee,2.8,0.45,2.69,0.45,2.24
+ORD51964,2024-08-08,13,Thursday,8,August,CUST0041,Central London,Extra Shot,Add-ons,0.8,0.15,0.77,0.15,0.62
+ORD51915,2024-08-08,8,Thursday,8,August,CUST0076,Canary Wharf,Blueberry Muffin,Food,2.5,1.1,2.43,1.1,1.33
+ORD52140,2024-08-09,8,Friday,8,August,CUST0034,Canary Wharf,Frappuccino,Cold Drinks,5.2,2.1,5.19,2.1,3.09
+ORD52221,2024-08-09,9,Friday,8,August,CUST0042,Canary Wharf,Extra Shot,Add-ons,0.8,0.15,0.77,0.15,0.62
+ORD52367,2024-08-11,8,Sunday,8,August,CUST0088,Central London,Oat Milk Upgrade,Add-ons,0.6,0.35,0.6,0.35,0.25
+ORD52354,2024-08-11,8,Sunday,8,August,CUST0020,Shoreditch,Croissant,Food,2.8,1.2,2.79,1.2,1.59
+ORD52495,2024-08-12,8,Monday,8,August,CUST0138,Shoreditch,Iced Latte,Cold Drinks,4.0,0.95,3.88,0.95,2.93
+ORD52490,2024-08-12,7,Monday,8,August,CUST0036,Canary Wharf,Caramel Macchiato,Hot Coffee,4.5,1.75,4.48,1.75,2.73
+ORD52479,2024-08-12,17,Monday,8,August,CUST0091,Canary Wharf,Espresso,Hot Coffee,2.2,0.4,2.19,0.4,1.79
+ORD52647,2024-08-12,11,Monday,8,August,CUST0175,Central London,Syrup,Add-ons,0.5,0.08,0.48,0.08,0.4
+ORD52806,2024-08-13,8,Tuesday,8,August,CUST0062,Canary Wharf,Iced Americano,Cold Drinks,3.2,0.5,3.11,0.5,2.61
+ORD52706,2024-08-13,17,Tuesday,8,August,CUST0014,Shoreditch,Latte,Hot Coffee,3.8,0.9,3.72,0.9,2.82
+ORD52654,2024-08-13,7,Tuesday,8,August,CUST0126,Shoreditch,Flat White,Hot Coffee,3.5,0.85,3.41,0.85,2.56
+ORD52767,2024-08-13,12,Tuesday,8,August,CUST0146,Shoreditch,Mocha,Hot Coffee,4.2,1.6,4.04,1.6,2.44
+ORD52914,2024-08-13,9,Tuesday,8,August,CUST0015,Shoreditch,Syrup,Add-ons,0.5,0.08,0.49,0.08,0.41
+ORD52729,2024-08-13,9,Tuesday,8,August,CUST0079,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.67,0.9,2.77
+ORD52931,2024-08-14,9,Wednesday,8,August,CUST0076,Central London,Flat White,Hot Coffee,3.5,0.85,3.36,0.85,2.51
+ORD53419,2024-08-15,11,Thursday,8,August,CUST0163,Central London,Syrup,Add-ons,0.5,0.08,0.5,0.08,0.42
+ORD53388,2024-08-15,8,Thursday,8,August,CUST0147,Canary Wharf,Oat Milk Upgrade,Add-ons,0.6,0.35,0.57,0.35,0.22
+ORD53216,2024-08-15,9,Thursday,8,August,CUST0062,Canary Wharf,Flat White,Hot Coffee,3.5,0.85,3.44,0.85,2.59
+ORD53369,2024-08-15,11,Thursday,8,August,CUST0125,Central London,Egg & Cheese Wrap,Food,5.2,3.1,5.13,3.1,2.03
+ORD53379,2024-08-15,8,Thursday,8,August,CUST0011,Central London,Turmeric Latte,Specialty,4.5,2.2,4.4,2.2,2.2
+ORD53466,2024-08-16,12,Friday,8,August,CUST0067,Shoreditch,Latte,Hot Coffee,3.8,0.9,3.72,0.9,2.82
+ORD53455,2024-08-16,12,Friday,8,August,CUST0139,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.48,0.88,2.6
+ORD53597,2024-08-16,11,Friday,8,August,CUST0006,Central London,Granola Pot,Food,3.8,2.1,3.63,2.1,1.53
+ORD53591,2024-08-16,9,Friday,8,August,CUST0015,Shoreditch,Banana Bread,Food,2.8,1.3,2.74,1.3,1.44
+ORD53507,2024-08-16,7,Friday,8,August,CUST0128,Canary Wharf,Caramel Macchiato,Hot Coffee,4.5,1.75,4.46,1.75,2.71
+ORD53486,2024-08-16,8,Friday,8,August,CUST0154,Shoreditch,Americano,Hot Coffee,2.8,0.45,2.75,0.45,2.3
+ORD53777,2024-08-18,8,Sunday,8,August,CUST0049,Shoreditch,Oat Milk Upgrade,Add-ons,0.6,0.35,0.58,0.35,0.23
+ORD53848,2024-08-19,13,Monday,8,August,CUST0149,Central London,Latte,Hot Coffee,3.8,0.9,3.7,0.9,2.8
+ORD54007,2024-08-19,9,Monday,8,August,CUST0020,Canary Wharf,Extra Shot,Add-ons,0.8,0.15,0.78,0.15,0.63
+ORD53950,2024-08-19,10,Monday,8,August,CUST0102,Central London,Croissant,Food,2.8,1.2,2.72,1.2,1.52
+ORD54229,2024-08-20,8,Tuesday,8,August,CUST0128,Central London,Iced Americano,Cold Drinks,3.2,0.5,3.05,0.5,2.55
+ORD54254,2024-08-20,16,Tuesday,8,August,CUST0171,Shoreditch,Croissant,Food,2.8,1.2,2.67,1.2,1.47
+ORD54199,2024-08-20,13,Tuesday,8,August,CUST0162,Canary Wharf,Iced Latte,Cold Drinks,4.0,0.95,3.98,0.95,3.03
+ORD54439,2024-08-21,10,Wednesday,8,August,CUST0180,Canary Wharf,Americano,Hot Coffee,2.8,0.45,2.69,0.45,2.24
+ORD54531,2024-08-21,9,Wednesday,8,August,CUST0013,Central London,Blueberry Muffin,Food,2.5,1.1,2.38,1.1,1.28
+ORD54503,2024-08-21,8,Wednesday,8,August,CUST0100,Central London,Smoothie,Cold Drinks,4.5,2.2,4.32,2.2,2.12
+ORD54407,2024-08-21,8,Wednesday,8,August,CUST0103,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.7,0.9,2.8
+ORD54501,2024-08-21,16,Wednesday,8,August,CUST0114,Central London,Iced Mocha,Cold Drinks,4.8,1.9,4.72,1.9,2.82
+ORD54799,2024-08-22,9,Thursday,8,August,CUST0012,Central London,Blueberry Muffin,Food,2.5,1.1,2.43,1.1,1.33
+ORD54742,2024-08-22,11,Thursday,8,August,CUST0102,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.86,0.95,2.91
+ORD55062,2024-08-23,17,Friday,8,August,CUST0060,Central London,Oat Milk Upgrade,Add-ons,0.6,0.35,0.58,0.35,0.23
+ORD54878,2024-08-23,12,Friday,8,August,CUST0037,Shoreditch,Flat White,Hot Coffee,3.5,0.85,3.38,0.85,2.53
+ORD54980,2024-08-23,10,Friday,8,August,CUST0008,Shoreditch,Iced Latte,Cold Drinks,4.0,0.95,3.87,0.95,2.92
+ORD55163,2024-08-24,9,Saturday,8,August,CUST0095,Shoreditch,Oat Milk Upgrade,Add-ons,0.6,0.35,0.6,0.35,0.25
+ORD55239,2024-08-25,12,Sunday,8,August,CUST0055,Central London,Syrup,Add-ons,0.5,0.08,0.49,0.08,0.41
+ORD55179,2024-08-25,15,Sunday,8,August,CUST0123,Canary Wharf,Flat White,Hot Coffee,3.5,0.85,3.33,0.85,2.48
+ORD55373,2024-08-26,8,Monday,8,August,CUST0148,Shoreditch,Iced Latte,Cold Drinks,4.0,0.95,3.85,0.95,2.9
+ORD55244,2024-08-26,12,Monday,8,August,CUST0037,Central London,Flat White,Hot Coffee,3.5,0.85,3.44,0.85,2.59
+ORD55455,2024-08-26,9,Monday,8,August,CUST0082,Canary Wharf,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD55442,2024-08-26,9,Monday,8,August,CUST0015,Shoreditch,Egg & Cheese Wrap,Food,5.2,3.1,5.07,3.1,1.97
+ORD55385,2024-08-26,17,Monday,8,August,CUST0170,Shoreditch,Iced Americano,Cold Drinks,3.2,0.5,3.16,0.5,2.66
+ORD55466,2024-08-26,9,Monday,8,August,CUST0086,Central London,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD55644,2024-08-27,9,Tuesday,8,August,CUST0120,Shoreditch,Iced Americano,Cold Drinks,3.2,0.5,3.14,0.5,2.64
+ORD55690,2024-08-27,7,Tuesday,8,August,CUST0042,Canary Wharf,Blueberry Muffin,Food,2.5,1.1,2.44,1.1,1.34
+ORD55996,2024-08-28,8,Wednesday,8,August,CUST0023,Canary Wharf,Banana Bread,Food,2.8,1.3,2.67,1.3,1.37
+ORD55828,2024-08-28,10,Wednesday,8,August,CUST0067,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.42,0.88,2.54
+ORD55930,2024-08-28,17,Wednesday,8,August,CUST0155,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.94,0.95,2.99
+ORD55923,2024-08-28,12,Wednesday,8,August,CUST0156,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.96,0.95,3.01
+ORD55907,2024-08-28,12,Wednesday,8,August,CUST0057,Central London,Mocha,Hot Coffee,4.2,1.6,4.03,1.6,2.43
+ORD55776,2024-08-28,8,Wednesday,8,August,CUST0123,Canary Wharf,Flat White,Hot Coffee,3.5,0.85,3.46,0.85,2.61
+ORD55919,2024-08-28,13,Wednesday,8,August,CUST0082,Canary Wharf,Iced Latte,Cold Drinks,4.0,0.95,3.85,0.95,2.9
+ORD55871,2024-08-28,9,Wednesday,8,August,CUST0092,Shoreditch,Latte,Hot Coffee,3.8,0.9,3.74,0.9,2.84
+ORD55897,2024-08-28,8,Wednesday,8,August,CUST0042,Canary Wharf,Espresso,Hot Coffee,2.2,0.4,2.18,0.4,1.78
+ORD55782,2024-08-28,8,Wednesday,8,August,CUST0115,Central London,Flat White,Hot Coffee,3.5,0.85,3.36,0.85,2.51
+ORD55925,2024-08-28,11,Wednesday,8,August,CUST0035,Canary Wharf,Iced Latte,Cold Drinks,4.0,0.95,3.91,0.95,2.96
+ORD56179,2024-08-29,13,Thursday,8,August,CUST0117,Shoreditch,Mocha,Hot Coffee,4.2,1.6,4.06,1.6,2.46
+ORD56148,2024-08-29,8,Thursday,8,August,CUST0176,Central London,Americano,Hot Coffee,2.8,0.45,2.7,0.45,2.25
+ORD56229,2024-08-29,10,Thursday,8,August,CUST0017,Central London,Iced Americano,Cold Drinks,3.2,0.5,3.16,0.5,2.66
+ORD56334,2024-08-29,9,Thursday,8,August,CUST0037,Central London,Extra Shot,Add-ons,0.8,0.15,0.78,0.15,0.63
+ORD56363,2024-08-30,12,Friday,8,August,CUST0043,Central London,Flat White,Hot Coffee,3.5,0.85,3.47,0.85,2.62
+ORD56490,2024-08-30,13,Friday,8,August,CUST0023,Shoreditch,Frappuccino,Cold Drinks,5.2,2.1,5.15,2.1,3.05
+ORD56462,2024-08-30,16,Friday,8,August,CUST0009,Central London,Mocha,Hot Coffee,4.2,1.6,4.01,1.6,2.41
+ORD56374,2024-08-30,12,Friday,8,August,CUST0165,Shoreditch,Flat White,Hot Coffee,3.5,0.85,3.34,0.85,2.49
+ORD56435,2024-08-30,8,Friday,8,August,CUST0105,Central London,Americano,Hot Coffee,2.8,0.45,2.79,0.45,2.34
+ORD56638,2024-08-31,8,Saturday,8,August,CUST0006,Canary Wharf,Caramel Macchiato,Hot Coffee,4.5,1.75,4.29,1.75,2.54
+ORD56613,2024-08-31,12,Saturday,8,August,CUST0159,Shoreditch,Cappuccino,Hot Coffee,3.5,0.88,3.35,0.88,2.47
+ORD56693,2024-09-01,9,Sunday,9,September,CUST0150,Central London,Americano,Hot Coffee,2.8,0.45,2.75,0.45,2.3
+ORD56730,2024-09-01,9,Sunday,9,September,CUST0149,Canary Wharf,Banana Bread,Food,2.8,1.3,2.76,1.3,1.46
+ORD56695,2024-09-01,16,Sunday,9,September,CUST0033,Shoreditch,Espresso,Hot Coffee,2.2,0.4,2.17,0.4,1.77
+ORD56864,2024-09-02,17,Monday,9,September,CUST0103,Canary Wharf,Americano,Hot Coffee,2.8,0.45,2.69,0.45,2.24
+ORD56844,2024-09-02,7,Monday,9,September,CUST0138,Central London,Americano,Hot Coffee,2.8,0.45,2.76,0.45,2.31
+ORD56836,2024-09-02,9,Monday,9,September,CUST0028,Shoreditch,Latte,Hot Coffee,3.8,0.9,3.61,0.9,2.71
+ORD56792,2024-09-02,8,Monday,9,September,CUST0130,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.42,0.88,2.54
+ORD56850,2024-09-02,9,Monday,9,September,CUST0155,Central London,Americano,Hot Coffee,2.8,0.45,2.72,0.45,2.27
+ORD56978,2024-09-02,11,Monday,9,September,CUST0116,Central London,Iced Mocha,Cold Drinks,4.8,1.9,4.6,1.9,2.7
+ORD56787,2024-09-02,10,Monday,9,September,CUST0122,Canary Wharf,Cappuccino,Hot Coffee,3.5,0.88,3.35,0.88,2.47
+ORD56814,2024-09-02,13,Monday,9,September,CUST0019,Central London,Latte,Hot Coffee,3.8,0.9,3.68,0.9,2.78
+ORD57217,2024-09-03,8,Tuesday,9,September,CUST0175,Central London,Americano,Hot Coffee,2.8,0.45,2.69,0.45,2.24
+ORD57261,2024-09-03,10,Tuesday,9,September,CUST0116,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.9,0.95,2.95
+ORD57301,2024-09-03,10,Tuesday,9,September,CUST0051,Central London,Frappuccino,Cold Drinks,5.2,2.1,5.04,2.1,2.94
+ORD57419,2024-09-03,7,Tuesday,9,September,CUST0060,Central London,Extra Shot,Add-ons,0.8,0.15,0.78,0.15,0.63
+ORD57394,2024-09-03,7,Tuesday,9,September,CUST0018,Canary Wharf,Oat Milk Upgrade,Add-ons,0.6,0.35,0.57,0.35,0.22
+ORD57783,2024-09-04,12,Wednesday,9,September,CUST0145,Canary Wharf,Syrup,Add-ons,0.5,0.08,0.48,0.08,0.4
+ORD57696,2024-09-04,10,Wednesday,9,September,CUST0136,Central London,Banana Bread,Food,2.8,1.3,2.78,1.3,1.48
+ORD57567,2024-09-04,7,Wednesday,9,September,CUST0108,Central London,Americano,Hot Coffee,2.8,0.45,2.7,0.45,2.25
+ORD57658,2024-09-04,10,Wednesday,9,September,CUST0064,Canary Wharf,Frappuccino,Cold Drinks,5.2,2.1,5.18,2.1,3.08
+ORD57707,2024-09-04,8,Wednesday,9,September,CUST0016,Canary Wharf,Avocado Toast,Food,6.5,3.8,6.41,3.8,2.61
+ORD57839,2024-09-05,7,Thursday,9,September,CUST0175,Shoreditch,Cappuccino,Hot Coffee,3.5,0.88,3.37,0.88,2.49
+ORD58011,2024-09-05,7,Thursday,9,September,CUST0099,Canary Wharf,Smoothie,Cold Drinks,4.5,2.2,4.29,2.2,2.09
+ORD57954,2024-09-05,9,Thursday,9,September,CUST0004,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.94,0.95,2.99
+ORD57873,2024-09-05,16,Thursday,9,September,CUST0014,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.73,0.9,2.83
+ORD58096,2024-09-05,8,Thursday,9,September,CUST0058,Central London,Turmeric Latte,Specialty,4.5,2.2,4.39,2.2,2.19
+ORD58005,2024-09-05,16,Thursday,9,September,CUST0022,Canary Wharf,Iced Mocha,Cold Drinks,4.8,1.9,4.75,1.9,2.85
+ORD57903,2024-09-05,7,Thursday,9,September,CUST0090,Canary Wharf,Americano,Hot Coffee,2.8,0.45,2.7,0.45,2.25
+ORD58246,2024-09-06,9,Friday,9,September,CUST0029,Central London,Americano,Hot Coffee,2.8,0.45,2.79,0.45,2.34
+ORD58311,2024-09-06,8,Friday,9,September,CUST0004,Canary Wharf,Frappuccino,Cold Drinks,5.2,2.1,5.01,2.1,2.91
+ORD58179,2024-09-06,11,Friday,9,September,CUST0023,Canary Wharf,Flat White,Hot Coffee,3.5,0.85,3.35,0.85,2.5
+ORD58516,2024-09-07,10,Saturday,9,September,CUST0050,Central London,Avocado Toast,Food,6.5,3.8,6.35,3.8,2.55
+ORD58474,2024-09-07,13,Saturday,9,September,CUST0030,Shoreditch,Americano,Hot Coffee,2.8,0.45,2.71,0.45,2.26
+ORD58566,2024-09-08,7,Sunday,9,September,CUST0036,Canary Wharf,Americano,Hot Coffee,2.8,0.45,2.69,0.45,2.24
+ORD58598,2024-09-08,11,Sunday,9,September,CUST0127,Central London,Croissant,Food,2.8,1.2,2.79,1.2,1.59
+ORD58997,2024-09-09,8,Monday,9,September,CUST0072,Central London,Extra Shot,Add-ons,0.8,0.15,0.8,0.15,0.65
+ORD58821,2024-09-09,8,Monday,9,September,CUST0079,Canary Wharf,Caramel Macchiato,Hot Coffee,4.5,1.75,4.39,1.75,2.64
+ORD58682,2024-09-09,8,Monday,9,September,CUST0042,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.49,0.88,2.61
+ORD58758,2024-09-09,15,Monday,9,September,CUST0173,Shoreditch,Americano,Hot Coffee,2.8,0.45,2.77,0.45,2.32
+ORD58832,2024-09-09,7,Monday,9,September,CUST0150,Canary Wharf,Iced Latte,Cold Drinks,4.0,0.95,3.84,0.95,2.89
+ORD59124,2024-09-10,7,Tuesday,9,September,CUST0085,Shoreditch,Mocha,Hot Coffee,4.2,1.6,4.01,1.6,2.41
+ORD59239,2024-09-10,9,Tuesday,9,September,CUST0102,Central London,Blueberry Muffin,Food,2.5,1.1,2.46,1.1,1.36
+ORD59233,2024-09-10,9,Tuesday,9,September,CUST0017,Canary Wharf,Blueberry Muffin,Food,2.5,1.1,2.49,1.1,1.39
+ORD59129,2024-09-10,8,Tuesday,9,September,CUST0140,Central London,Mocha,Hot Coffee,4.2,1.6,4.01,1.6,2.41
+ORD59040,2024-09-10,13,Tuesday,9,September,CUST0096,Canary Wharf,Flat White,Hot Coffee,3.5,0.85,3.4,0.85,2.55
+ORD59113,2024-09-10,12,Tuesday,9,September,CUST0041,Central London,Espresso,Hot Coffee,2.2,0.4,2.11,0.4,1.71
+ORD59196,2024-09-10,11,Tuesday,9,September,CUST0008,Canary Wharf,Frappuccino,Cold Drinks,5.2,2.1,4.99,2.1,2.89
+ORD59107,2024-09-10,7,Tuesday,9,September,CUST0051,Central London,Americano,Hot Coffee,2.8,0.45,2.75,0.45,2.3
+ORD59259,2024-09-10,12,Tuesday,9,September,CUST0071,Central London,Granola Pot,Food,3.8,2.1,3.63,2.1,1.53
+ORD59533,2024-09-11,8,Wednesday,9,September,CUST0041,Canary Wharf,Croissant,Food,2.8,1.2,2.74,1.2,1.54
+ORD59343,2024-09-11,10,Wednesday,9,September,CUST0001,Central London,Flat White,Hot Coffee,3.5,0.85,3.42,0.85,2.57
+ORD59587,2024-09-11,11,Wednesday,9,September,CUST0011,Central London,Banana Bread,Food,2.8,1.3,2.7,1.3,1.4
+ORD59447,2024-09-11,11,Wednesday,9,September,CUST0121,Central London,Americano,Hot Coffee,2.8,0.45,2.79,0.45,2.34
+ORD59358,2024-09-11,10,Wednesday,9,September,CUST0009,Canary Wharf,Cappuccino,Hot Coffee,3.5,0.88,3.35,0.88,2.47
+ORD59663,2024-09-11,10,Wednesday,9,September,CUST0179,Central London,Extra Shot,Add-ons,0.8,0.15,0.78,0.15,0.63
+ORD59705,2024-09-12,10,Thursday,9,September,CUST0138,Central London,Flat White,Hot Coffee,3.5,0.85,3.37,0.85,2.52
+ORD59974,2024-09-12,15,Thursday,9,September,CUST0118,Canary Wharf,Syrup,Add-ons,0.5,0.08,0.48,0.08,0.4
+ORD59752,2024-09-12,10,Thursday,9,September,CUST0152,Canary Wharf,Americano,Hot Coffee,2.8,0.45,2.76,0.45,2.31
+ORD59808,2024-09-12,12,Thursday,9,September,CUST0013,Canary Wharf,Mocha,Hot Coffee,4.2,1.6,4.09,1.6,2.49
+ORD60195,2024-09-13,14,Friday,9,September,CUST0013,Central London,Banana Bread,Food,2.8,1.3,2.68,1.3,1.38
+ORD60086,2024-09-13,15,Friday,9,September,CUST0080,Shoreditch,Americano,Hot Coffee,2.8,0.45,2.74,0.45,2.29
+ORD60084,2024-09-13,9,Friday,9,September,CUST0064,Canary Wharf,Americano,Hot Coffee,2.8,0.45,2.72,0.45,2.27
+ORD60206,2024-09-13,14,Friday,9,September,CUST0075,Canary Wharf,Egg & Cheese Wrap,Food,5.2,3.1,5.09,3.1,1.99
+ORD60256,2024-09-13,8,Friday,9,September,CUST0040,Central London,Syrup,Add-ons,0.5,0.08,0.49,0.08,0.41
+ORD60212,2024-09-13,8,Friday,9,September,CUST0180,Shoreditch,Matcha Latte,Specialty,4.8,2.3,4.75,2.3,2.45
+ORD60033,2024-09-13,10,Friday,9,September,CUST0014,Canary Wharf,Cappuccino,Hot Coffee,3.5,0.88,3.48,0.88,2.6
+ORD60132,2024-09-13,17,Friday,9,September,CUST0128,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.8,0.95,2.85
+ORD60130,2024-09-13,7,Friday,9,September,CUST0063,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.98,0.95,3.03
+ORD60291,2024-09-14,11,Saturday,9,September,CUST0086,Central London,Americano,Hot Coffee,2.8,0.45,2.79,0.45,2.34
+ORD60753,2024-09-16,10,Monday,9,September,CUST0177,Central London,Extra Shot,Add-ons,0.8,0.15,0.77,0.15,0.62
+ORD60782,2024-09-16,12,Monday,9,September,CUST0130,Central London,Syrup,Add-ons,0.5,0.08,0.48,0.08,0.4
+ORD60785,2024-09-16,9,Monday,9,September,CUST0092,Shoreditch,Syrup,Add-ons,0.5,0.08,0.49,0.08,0.41
+ORD60614,2024-09-16,11,Monday,9,September,CUST0157,Canary Wharf,Iced Americano,Cold Drinks,3.2,0.5,3.1,0.5,2.6
+ORD60833,2024-09-17,8,Tuesday,9,September,CUST0173,Canary Wharf,Flat White,Hot Coffee,3.5,0.85,3.48,0.85,2.63
+ORD60802,2024-09-17,12,Tuesday,9,September,CUST0107,Central London,Flat White,Hot Coffee,3.5,0.85,3.34,0.85,2.49
+ORD61074,2024-09-17,8,Tuesday,9,September,CUST0082,Canary Wharf,Matcha Latte,Specialty,4.8,2.3,4.74,2.3,2.44
+ORD61079,2024-09-17,11,Tuesday,9,September,CUST0052,Canary Wharf,Oat Milk Upgrade,Add-ons,0.6,0.35,0.57,0.35,0.22
+ORD61278,2024-09-18,8,Wednesday,9,September,CUST0025,Shoreditch,Americano,Hot Coffee,2.8,0.45,2.67,0.45,2.22
+ORD61383,2024-09-18,7,Wednesday,9,September,CUST0036,Canary Wharf,Croissant,Food,2.8,1.2,2.68,1.2,1.48
+ORD61457,2024-09-18,9,Wednesday,9,September,CUST0001,Shoreditch,Oat Milk Upgrade,Add-ons,0.6,0.35,0.6,0.35,0.25
+ORD61492,2024-09-18,9,Wednesday,9,September,CUST0073,Central London,Extra Shot,Add-ons,0.8,0.15,0.76,0.15,0.61
+ORD61491,2024-09-18,11,Wednesday,9,September,CUST0066,Central London,Extra Shot,Add-ons,0.8,0.15,0.79,0.15,0.64
+ORD61170,2024-09-18,13,Wednesday,9,September,CUST0143,Central London,Flat White,Hot Coffee,3.5,0.85,3.38,0.85,2.53
+ORD61376,2024-09-18,13,Wednesday,9,September,CUST0006,Central London,Croissant,Food,2.8,1.2,2.67,1.2,1.47
+ORD61762,2024-09-19,8,Thursday,9,September,CUST0126,Canary Wharf,Blueberry Muffin,Food,2.5,1.1,2.38,1.1,1.28
+ORD61640,2024-09-19,8,Thursday,9,September,CUST0077,Canary Wharf,Americano,Hot Coffee,2.8,0.45,2.73,0.45,2.28
+ORD61736,2024-09-19,11,Thursday,9,September,CUST0162,Canary Wharf,Smoothie,Cold Drinks,4.5,2.2,4.37,2.2,2.17
+ORD61771,2024-09-19,7,Thursday,9,September,CUST0179,Canary Wharf,Blueberry Muffin,Food,2.5,1.1,2.44,1.1,1.34
+ORD61621,2024-09-19,7,Thursday,9,September,CUST0085,Canary Wharf,Americano,Hot Coffee,2.8,0.45,2.74,0.45,2.29
+ORD61636,2024-09-19,16,Thursday,9,September,CUST0154,Shoreditch,Americano,Hot Coffee,2.8,0.45,2.7,0.45,2.25
+ORD61929,2024-09-20,10,Friday,9,September,CUST0002,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.37,0.88,2.49
+ORD62056,2024-09-20,12,Friday,9,September,CUST0161,Central London,Iced Americano,Cold Drinks,3.2,0.5,3.1,0.5,2.6
+ORD62006,2024-09-20,9,Friday,9,September,CUST0094,Canary Wharf,Espresso,Hot Coffee,2.2,0.4,2.09,0.4,1.69
+ORD62123,2024-09-20,7,Friday,9,September,CUST0021,Canary Wharf,Matcha Latte,Specialty,4.8,2.3,4.58,2.3,2.28
+ORD62140,2024-09-20,10,Friday,9,September,CUST0100,Central London,Oat Milk Upgrade,Add-ons,0.6,0.35,0.58,0.35,0.23
+ORD62243,2024-09-21,9,Saturday,9,September,CUST0154,Canary Wharf,Blueberry Muffin,Food,2.5,1.1,2.39,1.1,1.29
+ORD62236,2024-09-21,9,Saturday,9,September,CUST0003,Central London,Croissant,Food,2.8,1.2,2.71,1.2,1.51
+ORD62232,2024-09-21,11,Saturday,9,September,CUST0094,Shoreditch,Iced Mocha,Cold Drinks,4.8,1.9,4.63,1.9,2.73
+ORD62280,2024-09-22,13,Sunday,9,September,CUST0052,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.44,0.88,2.56
+ORD62498,2024-09-23,10,Monday,9,September,CUST0158,Central London,Espresso,Hot Coffee,2.2,0.4,2.2,0.4,1.8
+ORD62730,2024-09-23,9,Monday,9,September,CUST0022,Canary Wharf,Syrup,Add-ons,0.5,0.08,0.48,0.08,0.4
+ORD62669,2024-09-23,12,Monday,9,September,CUST0170,Central London,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD62631,2024-09-23,14,Monday,9,September,CUST0064,Central London,Banana Bread,Food,2.8,1.3,2.71,1.3,1.41
+ORD62508,2024-09-23,16,Monday,9,September,CUST0046,Shoreditch,Mocha,Hot Coffee,4.2,1.6,4.04,1.6,2.44
+ORD62857,2024-09-24,9,Tuesday,9,September,CUST0051,Canary Wharf,Espresso,Hot Coffee,2.2,0.4,2.15,0.4,1.75
+ORD62963,2024-09-24,10,Tuesday,9,September,CUST0149,Canary Wharf,Croissant,Food,2.8,1.2,2.72,1.2,1.52
+ORD62774,2024-09-24,9,Tuesday,9,September,CUST0032,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.41,0.88,2.53
+ORD62931,2024-09-24,7,Tuesday,9,September,CUST0177,Canary Wharf,Iced Americano,Cold Drinks,3.2,0.5,3.11,0.5,2.61
+ORD63428,2024-09-25,12,Wednesday,9,September,CUST0048,Central London,Extra Shot,Add-ons,0.8,0.15,0.78,0.15,0.63
+ORD63218,2024-09-25,9,Wednesday,9,September,CUST0100,Central London,Americano,Hot Coffee,2.8,0.45,2.71,0.45,2.26
+ORD63416,2024-09-25,8,Wednesday,9,September,CUST0054,Shoreditch,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD63446,2024-09-25,13,Wednesday,9,September,CUST0027,Canary Wharf,Extra Shot,Add-ons,0.8,0.15,0.79,0.15,0.64
+ORD63296,2024-09-25,7,Wednesday,9,September,CUST0038,Shoreditch,Iced Americano,Cold Drinks,3.2,0.5,3.16,0.5,2.66
+ORD63407,2024-09-25,8,Wednesday,9,September,CUST0143,Canary Wharf,Oat Milk Upgrade,Add-ons,0.6,0.35,0.6,0.35,0.25
+ORD63114,2024-09-25,9,Wednesday,9,September,CUST0092,Central London,Flat White,Hot Coffee,3.5,0.85,3.47,0.85,2.62
+ORD63267,2024-09-25,10,Wednesday,9,September,CUST0054,Shoreditch,Mocha,Hot Coffee,4.2,1.6,4.14,1.6,2.54
+ORD63307,2024-09-25,8,Wednesday,9,September,CUST0121,Canary Wharf,Frappuccino,Cold Drinks,5.2,2.1,5.06,2.1,2.96
+ORD63343,2024-09-25,17,Wednesday,9,September,CUST0084,Central London,Blueberry Muffin,Food,2.5,1.1,2.38,1.1,1.28
+ORD63586,2024-09-26,16,Thursday,9,September,CUST0051,Central London,Mocha,Hot Coffee,4.2,1.6,4.07,1.6,2.47
+ORD63639,2024-09-26,8,Thursday,9,September,CUST0015,Central London,Iced Americano,Cold Drinks,3.2,0.5,3.12,0.5,2.62
+ORD63644,2024-09-26,8,Thursday,9,September,CUST0092,Canary Wharf,Frappuccino,Cold Drinks,5.2,2.1,5.14,2.1,3.04
+ORD63555,2024-09-26,13,Thursday,9,September,CUST0093,Shoreditch,Americano,Hot Coffee,2.8,0.45,2.69,0.45,2.24
+ORD63686,2024-09-26,9,Thursday,9,September,CUST0118,Canary Wharf,Croissant,Food,2.8,1.2,2.7,1.2,1.5
+ORD63603,2024-09-26,7,Thursday,9,September,CUST0040,Canary Wharf,Chai Latte,Hot Coffee,3.9,1.5,3.77,1.5,2.27
+ORD63858,2024-09-27,7,Friday,9,September,CUST0074,Canary Wharf,Cappuccino,Hot Coffee,3.5,0.88,3.49,0.88,2.61
+ORD64011,2024-09-27,7,Friday,9,September,CUST0140,Shoreditch,Blueberry Muffin,Food,2.5,1.1,2.42,1.1,1.32
+ORD64016,2024-09-27,10,Friday,9,September,CUST0175,Central London,Banana Bread,Food,2.8,1.3,2.67,1.3,1.37
+ORD63967,2024-09-27,9,Friday,9,September,CUST0051,Canary Wharf,Frappuccino,Cold Drinks,5.2,2.1,5.18,2.1,3.08
+ORD63950,2024-09-27,7,Friday,9,September,CUST0131,Central London,Iced Americano,Cold Drinks,3.2,0.5,3.16,0.5,2.66
+ORD64120,2024-09-28,9,Saturday,9,September,CUST0127,Shoreditch,Mocha,Hot Coffee,4.2,1.6,4.01,1.6,2.41
+ORD64157,2024-09-28,8,Saturday,9,September,CUST0108,Central London,Blueberry Muffin,Food,2.5,1.1,2.41,1.1,1.31
+ORD64134,2024-09-28,8,Saturday,9,September,CUST0025,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.88,0.95,2.93
+ORD64216,2024-09-29,17,Sunday,9,September,CUST0038,Central London,Americano,Hot Coffee,2.8,0.45,2.7,0.45,2.25
+ORD64269,2024-09-29,8,Sunday,9,September,CUST0035,Central London,Blueberry Muffin,Food,2.5,1.1,2.44,1.1,1.34
+ORD64207,2024-09-29,8,Sunday,9,September,CUST0056,Shoreditch,Latte,Hot Coffee,3.8,0.9,3.79,0.9,2.89
+ORD64458,2024-09-30,11,Monday,9,September,CUST0061,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.97,0.95,3.02
+ORD64338,2024-09-30,16,Monday,9,September,CUST0012,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.37,0.88,2.49
+ORD64547,2024-09-30,12,Monday,9,September,CUST0117,Central London,Granola Pot,Food,3.8,2.1,3.72,2.1,1.62
+ORD64624,2024-09-30,10,Monday,9,September,CUST0133,Central London,Syrup,Add-ons,0.5,0.08,0.5,0.08,0.42
+ORD64408,2024-09-30,10,Monday,9,September,CUST0124,Shoreditch,Americano,Hot Coffee,2.8,0.45,2.79,0.45,2.34
+ORD64526,2024-09-30,9,Monday,9,September,CUST0087,Central London,Blueberry Muffin,Food,2.5,1.1,2.39,1.1,1.29
+ORD64765,2024-10-01,9,Tuesday,10,October,CUST0092,Central London,Espresso,Hot Coffee,2.2,0.4,2.09,0.4,1.69
+ORD64975,2024-10-01,11,Tuesday,10,October,CUST0032,Shoreditch,Extra Shot,Add-ons,0.8,0.15,0.76,0.15,0.61
+ORD64702,2024-10-01,7,Tuesday,10,October,CUST0125,Central London,Latte,Hot Coffee,3.8,0.9,3.62,0.9,2.72
+ORD64638,2024-10-01,8,Tuesday,10,October,CUST0104,Central London,Flat White,Hot Coffee,3.5,0.85,3.47,0.85,2.62
+ORD65086,2024-10-02,9,Wednesday,10,October,CUST0160,Central London,Latte,Hot Coffee,3.8,0.9,3.67,0.9,2.77
+ORD65568,2024-10-03,7,Thursday,10,October,CUST0138,Canary Wharf,Frappuccino,Cold Drinks,5.2,2.1,5.12,2.1,3.02
+ORD65675,2024-10-03,9,Thursday,10,October,CUST0104,Shoreditch,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD65380,2024-10-03,13,Thursday,10,October,CUST0045,Shoreditch,Flat White,Hot Coffee,3.5,0.85,3.36,0.85,2.51
+ORD65422,2024-10-03,11,Thursday,10,October,CUST0063,Shoreditch,Latte,Hot Coffee,3.8,0.9,3.66,0.9,2.76
+ORD65743,2024-10-04,11,Friday,10,October,CUST0120,Shoreditch,Flat White,Hot Coffee,3.5,0.85,3.47,0.85,2.62
+ORD65758,2024-10-04,9,Friday,10,October,CUST0017,Central London,Flat White,Hot Coffee,3.5,0.85,3.48,0.85,2.63
+ORD65992,2024-10-04,8,Friday,10,October,CUST0137,Central London,Extra Shot,Add-ons,0.8,0.15,0.8,0.15,0.65
+ORD65898,2024-10-04,12,Friday,10,October,CUST0119,Canary Wharf,Iced Americano,Cold Drinks,3.2,0.5,3.17,0.5,2.67
+ORD66151,2024-10-06,14,Sunday,10,October,CUST0163,Central London,Espresso,Hot Coffee,2.2,0.4,2.2,0.4,1.8
+ORD66492,2024-10-07,9,Monday,10,October,CUST0115,Shoreditch,Egg & Cheese Wrap,Food,5.2,3.1,5.06,3.1,1.96
+ORD66209,2024-10-07,12,Monday,10,October,CUST0166,Shoreditch,Flat White,Hot Coffee,3.5,0.85,3.39,0.85,2.54
+ORD66389,2024-10-07,9,Monday,10,October,CUST0019,Shoreditch,Iced Latte,Cold Drinks,4.0,0.95,3.87,0.95,2.92
+ORD66413,2024-10-07,16,Monday,10,October,CUST0001,Central London,Iced Americano,Cold Drinks,3.2,0.5,3.07,0.5,2.57
+ORD66456,2024-10-07,8,Monday,10,October,CUST0164,Central London,Croissant,Food,2.8,1.2,2.67,1.2,1.47
+ORD66477,2024-10-07,9,Monday,10,October,CUST0076,Central London,Banana Bread,Food,2.8,1.3,2.75,1.3,1.45
+ORD66644,2024-10-08,8,Tuesday,10,October,CUST0142,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.34,0.88,2.46
+ORD66810,2024-10-08,12,Tuesday,10,October,CUST0124,Central London,Blueberry Muffin,Food,2.5,1.1,2.44,1.1,1.34
+ORD66891,2024-10-08,7,Tuesday,10,October,CUST0115,Central London,Extra Shot,Add-ons,0.8,0.15,0.77,0.15,0.62
+ORD66636,2024-10-08,11,Tuesday,10,October,CUST0131,Canary Wharf,Cappuccino,Hot Coffee,3.5,0.88,3.34,0.88,2.46
+ORD67143,2024-10-09,7,Wednesday,10,October,CUST0040,Central London,Frappuccino,Cold Drinks,5.2,2.1,5.03,2.1,2.93
+ORD67128,2024-10-09,7,Wednesday,10,October,CUST0155,Central London,Iced Americano,Cold Drinks,3.2,0.5,3.09,0.5,2.59
+ORD67001,2024-10-09,14,Wednesday,10,October,CUST0127,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.45,0.88,2.57
+ORD67589,2024-10-10,11,Thursday,10,October,CUST0164,Canary Wharf,Oat Milk Upgrade,Add-ons,0.6,0.35,0.58,0.35,0.23
+ORD67502,2024-10-10,8,Thursday,10,October,CUST0103,Central London,Croissant,Food,2.8,1.2,2.72,1.2,1.52
+ORD67444,2024-10-10,8,Thursday,10,October,CUST0080,Canary Wharf,Chai Latte,Hot Coffee,3.9,1.5,3.82,1.5,2.32
+ORD67512,2024-10-10,9,Thursday,10,October,CUST0131,Canary Wharf,Croissant,Food,2.8,1.2,2.66,1.2,1.46
+ORD67585,2024-10-10,13,Thursday,10,October,CUST0031,Shoreditch,Oat Milk Upgrade,Add-ons,0.6,0.35,0.58,0.35,0.23
+ORD67454,2024-10-10,8,Thursday,10,October,CUST0175,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.82,0.95,2.87
+ORD67823,2024-10-11,10,Friday,10,October,CUST0158,Canary Wharf,Frappuccino,Cold Drinks,5.2,2.1,5.18,2.1,3.08
+ORD67744,2024-10-11,9,Friday,10,October,CUST0048,Central London,Americano,Hot Coffee,2.8,0.45,2.74,0.45,2.29
+ORD67781,2024-10-11,10,Friday,10,October,CUST0049,Canary Wharf,Chai Latte,Hot Coffee,3.9,1.5,3.79,1.5,2.29
+ORD67623,2024-10-11,17,Friday,10,October,CUST0122,Canary Wharf,Flat White,Hot Coffee,3.5,0.85,3.5,0.85,2.65
+ORD67886,2024-10-11,8,Friday,10,October,CUST0123,Canary Wharf,Egg & Cheese Wrap,Food,5.2,3.1,5.16,3.1,2.06
+ORD67773,2024-10-11,8,Friday,10,October,CUST0150,Shoreditch,Caramel Macchiato,Hot Coffee,4.5,1.75,4.32,1.75,2.57
+ORD67982,2024-10-12,8,Saturday,10,October,CUST0086,Canary Wharf,Americano,Hot Coffee,2.8,0.45,2.79,0.45,2.34
+ORD68018,2024-10-12,8,Saturday,10,October,CUST0087,Canary Wharf,Blueberry Muffin,Food,2.5,1.1,2.43,1.1,1.33
+ORD68131,2024-10-13,14,Sunday,10,October,CUST0163,Central London,Extra Shot,Add-ons,0.8,0.15,0.78,0.15,0.63
+ORD68476,2024-10-14,12,Monday,10,October,CUST0069,Shoreditch,Syrup,Add-ons,0.5,0.08,0.49,0.08,0.41
+ORD68357,2024-10-14,7,Monday,10,October,CUST0088,Canary Wharf,Croissant,Food,2.8,1.2,2.72,1.2,1.52
+ORD68292,2024-10-14,9,Monday,10,October,CUST0041,Canary Wharf,Caramel Macchiato,Hot Coffee,4.5,1.75,4.37,1.75,2.62
+ORD68151,2024-10-14,12,Monday,10,October,CUST0116,Shoreditch,Flat White,Hot Coffee,3.5,0.85,3.36,0.85,2.51
+ORD68223,2024-10-14,7,Monday,10,October,CUST0073,Central London,Americano,Hot Coffee,2.8,0.45,2.73,0.45,2.28
+ORD68522,2024-10-15,12,Tuesday,10,October,CUST0049,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.41,0.88,2.53
+ORD68544,2024-10-15,7,Tuesday,10,October,CUST0129,Central London,Latte,Hot Coffee,3.8,0.9,3.7,0.9,2.8
+ORD68588,2024-10-15,8,Tuesday,10,October,CUST0035,Central London,Mocha,Hot Coffee,4.2,1.6,4.09,1.6,2.49
+ORD68611,2024-10-15,8,Tuesday,10,October,CUST0135,Canary Wharf,Iced Latte,Cold Drinks,4.0,0.95,3.82,0.95,2.87
+ORD68636,2024-10-15,7,Tuesday,10,October,CUST0063,Shoreditch,Iced Latte,Cold Drinks,4.0,0.95,3.82,0.95,2.87
+ORD68558,2024-10-15,12,Tuesday,10,October,CUST0099,Central London,Americano,Hot Coffee,2.8,0.45,2.7,0.45,2.25
+ORD68620,2024-10-15,17,Tuesday,10,October,CUST0059,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.9,0.95,2.95
+ORD68899,2024-10-16,8,Wednesday,10,October,CUST0159,Central London,Americano,Hot Coffee,2.8,0.45,2.71,0.45,2.26
+ORD68812,2024-10-16,11,Wednesday,10,October,CUST0008,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.39,0.88,2.51
+ORD68962,2024-10-16,8,Wednesday,10,October,CUST0006,Canary Wharf,Iced Latte,Cold Drinks,4.0,0.95,3.93,0.95,2.98
+ORD69065,2024-10-16,9,Wednesday,10,October,CUST0031,Canary Wharf,Matcha Latte,Specialty,4.8,2.3,4.57,2.3,2.27
+ORD69031,2024-10-16,8,Wednesday,10,October,CUST0103,Central London,Blueberry Muffin,Food,2.5,1.1,2.39,1.1,1.29
+ORD68809,2024-10-16,17,Wednesday,10,October,CUST0036,Canary Wharf,Flat White,Hot Coffee,3.5,0.85,3.39,0.85,2.54
+ORD68793,2024-10-16,7,Wednesday,10,October,CUST0095,Central London,Flat White,Hot Coffee,3.5,0.85,3.45,0.85,2.6
+ORD68878,2024-10-16,17,Wednesday,10,October,CUST0033,Central London,Latte,Hot Coffee,3.8,0.9,3.74,0.9,2.84
+ORD69101,2024-10-16,9,Wednesday,10,October,CUST0062,Central London,Extra Shot,Add-ons,0.8,0.15,0.77,0.15,0.62
+ORD69072,2024-10-16,9,Wednesday,10,October,CUST0144,Central London,Oat Milk Upgrade,Add-ons,0.6,0.35,0.57,0.35,0.22
+ORD69440,2024-10-17,8,Thursday,10,October,CUST0124,Central London,Turmeric Latte,Specialty,4.5,2.2,4.28,2.2,2.08
+ORD69181,2024-10-17,9,Thursday,10,October,CUST0082,Central London,Flat White,Hot Coffee,3.5,0.85,3.36,0.85,2.51
+ORD69341,2024-10-17,9,Thursday,10,October,CUST0106,Canary Wharf,Iced Latte,Cold Drinks,4.0,0.95,3.87,0.95,2.92
+ORD69510,2024-10-17,8,Thursday,10,October,CUST0040,Canary Wharf,Syrup,Add-ons,0.5,0.08,0.48,0.08,0.4
+ORD69756,2024-10-18,12,Friday,10,October,CUST0078,Central London,Matcha Latte,Specialty,4.8,2.3,4.64,2.3,2.34
+ORD69709,2024-10-18,9,Friday,10,October,CUST0006,Central London,Croissant,Food,2.8,1.2,2.72,1.2,1.52
+ORD69634,2024-10-18,7,Friday,10,October,CUST0111,Central London,Espresso,Hot Coffee,2.2,0.4,2.13,0.4,1.73
+ORD69699,2024-10-18,7,Friday,10,October,CUST0178,Canary Wharf,Croissant,Food,2.8,1.2,2.66,1.2,1.46
+ORD69749,2024-10-18,7,Friday,10,October,CUST0151,Central London,Granola Pot,Food,3.8,2.1,3.76,2.1,1.66
+ORD69825,2024-10-19,7,Saturday,10,October,CUST0049,Central London,Latte,Hot Coffee,3.8,0.9,3.68,0.9,2.78
+ORD69934,2024-10-20,9,Sunday,10,October,CUST0082,Central London,Americano,Hot Coffee,2.8,0.45,2.73,0.45,2.28
+ORD70043,2024-10-21,8,Monday,10,October,CUST0027,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.39,0.88,2.51
+ORD70063,2024-10-21,7,Monday,10,October,CUST0120,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.36,0.88,2.48
+ORD70230,2024-10-21,8,Monday,10,October,CUST0163,Canary Wharf,Iced Mocha,Cold Drinks,4.8,1.9,4.75,1.9,2.85
+ORD70040,2024-10-21,9,Monday,10,October,CUST0159,Shoreditch,Flat White,Hot Coffee,3.5,0.85,3.34,0.85,2.49
+ORD70335,2024-10-21,8,Monday,10,October,CUST0074,Shoreditch,Extra Shot,Add-ons,0.8,0.15,0.79,0.15,0.64
+ORD70296,2024-10-21,9,Monday,10,October,CUST0117,Shoreditch,Oat Milk Upgrade,Add-ons,0.6,0.35,0.57,0.35,0.22
+ORD70318,2024-10-21,10,Monday,10,October,CUST0014,Central London,Oat Milk Upgrade,Add-ons,0.6,0.35,0.58,0.35,0.23
+ORD70308,2024-10-21,13,Monday,10,October,CUST0016,Canary Wharf,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD70241,2024-10-21,9,Monday,10,October,CUST0070,Canary Wharf,Croissant,Food,2.8,1.2,2.76,1.2,1.56
+ORD70523,2024-10-22,11,Tuesday,10,October,CUST0133,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.82,0.95,2.87
+ORD70413,2024-10-22,12,Tuesday,10,October,CUST0022,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.35,0.88,2.47
+ORD70442,2024-10-22,8,Tuesday,10,October,CUST0007,Shoreditch,Latte,Hot Coffee,3.8,0.9,3.69,0.9,2.79
+ORD70685,2024-10-22,7,Tuesday,10,October,CUST0070,Shoreditch,Syrup,Add-ons,0.5,0.08,0.48,0.08,0.4
+ORD70765,2024-10-23,10,Wednesday,10,October,CUST0110,Canary Wharf,Americano,Hot Coffee,2.8,0.45,2.76,0.45,2.31
+ORD70982,2024-10-23,13,Wednesday,10,October,CUST0162,Central London,Syrup,Add-ons,0.5,0.08,0.49,0.08,0.41
+ORD70771,2024-10-23,10,Wednesday,10,October,CUST0016,Shoreditch,Americano,Hot Coffee,2.8,0.45,2.71,0.45,2.26
+ORD70755,2024-10-23,10,Wednesday,10,October,CUST0155,Central London,Americano,Hot Coffee,2.8,0.45,2.77,0.45,2.32
+ORD70849,2024-10-23,10,Wednesday,10,October,CUST0130,Central London,Iced Americano,Cold Drinks,3.2,0.5,3.07,0.5,2.57
+ORD70859,2024-10-23,8,Wednesday,10,October,CUST0125,Central London,Frappuccino,Cold Drinks,5.2,2.1,4.97,2.1,2.87
+ORD70932,2024-10-23,10,Wednesday,10,October,CUST0168,Central London,Matcha Latte,Specialty,4.8,2.3,4.67,2.3,2.37
+ORD70819,2024-10-23,13,Wednesday,10,October,CUST0011,Canary Wharf,Iced Latte,Cold Drinks,4.0,0.95,3.86,0.95,2.91
+ORD71078,2024-10-24,13,Thursday,10,October,CUST0127,Central London,Latte,Hot Coffee,3.8,0.9,3.79,0.9,2.89
+ORD71343,2024-10-24,9,Thursday,10,October,CUST0081,Canary Wharf,Syrup,Add-ons,0.5,0.08,0.48,0.08,0.4
+ORD71174,2024-10-24,14,Thursday,10,October,CUST0147,Shoreditch,Iced Latte,Cold Drinks,4.0,0.95,3.88,0.95,2.93
+ORD71082,2024-10-24,11,Thursday,10,October,CUST0166,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.68,0.9,2.78
+ORD71062,2024-10-24,13,Thursday,10,October,CUST0037,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.48,0.88,2.6
+ORD71025,2024-10-24,8,Thursday,10,October,CUST0069,Canary Wharf,Cappuccino,Hot Coffee,3.5,0.88,3.4,0.88,2.52
+ORD71574,2024-10-25,17,Friday,10,October,CUST0151,Canary Wharf,Iced Mocha,Cold Drinks,4.8,1.9,4.66,1.9,2.76
+ORD71611,2024-10-25,7,Friday,10,October,CUST0030,Shoreditch,Banana Bread,Food,2.8,1.3,2.67,1.3,1.37
+ORD71581,2024-10-25,7,Friday,10,October,CUST0156,Central London,Croissant,Food,2.8,1.2,2.79,1.2,1.59
+ORD71753,2024-10-26,17,Saturday,10,October,CUST0020,Canary Wharf,Frappuccino,Cold Drinks,5.2,2.1,5.02,2.1,2.92
+ORD71790,2024-10-26,9,Saturday,10,October,CUST0044,Central London,Extra Shot,Add-ons,0.8,0.15,0.8,0.15,0.65
+ORD71703,2024-10-26,9,Saturday,10,October,CUST0094,Shoreditch,Flat White,Hot Coffee,3.5,0.85,3.45,0.85,2.6
+ORD71820,2024-10-27,12,Sunday,10,October,CUST0170,Canary Wharf,Americano,Hot Coffee,2.8,0.45,2.69,0.45,2.24
+ORD72090,2024-10-28,10,Monday,10,October,CUST0167,Shoreditch,Iced Americano,Cold Drinks,3.2,0.5,3.18,0.5,2.68
+ORD72243,2024-10-28,11,Monday,10,October,CUST0027,Central London,Syrup,Add-ons,0.5,0.08,0.48,0.08,0.4
+ORD71956,2024-10-28,13,Monday,10,October,CUST0003,Canary Wharf,Cappuccino,Hot Coffee,3.5,0.88,3.43,0.88,2.55
+ORD71903,2024-10-28,9,Monday,10,October,CUST0010,Shoreditch,Flat White,Hot Coffee,3.5,0.85,3.4,0.85,2.55
+ORD72173,2024-10-28,13,Monday,10,October,CUST0099,Central London,Banana Bread,Food,2.8,1.3,2.78,1.3,1.48
+ORD72169,2024-10-28,15,Monday,10,October,CUST0136,Central London,Banana Bread,Food,2.8,1.3,2.75,1.3,1.45
+ORD72178,2024-10-28,10,Monday,10,October,CUST0044,Central London,Avocado Toast,Food,6.5,3.8,6.47,3.8,2.67
+ORD72262,2024-10-29,7,Tuesday,10,October,CUST0128,Central London,Flat White,Hot Coffee,3.5,0.85,3.41,0.85,2.56
+ORD72369,2024-10-29,9,Tuesday,10,October,CUST0061,Central London,Americano,Hot Coffee,2.8,0.45,2.7,0.45,2.25
+ORD72582,2024-10-29,9,Tuesday,10,October,CUST0071,Central London,Syrup,Add-ons,0.5,0.08,0.5,0.08,0.42
+ORD72438,2024-10-29,9,Tuesday,10,October,CUST0045,Shoreditch,Iced Latte,Cold Drinks,4.0,0.95,3.88,0.95,2.93
+ORD72275,2024-10-29,13,Tuesday,10,October,CUST0121,Canary Wharf,Flat White,Hot Coffee,3.5,0.85,3.5,0.85,2.65
+ORD72390,2024-10-29,8,Tuesday,10,October,CUST0096,Central London,Americano,Hot Coffee,2.8,0.45,2.67,0.45,2.22
+ORD72406,2024-10-29,8,Tuesday,10,October,CUST0024,Central London,Espresso,Hot Coffee,2.2,0.4,2.19,0.4,1.79
+ORD72510,2024-10-29,10,Tuesday,10,October,CUST0029,Central London,Banana Bread,Food,2.8,1.3,2.68,1.3,1.38
+ORD72433,2024-10-29,12,Tuesday,10,October,CUST0096,Central London,Chai Latte,Hot Coffee,3.9,1.5,3.73,1.5,2.23
+ORD72371,2024-10-29,7,Tuesday,10,October,CUST0074,Shoreditch,Americano,Hot Coffee,2.8,0.45,2.71,0.45,2.26
+ORD72821,2024-10-30,8,Wednesday,10,October,CUST0075,Central London,Blueberry Muffin,Food,2.5,1.1,2.45,1.1,1.35
+ORD72796,2024-10-30,9,Wednesday,10,October,CUST0060,Central London,Croissant,Food,2.8,1.2,2.77,1.2,1.57
+ORD72877,2024-10-30,12,Wednesday,10,October,CUST0022,Central London,Oat Milk Upgrade,Add-ons,0.6,0.35,0.58,0.35,0.23
+ORD72784,2024-10-30,10,Wednesday,10,October,CUST0163,Shoreditch,Frappuccino,Cold Drinks,5.2,2.1,5.12,2.1,3.02
+ORD72876,2024-10-30,13,Wednesday,10,October,CUST0105,Shoreditch,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD72689,2024-10-30,8,Wednesday,10,October,CUST0087,Central London,Americano,Hot Coffee,2.8,0.45,2.7,0.45,2.25
+ORD72755,2024-10-30,8,Wednesday,10,October,CUST0009,Canary Wharf,Iced Latte,Cold Drinks,4.0,0.95,3.87,0.95,2.92
+ORD72783,2024-10-30,8,Wednesday,10,October,CUST0152,Canary Wharf,Frappuccino,Cold Drinks,5.2,2.1,5.03,2.1,2.93
+ORD72723,2024-10-30,10,Wednesday,10,October,CUST0180,Central London,Espresso,Hot Coffee,2.2,0.4,2.13,0.4,1.73
+ORD73161,2024-10-31,8,Thursday,10,October,CUST0018,Central London,Banana Bread,Food,2.8,1.3,2.72,1.3,1.42
+ORD72952,2024-10-31,13,Thursday,10,October,CUST0133,Shoreditch,Cappuccino,Hot Coffee,3.5,0.88,3.46,0.88,2.58
+ORD73235,2024-10-31,9,Thursday,10,October,CUST0145,Canary Wharf,Extra Shot,Add-ons,0.8,0.15,0.79,0.15,0.64
+ORD73018,2024-10-31,8,Thursday,10,October,CUST0127,Central London,Americano,Hot Coffee,2.8,0.45,2.69,0.45,2.24
+ORD73199,2024-10-31,16,Thursday,10,October,CUST0052,Canary Wharf,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD72943,2024-10-31,7,Thursday,10,October,CUST0165,Central London,Flat White,Hot Coffee,3.5,0.85,3.41,0.85,2.56
+ORD73172,2024-10-31,8,Thursday,10,October,CUST0041,Central London,Avocado Toast,Food,6.5,3.8,6.18,3.8,2.38
+ORD72968,2024-10-31,8,Thursday,10,October,CUST0156,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.38,0.88,2.5
+ORD73482,2024-11-01,12,Friday,11,November,CUST0063,Shoreditch,Croissant,Food,2.8,1.2,2.71,1.2,1.51
+ORD73333,2024-11-01,8,Friday,11,November,CUST0025,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.79,0.9,2.89
+ORD73329,2024-11-01,11,Friday,11,November,CUST0094,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.79,0.9,2.89
+ORD73353,2024-11-01,11,Friday,11,November,CUST0146,Central London,Latte,Hot Coffee,3.8,0.9,3.76,0.9,2.86
+ORD73438,2024-11-01,11,Friday,11,November,CUST0043,Canary Wharf,Iced Americano,Cold Drinks,3.2,0.5,3.18,0.5,2.68
+ORD73587,2024-11-01,9,Friday,11,November,CUST0109,Central London,Syrup,Add-ons,0.5,0.08,0.48,0.08,0.4
+ORD73450,2024-11-01,7,Friday,11,November,CUST0170,Canary Wharf,Frappuccino,Cold Drinks,5.2,2.1,4.97,2.1,2.87
+ORD73537,2024-11-01,13,Friday,11,November,CUST0003,Canary Wharf,Oat Milk Upgrade,Add-ons,0.6,0.35,0.58,0.35,0.23
+ORD73278,2024-11-01,12,Friday,11,November,CUST0178,Shoreditch,Flat White,Hot Coffee,3.5,0.85,3.39,0.85,2.54
+ORD73818,2024-11-03,9,Sunday,11,November,CUST0045,Central London,Extra Shot,Add-ons,0.8,0.15,0.79,0.15,0.64
+ORD73771,2024-11-03,12,Sunday,11,November,CUST0171,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.82,0.95,2.87
+ORD73826,2024-11-03,11,Sunday,11,November,CUST0132,Canary Wharf,Syrup,Add-ons,0.5,0.08,0.5,0.08,0.42
+ORD73934,2024-11-04,12,Monday,11,November,CUST0078,Central London,Latte,Hot Coffee,3.8,0.9,3.68,0.9,2.78
+ORD73895,2024-11-04,10,Monday,11,November,CUST0029,Canary Wharf,Cappuccino,Hot Coffee,3.5,0.88,3.44,0.88,2.56
+ORD74102,2024-11-04,12,Monday,11,November,CUST0141,Central London,Blueberry Muffin,Food,2.5,1.1,2.41,1.1,1.31
+ORD74556,2024-11-05,9,Tuesday,11,November,CUST0168,Central London,Extra Shot,Add-ons,0.8,0.15,0.77,0.15,0.62
+ORD74236,2024-11-05,8,Tuesday,11,November,CUST0071,Shoreditch,Flat White,Hot Coffee,3.5,0.85,3.45,0.85,2.6
+ORD74429,2024-11-05,11,Tuesday,11,November,CUST0010,Shoreditch,Frappuccino,Cold Drinks,5.2,2.1,4.97,2.1,2.87
+ORD74380,2024-11-05,9,Tuesday,11,November,CUST0022,Canary Wharf,Chai Latte,Hot Coffee,3.9,1.5,3.73,1.5,2.23
+ORD74312,2024-11-05,13,Tuesday,11,November,CUST0112,Central London,Americano,Hot Coffee,2.8,0.45,2.66,0.45,2.21
+ORD74533,2024-11-05,8,Tuesday,11,November,CUST0135,Canary Wharf,Oat Milk Upgrade,Add-ons,0.6,0.35,0.58,0.35,0.23
+ORD74939,2024-11-06,9,Wednesday,11,November,CUST0045,Central London,Extra Shot,Add-ons,0.8,0.15,0.78,0.15,0.63
+ORD74853,2024-11-06,12,Wednesday,11,November,CUST0142,Canary Wharf,Blueberry Muffin,Food,2.5,1.1,2.45,1.1,1.35
+ORD74833,2024-11-06,12,Wednesday,11,November,CUST0012,Central London,Blueberry Muffin,Food,2.5,1.1,2.45,1.1,1.35
+ORD74716,2024-11-06,8,Wednesday,11,November,CUST0130,Central London,Espresso,Hot Coffee,2.2,0.4,2.1,0.4,1.7
+ORD74893,2024-11-06,7,Wednesday,11,November,CUST0151,Central London,Matcha Latte,Specialty,4.8,2.3,4.68,2.3,2.38
+ORD74764,2024-11-06,9,Wednesday,11,November,CUST0099,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.99,0.95,3.04
+ORD74872,2024-11-06,7,Wednesday,11,November,CUST0115,Central London,Banana Bread,Food,2.8,1.3,2.74,1.3,1.44
+ORD74858,2024-11-06,11,Wednesday,11,November,CUST0129,Central London,Banana Bread,Food,2.8,1.3,2.74,1.3,1.44
+ORD75259,2024-11-07,9,Thursday,11,November,CUST0053,Central London,Croissant,Food,2.8,1.2,2.68,1.2,1.48
+ORD75382,2024-11-07,10,Thursday,11,November,CUST0167,Canary Wharf,Syrup,Add-ons,0.5,0.08,0.48,0.08,0.4
+ORD75358,2024-11-07,8,Thursday,11,November,CUST0087,Shoreditch,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD75026,2024-11-07,16,Thursday,11,November,CUST0008,Canary Wharf,Cappuccino,Hot Coffee,3.5,0.88,3.39,0.88,2.51
+ORD75260,2024-11-07,10,Thursday,11,November,CUST0060,Shoreditch,Croissant,Food,2.8,1.2,2.67,1.2,1.47
+ORD75179,2024-11-07,12,Thursday,11,November,CUST0047,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.87,0.95,2.92
+ORD75156,2024-11-07,17,Thursday,11,November,CUST0100,Shoreditch,Mocha,Hot Coffee,4.2,1.6,4.06,1.6,2.46
+ORD75183,2024-11-07,10,Thursday,11,November,CUST0011,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.87,0.95,2.92
+ORD75398,2024-11-07,8,Thursday,11,November,CUST0045,Canary Wharf,Syrup,Add-ons,0.5,0.08,0.5,0.08,0.42
+ORD75587,2024-11-08,11,Friday,11,November,CUST0163,Central London,Iced Americano,Cold Drinks,3.2,0.5,3.19,0.5,2.69
+ORD75429,2024-11-08,13,Friday,11,November,CUST0109,Central London,Flat White,Hot Coffee,3.5,0.85,3.41,0.85,2.56
+ORD75735,2024-11-08,10,Friday,11,November,CUST0011,Central London,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD75867,2024-11-09,7,Saturday,11,November,CUST0004,Central London,Banana Bread,Food,2.8,1.3,2.77,1.3,1.47
+ORD75909,2024-11-10,9,Sunday,11,November,CUST0058,Canary Wharf,Flat White,Hot Coffee,3.5,0.85,3.36,0.85,2.51
+ORD76004,2024-11-10,16,Sunday,11,November,CUST0141,Shoreditch,Extra Shot,Add-ons,0.8,0.15,0.77,0.15,0.62
+ORD76086,2024-11-11,8,Monday,11,November,CUST0070,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.37,0.88,2.49
+ORD76364,2024-11-11,12,Monday,11,November,CUST0023,Central London,Turmeric Latte,Specialty,4.5,2.2,4.49,2.2,2.29
+ORD76228,2024-11-11,9,Monday,11,November,CUST0146,Shoreditch,Iced Latte,Cold Drinks,4.0,0.95,3.96,0.95,3.01
+ORD76248,2024-11-11,7,Monday,11,November,CUST0169,Canary Wharf,Iced Latte,Cold Drinks,4.0,0.95,3.91,0.95,2.96
+ORD76180,2024-11-11,12,Monday,11,November,CUST0009,Central London,Espresso,Hot Coffee,2.2,0.4,2.12,0.4,1.72
+ORD76734,2024-11-12,9,Tuesday,11,November,CUST0086,Central London,Blueberry Muffin,Food,2.5,1.1,2.47,1.1,1.37
+ORD76528,2024-11-12,8,Tuesday,11,November,CUST0048,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.65,0.9,2.75
+ORD76615,2024-11-12,16,Tuesday,11,November,CUST0152,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.91,0.95,2.96
+ORD76439,2024-11-12,14,Tuesday,11,November,CUST0109,Central London,Flat White,Hot Coffee,3.5,0.85,3.47,0.85,2.62
+ORD76435,2024-11-12,11,Tuesday,11,November,CUST0158,Central London,Flat White,Hot Coffee,3.5,0.85,3.44,0.85,2.59
+ORD76960,2024-11-13,10,Wednesday,11,November,CUST0106,Central London,Espresso,Hot Coffee,2.2,0.4,2.17,0.4,1.77
+ORD77128,2024-11-13,14,Wednesday,11,November,CUST0158,Central London,Banana Bread,Food,2.8,1.3,2.77,1.3,1.47
+ORD77002,2024-11-13,12,Wednesday,11,November,CUST0027,Central London,Chai Latte,Hot Coffee,3.9,1.5,3.78,1.5,2.28
+ORD77066,2024-11-13,10,Wednesday,11,November,CUST0114,Central London,Frappuccino,Cold Drinks,5.2,2.1,5.02,2.1,2.92
+ORD77055,2024-11-13,7,Wednesday,11,November,CUST0015,Central London,Frappuccino,Cold Drinks,5.2,2.1,4.95,2.1,2.85
+ORD77146,2024-11-13,8,Wednesday,11,November,CUST0044,Canary Wharf,Granola Pot,Food,3.8,2.1,3.77,2.1,1.67
+ORD77168,2024-11-13,17,Wednesday,11,November,CUST0163,Canary Wharf,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD76931,2024-11-13,16,Wednesday,11,November,CUST0057,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.62,0.9,2.72
+ORD77459,2024-11-14,13,Thursday,11,November,CUST0015,Canary Wharf,Iced Americano,Cold Drinks,3.2,0.5,3.06,0.5,2.56
+ORD77307,2024-11-14,9,Thursday,11,November,CUST0079,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.34,0.88,2.46
+ORD77404,2024-11-14,8,Thursday,11,November,CUST0159,Central London,Espresso,Hot Coffee,2.2,0.4,2.16,0.4,1.76
+ORD77271,2024-11-14,11,Thursday,11,November,CUST0085,Central London,Flat White,Hot Coffee,3.5,0.85,3.35,0.85,2.5
+ORD77275,2024-11-14,10,Thursday,11,November,CUST0160,Shoreditch,Flat White,Hot Coffee,3.5,0.85,3.45,0.85,2.6
+ORD77343,2024-11-14,8,Thursday,11,November,CUST0035,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.71,0.9,2.81
+ORD77522,2024-11-14,11,Thursday,11,November,CUST0094,Shoreditch,Croissant,Food,2.8,1.2,2.77,1.2,1.57
+ORD77301,2024-11-14,9,Thursday,11,November,CUST0160,Canary Wharf,Cappuccino,Hot Coffee,3.5,0.88,3.34,0.88,2.46
+ORD77306,2024-11-14,9,Thursday,11,November,CUST0100,Shoreditch,Cappuccino,Hot Coffee,3.5,0.88,3.43,0.88,2.55
+ORD77381,2024-11-14,7,Thursday,11,November,CUST0091,Central London,Latte,Hot Coffee,3.8,0.9,3.77,0.9,2.87
+ORD77593,2024-11-14,8,Thursday,11,November,CUST0130,Central London,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD77979,2024-11-15,7,Friday,11,November,CUST0018,Shoreditch,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD78023,2024-11-15,17,Friday,11,November,CUST0088,Central London,Extra Shot,Add-ons,0.8,0.15,0.77,0.15,0.62
+ORD77682,2024-11-15,11,Friday,11,November,CUST0141,Shoreditch,Flat White,Hot Coffee,3.5,0.85,3.48,0.85,2.63
+ORD77747,2024-11-15,8,Friday,11,November,CUST0163,Shoreditch,Cappuccino,Hot Coffee,3.5,0.88,3.37,0.88,2.49
+ORD77906,2024-11-15,13,Friday,11,November,CUST0132,Shoreditch,Croissant,Food,2.8,1.2,2.74,1.2,1.54
+ORD78250,2024-11-17,12,Sunday,11,November,CUST0100,Shoreditch,Oat Milk Upgrade,Add-ons,0.6,0.35,0.58,0.35,0.23
+ORD78385,2024-11-18,9,Monday,11,November,CUST0064,Central London,Latte,Hot Coffee,3.8,0.9,3.73,0.9,2.83
+ORD78343,2024-11-18,17,Monday,11,November,CUST0120,Shoreditch,Cappuccino,Hot Coffee,3.5,0.88,3.38,0.88,2.5
+ORD78604,2024-11-18,8,Monday,11,November,CUST0146,Central London,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD78617,2024-11-18,8,Monday,11,November,CUST0156,Canary Wharf,Oat Milk Upgrade,Add-ons,0.6,0.35,0.57,0.35,0.22
+ORD78347,2024-11-18,8,Monday,11,November,CUST0106,Canary Wharf,Cappuccino,Hot Coffee,3.5,0.88,3.48,0.88,2.6
+ORD78416,2024-11-18,9,Monday,11,November,CUST0005,Shoreditch,Americano,Hot Coffee,2.8,0.45,2.66,0.45,2.21
+ORD78904,2024-11-19,10,Tuesday,11,November,CUST0081,Shoreditch,Smoothie,Cold Drinks,4.5,2.2,4.44,2.2,2.24
+ORD78759,2024-11-19,9,Tuesday,11,November,CUST0141,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.72,0.9,2.82
+ORD78730,2024-11-19,9,Tuesday,11,November,CUST0020,Canary Wharf,Cappuccino,Hot Coffee,3.5,0.88,3.34,0.88,2.46
+ORD78844,2024-11-19,8,Tuesday,11,November,CUST0096,Shoreditch,Iced Latte,Cold Drinks,4.0,0.95,3.91,0.95,2.96
+ORD79352,2024-11-20,8,Wednesday,11,November,CUST0070,Central London,Blueberry Muffin,Food,2.5,1.1,2.41,1.1,1.31
+ORD79050,2024-11-20,17,Wednesday,11,November,CUST0029,Central London,Flat White,Hot Coffee,3.5,0.85,3.45,0.85,2.6
+ORD79300,2024-11-20,10,Wednesday,11,November,CUST0147,Shoreditch,Iced Americano,Cold Drinks,3.2,0.5,3.14,0.5,2.64
+ORD79078,2024-11-20,8,Wednesday,11,November,CUST0134,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.47,0.88,2.59
+ORD79442,2024-11-20,12,Wednesday,11,November,CUST0101,Central London,Extra Shot,Add-ons,0.8,0.15,0.77,0.15,0.62
+ORD79227,2024-11-20,7,Wednesday,11,November,CUST0076,Central London,Mocha,Hot Coffee,4.2,1.6,4.08,1.6,2.48
+ORD79154,2024-11-20,11,Wednesday,11,November,CUST0156,Shoreditch,Latte,Hot Coffee,3.8,0.9,3.64,0.9,2.74
+ORD79549,2024-11-21,8,Thursday,11,November,CUST0109,Central London,Latte,Hot Coffee,3.8,0.9,3.69,0.9,2.79
+ORD79723,2024-11-21,9,Thursday,11,November,CUST0088,Central London,Matcha Latte,Specialty,4.8,2.3,4.59,2.3,2.29
+ORD79756,2024-11-21,9,Thursday,11,November,CUST0083,Central London,Oat Milk Upgrade,Add-ons,0.6,0.35,0.57,0.35,0.22
+ORD79765,2024-11-21,9,Thursday,11,November,CUST0028,Shoreditch,Extra Shot,Add-ons,0.8,0.15,0.79,0.15,0.64
+ORD79697,2024-11-21,17,Thursday,11,November,CUST0149,Shoreditch,Banana Bread,Food,2.8,1.3,2.68,1.3,1.38
+ORD79716,2024-11-21,8,Thursday,11,November,CUST0163,Canary Wharf,Egg & Cheese Wrap,Food,5.2,3.1,5.13,3.1,2.03
+ORD79642,2024-11-21,16,Thursday,11,November,CUST0179,Shoreditch,Frappuccino,Cold Drinks,5.2,2.1,5.03,2.1,2.93
+ORD80193,2024-11-22,17,Friday,11,November,CUST0038,Shoreditch,Syrup,Add-ons,0.5,0.08,0.49,0.08,0.41
+ORD80055,2024-11-22,11,Friday,11,November,CUST0011,Central London,Croissant,Food,2.8,1.2,2.72,1.2,1.52
+ORD80014,2024-11-22,8,Friday,11,November,CUST0098,Central London,Iced Americano,Cold Drinks,3.2,0.5,3.2,0.5,2.7
+ORD80076,2024-11-22,8,Friday,11,November,CUST0072,Central London,Blueberry Muffin,Food,2.5,1.1,2.49,1.1,1.39
+ORD80024,2024-11-22,17,Friday,11,November,CUST0134,Canary Wharf,Iced Americano,Cold Drinks,3.2,0.5,3.18,0.5,2.68
+ORD80039,2024-11-22,12,Friday,11,November,CUST0115,Central London,Iced Mocha,Cold Drinks,4.8,1.9,4.71,1.9,2.81
+ORD80037,2024-11-22,10,Friday,11,November,CUST0036,Central London,Iced Mocha,Cold Drinks,4.8,1.9,4.6,1.9,2.7
+ORD80167,2024-11-22,10,Friday,11,November,CUST0114,Central London,Extra Shot,Add-ons,0.8,0.15,0.77,0.15,0.62
+ORD79856,2024-11-22,9,Friday,11,November,CUST0177,Canary Wharf,Cappuccino,Hot Coffee,3.5,0.88,3.44,0.88,2.56
+ORD80268,2024-11-23,8,Saturday,11,November,CUST0061,Central London,Avocado Toast,Food,6.5,3.8,6.47,3.8,2.67
+ORD80229,2024-11-23,12,Saturday,11,November,CUST0033,Central London,Americano,Hot Coffee,2.8,0.45,2.71,0.45,2.26
+ORD80277,2024-11-23,9,Saturday,11,November,CUST0049,Canary Wharf,Extra Shot,Add-ons,0.8,0.15,0.77,0.15,0.62
+ORD80529,2024-11-25,8,Monday,11,November,CUST0119,Shoreditch,Americano,Hot Coffee,2.8,0.45,2.77,0.45,2.32
+ORD80719,2024-11-25,14,Monday,11,November,CUST0081,Central London,Blueberry Muffin,Food,2.5,1.1,2.47,1.1,1.37
+ORD80610,2024-11-25,10,Monday,11,November,CUST0136,Canary Wharf,Iced Latte,Cold Drinks,4.0,0.95,3.84,0.95,2.89
+ORD80643,2024-11-25,11,Monday,11,November,CUST0176,Central London,Iced Americano,Cold Drinks,3.2,0.5,3.07,0.5,2.57
+ORD80447,2024-11-25,8,Monday,11,November,CUST0019,Shoreditch,Flat White,Hot Coffee,3.5,0.85,3.46,0.85,2.61
+ORD80635,2024-11-25,9,Monday,11,November,CUST0130,Central London,Iced Americano,Cold Drinks,3.2,0.5,3.19,0.5,2.69
+ORD80641,2024-11-25,8,Monday,11,November,CUST0052,Shoreditch,Iced Americano,Cold Drinks,3.2,0.5,3.06,0.5,2.56
+ORD80649,2024-11-25,8,Monday,11,November,CUST0116,Central London,Iced Americano,Cold Drinks,3.2,0.5,3.09,0.5,2.59
+ORD80760,2024-11-25,12,Monday,11,November,CUST0118,Central London,Oat Milk Upgrade,Add-ons,0.6,0.35,0.58,0.35,0.23
+ORD80704,2024-11-25,12,Monday,11,November,CUST0164,Shoreditch,Blueberry Muffin,Food,2.5,1.1,2.38,1.1,1.28
+ORD80632,2024-11-25,10,Monday,11,November,CUST0144,Shoreditch,Iced Americano,Cold Drinks,3.2,0.5,3.11,0.5,2.61
+ORD81146,2024-11-26,11,Tuesday,11,November,CUST0042,Central London,Oat Milk Upgrade,Add-ons,0.6,0.35,0.58,0.35,0.23
+ORD81005,2024-11-26,11,Tuesday,11,November,CUST0117,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.81,0.95,2.86
+ORD81062,2024-11-26,9,Tuesday,11,November,CUST0030,Central London,Iced Mocha,Cold Drinks,4.8,1.9,4.76,1.9,2.86
+ORD80911,2024-11-26,8,Tuesday,11,November,CUST0083,Central London,Latte,Hot Coffee,3.8,0.9,3.7,0.9,2.8
+ORD81337,2024-11-27,10,Wednesday,11,November,CUST0060,Canary Wharf,Americano,Hot Coffee,2.8,0.45,2.72,0.45,2.27
+ORD81461,2024-11-27,11,Wednesday,11,November,CUST0090,Central London,Frappuccino,Cold Drinks,5.2,2.1,5.01,2.1,2.91
+ORD81358,2024-11-27,9,Wednesday,11,November,CUST0166,Canary Wharf,Espresso,Hot Coffee,2.2,0.4,2.1,0.4,1.7
+ORD81511,2024-11-27,7,Wednesday,11,November,CUST0066,Central London,Croissant,Food,2.8,1.2,2.71,1.2,1.51
+ORD81563,2024-11-27,17,Wednesday,11,November,CUST0024,Shoreditch,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD81586,2024-11-27,8,Wednesday,11,November,CUST0007,Central London,Extra Shot,Add-ons,0.8,0.15,0.78,0.15,0.63
+ORD81369,2024-11-27,9,Wednesday,11,November,CUST0122,Canary Wharf,Espresso,Hot Coffee,2.2,0.4,2.12,0.4,1.72
+ORD81796,2024-11-28,11,Thursday,11,November,CUST0107,Shoreditch,Mocha,Hot Coffee,4.2,1.6,4.15,1.6,2.55
+ORD81773,2024-11-28,8,Thursday,11,November,CUST0087,Shoreditch,Americano,Hot Coffee,2.8,0.45,2.72,0.45,2.27
+ORD81954,2024-11-28,9,Thursday,11,November,CUST0149,Central London,Avocado Toast,Food,6.5,3.8,6.26,3.8,2.46
+ORD81957,2024-11-28,8,Thursday,11,November,CUST0107,Central London,Avocado Toast,Food,6.5,3.8,6.22,3.8,2.42
+ORD81788,2024-11-28,12,Thursday,11,November,CUST0139,Canary Wharf,Espresso,Hot Coffee,2.2,0.4,2.16,0.4,1.76
+ORD82062,2024-11-28,13,Thursday,11,November,CUST0166,Canary Wharf,Syrup,Add-ons,0.5,0.08,0.49,0.08,0.41
+ORD81928,2024-11-28,7,Thursday,11,November,CUST0169,Central London,Blueberry Muffin,Food,2.5,1.1,2.49,1.1,1.39
+ORD81610,2024-11-28,9,Thursday,11,November,CUST0040,Shoreditch,Flat White,Hot Coffee,3.5,0.85,3.39,0.85,2.54
+ORD81886,2024-11-28,13,Thursday,11,November,CUST0095,Canary Wharf,Frappuccino,Cold Drinks,5.2,2.1,5.03,2.1,2.93
+ORD82172,2024-11-29,7,Friday,11,November,CUST0134,Central London,Espresso,Hot Coffee,2.2,0.4,2.18,0.4,1.78
+ORD82160,2024-11-29,9,Friday,11,November,CUST0161,Canary Wharf,Americano,Hot Coffee,2.8,0.45,2.69,0.45,2.24
+ORD82077,2024-11-29,7,Friday,11,November,CUST0076,Central London,Flat White,Hot Coffee,3.5,0.85,3.36,0.85,2.51
+ORD82234,2024-11-29,15,Friday,11,November,CUST0049,Canary Wharf,Iced Americano,Cold Drinks,3.2,0.5,3.15,0.5,2.65
+ORD82497,2024-11-30,8,Saturday,11,November,CUST0028,Central London,Oat Milk Upgrade,Add-ons,0.6,0.35,0.57,0.35,0.22
+ORD82529,2024-12-01,8,Sunday,12,December,CUST0122,Shoreditch,Flat White,Hot Coffee,3.5,0.85,3.45,0.85,2.6
+ORD82599,2024-12-01,7,Sunday,12,December,CUST0104,Central London,Croissant,Food,2.8,1.2,2.72,1.2,1.52
+ORD82847,2024-12-02,7,Monday,12,December,CUST0023,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.93,0.95,2.98
+ORD82885,2024-12-02,11,Monday,12,December,CUST0079,Central London,Frappuccino,Cold Drinks,5.2,2.1,4.99,2.1,2.89
+ORD82876,2024-12-02,9,Monday,12,December,CUST0110,Central London,Frappuccino,Cold Drinks,5.2,2.1,5.17,2.1,3.07
+ORD82853,2024-12-02,8,Monday,12,December,CUST0135,Central London,Iced Americano,Cold Drinks,3.2,0.5,3.15,0.5,2.65
+ORD83046,2024-12-02,7,Monday,12,December,CUST0117,Central London,Extra Shot,Add-ons,0.8,0.15,0.78,0.15,0.63
+ORD82684,2024-12-02,17,Monday,12,December,CUST0006,Central London,Flat White,Hot Coffee,3.5,0.85,3.48,0.85,2.63
+ORD83024,2024-12-02,9,Monday,12,December,CUST0053,Central London,Extra Shot,Add-ons,0.8,0.15,0.8,0.15,0.65
+ORD82923,2024-12-02,9,Monday,12,December,CUST0143,Central London,Croissant,Food,2.8,1.2,2.66,1.2,1.46
+ORD82875,2024-12-02,12,Monday,12,December,CUST0089,Shoreditch,Iced Americano,Cold Drinks,3.2,0.5,3.16,0.5,2.66
+ORD82736,2024-12-02,17,Monday,12,December,CUST0105,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.62,0.9,2.72
+ORD82863,2024-12-02,16,Monday,12,December,CUST0049,Central London,Iced Americano,Cold Drinks,3.2,0.5,3.1,0.5,2.6
+ORD83473,2024-12-03,9,Tuesday,12,December,CUST0066,Shoreditch,Extra Shot,Add-ons,0.8,0.15,0.79,0.15,0.64
+ORD83330,2024-12-03,9,Tuesday,12,December,CUST0071,Canary Wharf,Croissant,Food,2.8,1.2,2.74,1.2,1.54
+ORD83120,2024-12-03,8,Tuesday,12,December,CUST0108,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.36,0.88,2.48
+ORD83250,2024-12-03,14,Tuesday,12,December,CUST0078,Canary Wharf,Mocha,Hot Coffee,4.2,1.6,4.06,1.6,2.46
+ORD83222,2024-12-03,11,Tuesday,12,December,CUST0126,Canary Wharf,Espresso,Hot Coffee,2.2,0.4,2.16,0.4,1.76
+ORD83131,2024-12-03,8,Tuesday,12,December,CUST0068,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.38,0.88,2.5
+ORD83198,2024-12-03,7,Tuesday,12,December,CUST0128,Canary Wharf,Americano,Hot Coffee,2.8,0.45,2.76,0.45,2.31
+ORD83320,2024-12-03,15,Tuesday,12,December,CUST0003,Canary Wharf,Iced Mocha,Cold Drinks,4.8,1.9,4.6,1.9,2.7
+ORD83178,2024-12-03,11,Tuesday,12,December,CUST0030,Central London,Latte,Hot Coffee,3.8,0.9,3.8,0.9,2.9
+ORD83853,2024-12-04,14,Wednesday,12,December,CUST0059,Canary Wharf,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD83788,2024-12-04,11,Wednesday,12,December,CUST0003,Central London,Banana Bread,Food,2.8,1.3,2.7,1.3,1.4
+ORD83851,2024-12-04,13,Wednesday,12,December,CUST0137,Shoreditch,Oat Milk Upgrade,Add-ons,0.6,0.35,0.58,0.35,0.23
+ORD83775,2024-12-04,8,Wednesday,12,December,CUST0133,Central London,Blueberry Muffin,Food,2.5,1.1,2.49,1.1,1.39
+ORD83648,2024-12-04,8,Wednesday,12,December,CUST0158,Central London,Americano,Hot Coffee,2.8,0.45,2.78,0.45,2.33
+ORD84236,2024-12-05,9,Thursday,12,December,CUST0166,Central London,Egg & Cheese Wrap,Food,5.2,3.1,5.19,3.1,2.09
+ORD84015,2024-12-05,9,Thursday,12,December,CUST0029,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.66,0.9,2.76
+ORD84116,2024-12-05,9,Thursday,12,December,CUST0180,Canary Wharf,Iced Latte,Cold Drinks,4.0,0.95,3.99,0.95,3.04
+ORD83978,2024-12-05,12,Thursday,12,December,CUST0139,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.5,0.88,2.62
+ORD84129,2024-12-05,9,Thursday,12,December,CUST0098,Canary Wharf,Iced Latte,Cold Drinks,4.0,0.95,3.9,0.95,2.95
+ORD84534,2024-12-06,8,Friday,12,December,CUST0177,Central London,Iced Mocha,Cold Drinks,4.8,1.9,4.72,1.9,2.82
+ORD84667,2024-12-07,8,Saturday,12,December,CUST0121,Canary Wharf,Cappuccino,Hot Coffee,3.5,0.88,3.38,0.88,2.5
+ORD84811,2024-12-08,12,Sunday,12,December,CUST0164,Central London,Blueberry Muffin,Food,2.5,1.1,2.4,1.1,1.3
+ORD84786,2024-12-08,11,Sunday,12,December,CUST0038,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.9,0.95,2.95
+ORD84779,2024-12-08,11,Sunday,12,December,CUST0089,Canary Wharf,Espresso,Hot Coffee,2.2,0.4,2.17,0.4,1.77
+ORD85228,2024-12-09,7,Monday,12,December,CUST0026,Canary Wharf,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD84915,2024-12-09,17,Monday,12,December,CUST0011,Canary Wharf,Cappuccino,Hot Coffee,3.5,0.88,3.49,0.88,2.61
+ORD85186,2024-12-09,13,Monday,12,December,CUST0140,Central London,Egg & Cheese Wrap,Food,5.2,3.1,4.95,3.1,1.85
+ORD84988,2024-12-09,8,Monday,12,December,CUST0091,Central London,Espresso,Hot Coffee,2.2,0.4,2.19,0.4,1.79
+ORD84897,2024-12-09,16,Monday,12,December,CUST0091,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.41,0.88,2.53
+ORD85464,2024-12-10,17,Tuesday,12,December,CUST0053,Central London,Mocha,Hot Coffee,4.2,1.6,4.18,1.6,2.58
+ORD85547,2024-12-10,13,Tuesday,12,December,CUST0095,Central London,Smoothie,Cold Drinks,4.5,2.2,4.48,2.2,2.28
+ORD85602,2024-12-10,7,Tuesday,12,December,CUST0080,Central London,Avocado Toast,Food,6.5,3.8,6.24,3.8,2.44
+ORD85493,2024-12-10,17,Tuesday,12,December,CUST0127,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.95,0.95,3.0
+ORD85329,2024-12-10,10,Tuesday,12,December,CUST0104,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.43,0.88,2.55
+ORD85321,2024-12-10,15,Tuesday,12,December,CUST0063,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.48,0.88,2.6
+ORD85498,2024-12-10,7,Tuesday,12,December,CUST0043,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.86,0.95,2.91
+ORD86111,2024-12-11,13,Wednesday,12,December,CUST0038,Canary Wharf,Syrup,Add-ons,0.5,0.08,0.49,0.08,0.41
+ORD85935,2024-12-11,9,Wednesday,12,December,CUST0039,Shoreditch,Frappuccino,Cold Drinks,5.2,2.1,4.97,2.1,2.87
+ORD85757,2024-12-11,7,Wednesday,12,December,CUST0079,Canary Wharf,Cappuccino,Hot Coffee,3.5,0.88,3.48,0.88,2.6
+ORD85953,2024-12-11,12,Wednesday,12,December,CUST0058,Canary Wharf,Iced Mocha,Cold Drinks,4.8,1.9,4.58,1.9,2.68
+ORD85988,2024-12-11,8,Wednesday,12,December,CUST0142,Canary Wharf,Blueberry Muffin,Food,2.5,1.1,2.43,1.1,1.33
+ORD85752,2024-12-11,8,Wednesday,12,December,CUST0011,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.36,0.88,2.48
+ORD86023,2024-12-11,12,Wednesday,12,December,CUST0180,Canary Wharf,Avocado Toast,Food,6.5,3.8,6.46,3.8,2.66
+ORD85705,2024-12-11,8,Wednesday,12,December,CUST0026,Canary Wharf,Flat White,Hot Coffee,3.5,0.85,3.38,0.85,2.53
+ORD85884,2024-12-11,8,Wednesday,12,December,CUST0130,Central London,Mocha,Hot Coffee,4.2,1.6,4.01,1.6,2.41
+ORD86421,2024-12-12,12,Thursday,12,December,CUST0100,Central London,Oat Milk Upgrade,Add-ons,0.6,0.35,0.6,0.35,0.25
+ORD86441,2024-12-12,8,Thursday,12,December,CUST0155,Canary Wharf,Extra Shot,Add-ons,0.8,0.15,0.77,0.15,0.62
+ORD86214,2024-12-12,9,Thursday,12,December,CUST0007,Central London,Espresso,Hot Coffee,2.2,0.4,2.19,0.4,1.79
+ORD86221,2024-12-12,13,Thursday,12,December,CUST0035,Central London,Espresso,Hot Coffee,2.2,0.4,2.19,0.4,1.79
+ORD86329,2024-12-12,8,Thursday,12,December,CUST0025,Canary Wharf,Croissant,Food,2.8,1.2,2.74,1.2,1.54
+ORD86688,2024-12-13,10,Friday,12,December,CUST0106,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.87,0.95,2.92
+ORD86509,2024-12-13,12,Friday,12,December,CUST0073,Canary Wharf,Flat White,Hot Coffee,3.5,0.85,3.42,0.85,2.57
+ORD86525,2024-12-13,8,Friday,12,December,CUST0079,Central London,Flat White,Hot Coffee,3.5,0.85,3.45,0.85,2.6
+ORD86856,2024-12-13,11,Friday,12,December,CUST0069,Canary Wharf,Extra Shot,Add-ons,0.8,0.15,0.77,0.15,0.62
+ORD86858,2024-12-13,7,Friday,12,December,CUST0124,Shoreditch,Extra Shot,Add-ons,0.8,0.15,0.77,0.15,0.62
+ORD86960,2024-12-14,9,Saturday,12,December,CUST0175,Shoreditch,Iced Mocha,Cold Drinks,4.8,1.9,4.57,1.9,2.67
+ORD87031,2024-12-15,9,Sunday,12,December,CUST0121,Canary Wharf,Latte,Hot Coffee,3.8,0.9,3.62,0.9,2.72
+ORD87017,2024-12-15,14,Sunday,12,December,CUST0057,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.48,0.88,2.6
+ORD87396,2024-12-16,8,Monday,12,December,CUST0009,Central London,Croissant,Food,2.8,1.2,2.76,1.2,1.56
+ORD87292,2024-12-16,9,Monday,12,December,CUST0066,Central London,Espresso,Hot Coffee,2.2,0.4,2.18,0.4,1.78
+ORD87353,2024-12-16,12,Monday,12,December,CUST0086,Central London,Iced Americano,Cold Drinks,3.2,0.5,3.17,0.5,2.67
+ORD87357,2024-12-16,8,Monday,12,December,CUST0054,Canary Wharf,Iced Americano,Cold Drinks,3.2,0.5,3.14,0.5,2.64
+ORD87534,2024-12-17,7,Tuesday,12,December,CUST0161,Canary Wharf,Cappuccino,Hot Coffee,3.5,0.88,3.42,0.88,2.54
+ORD87773,2024-12-17,7,Tuesday,12,December,CUST0180,Canary Wharf,Avocado Toast,Food,6.5,3.8,6.48,3.8,2.68
+ORD87591,2024-12-17,7,Tuesday,12,December,CUST0161,Canary Wharf,Americano,Hot Coffee,2.8,0.45,2.71,0.45,2.26
+ORD87586,2024-12-17,12,Tuesday,12,December,CUST0123,Central London,Americano,Hot Coffee,2.8,0.45,2.73,0.45,2.28
+ORD87662,2024-12-17,17,Tuesday,12,December,CUST0081,Central London,Iced Latte,Cold Drinks,4.0,0.95,3.98,0.95,3.03
+ORD87983,2024-12-18,9,Wednesday,12,December,CUST0175,Shoreditch,Latte,Hot Coffee,3.8,0.9,3.63,0.9,2.73
+ORD88041,2024-12-18,9,Wednesday,12,December,CUST0063,Central London,Mocha,Hot Coffee,4.2,1.6,4.18,1.6,2.58
+ORD87884,2024-12-18,14,Wednesday,12,December,CUST0004,Central London,Flat White,Hot Coffee,3.5,0.85,3.33,0.85,2.48
+ORD88156,2024-12-18,13,Wednesday,12,December,CUST0012,Shoreditch,Croissant,Food,2.8,1.2,2.66,1.2,1.46
+ORD88102,2024-12-18,11,Wednesday,12,December,CUST0166,Canary Wharf,Iced Americano,Cold Drinks,3.2,0.5,3.12,0.5,2.62
+ORD88571,2024-12-19,8,Thursday,12,December,CUST0112,Shoreditch,Banana Bread,Food,2.8,1.3,2.75,1.3,1.45
+ORD88425,2024-12-19,10,Thursday,12,December,CUST0083,Central London,Americano,Hot Coffee,2.8,0.45,2.74,0.45,2.29
+ORD88385,2024-12-19,7,Thursday,12,December,CUST0166,Central London,Latte,Hot Coffee,3.8,0.9,3.79,0.9,2.89
+ORD89061,2024-12-20,9,Friday,12,December,CUST0073,Canary Wharf,Syrup,Add-ons,0.5,0.08,0.48,0.08,0.4
+ORD89027,2024-12-20,9,Friday,12,December,CUST0076,Canary Wharf,Extra Shot,Add-ons,0.8,0.15,0.8,0.15,0.65
+ORD88834,2024-12-20,10,Friday,12,December,CUST0143,Shoreditch,Espresso,Hot Coffee,2.2,0.4,2.19,0.4,1.79
+ORD88864,2024-12-20,10,Friday,12,December,CUST0127,Canary Wharf,Iced Latte,Cold Drinks,4.0,0.95,3.98,0.95,3.03
+ORD89085,2024-12-21,16,Saturday,12,December,CUST0045,Shoreditch,Cappuccino,Hot Coffee,3.5,0.88,3.47,0.88,2.59
+ORD89227,2024-12-22,8,Sunday,12,December,CUST0026,Central London,Espresso,Hot Coffee,2.2,0.4,2.18,0.4,1.78
+ORD89219,2024-12-22,9,Sunday,12,December,CUST0154,Canary Wharf,Americano,Hot Coffee,2.8,0.45,2.72,0.45,2.27
+ORD89277,2024-12-22,7,Sunday,12,December,CUST0118,Central London,Matcha Latte,Specialty,4.8,2.3,4.6,2.3,2.3
+ORD89299,2024-12-22,17,Sunday,12,December,CUST0034,Canary Wharf,Syrup,Add-ons,0.5,0.08,0.49,0.08,0.41
+ORD89456,2024-12-23,8,Monday,12,December,CUST0003,Shoreditch,Caramel Macchiato,Hot Coffee,4.5,1.75,4.28,1.75,2.53
+ORD89422,2024-12-23,10,Monday,12,December,CUST0037,Central London,Americano,Hot Coffee,2.8,0.45,2.69,0.45,2.24
+ORD89644,2024-12-23,17,Monday,12,December,CUST0153,Central London,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD89546,2024-12-23,15,Monday,12,December,CUST0006,Central London,Croissant,Food,2.8,1.2,2.69,1.2,1.49
+ORD89359,2024-12-23,10,Monday,12,December,CUST0087,Shoreditch,Cappuccino,Hot Coffee,3.5,0.88,3.36,0.88,2.48
+ORD89457,2024-12-23,13,Monday,12,December,CUST0062,Central London,Caramel Macchiato,Hot Coffee,4.5,1.75,4.33,1.75,2.58
+ORD89536,2024-12-23,9,Monday,12,December,CUST0108,Central London,Croissant,Food,2.8,1.2,2.75,1.2,1.55
+ORD89549,2024-12-23,8,Monday,12,December,CUST0048,Canary Wharf,Croissant,Food,2.8,1.2,2.71,1.2,1.51
+ORD90051,2024-12-24,7,Tuesday,12,December,CUST0003,Canary Wharf,Granola Pot,Food,3.8,2.1,3.62,2.1,1.52
+ORD90123,2024-12-24,8,Tuesday,12,December,CUST0143,Central London,Syrup,Add-ons,0.5,0.08,0.48,0.08,0.4
+ORD89820,2024-12-24,11,Tuesday,12,December,CUST0158,Shoreditch,Latte,Hot Coffee,3.8,0.9,3.74,0.9,2.84
+ORD90338,2024-12-25,9,Wednesday,12,December,CUST0134,Shoreditch,Iced Americano,Cold Drinks,3.2,0.5,3.11,0.5,2.61
+ORD90402,2024-12-25,7,Wednesday,12,December,CUST0111,Central London,Blueberry Muffin,Food,2.5,1.1,2.49,1.1,1.39
+ORD90496,2024-12-25,13,Wednesday,12,December,CUST0040,Central London,Extra Shot,Add-ons,0.8,0.15,0.78,0.15,0.63
+ORD90162,2024-12-25,8,Wednesday,12,December,CUST0004,Central London,Flat White,Hot Coffee,3.5,0.85,3.44,0.85,2.59
+ORD90806,2024-12-26,10,Thursday,12,December,CUST0101,Canary Wharf,Blueberry Muffin,Food,2.5,1.1,2.38,1.1,1.28
+ORD90903,2024-12-26,7,Thursday,12,December,CUST0109,Central London,Syrup,Add-ons,0.5,0.08,0.49,0.08,0.41
+ORD90731,2024-12-26,8,Thursday,12,December,CUST0071,Canary Wharf,Iced Latte,Cold Drinks,4.0,0.95,3.81,0.95,2.86
+ORD90805,2024-12-26,9,Thursday,12,December,CUST0154,Central London,Blueberry Muffin,Food,2.5,1.1,2.5,1.1,1.4
+ORD90822,2024-12-26,17,Thursday,12,December,CUST0061,Canary Wharf,Banana Bread,Food,2.8,1.3,2.69,1.3,1.39
+ORD90592,2024-12-26,12,Thursday,12,December,CUST0045,Shoreditch,Cappuccino,Hot Coffee,3.5,0.88,3.44,0.88,2.56
+ORD90713,2024-12-26,9,Thursday,12,December,CUST0107,Canary Wharf,Chai Latte,Hot Coffee,3.9,1.5,3.89,1.5,2.39
+ORD91219,2024-12-27,10,Friday,12,December,CUST0085,Central London,Oat Milk Upgrade,Add-ons,0.6,0.35,0.57,0.35,0.22
+ORD90987,2024-12-27,8,Friday,12,December,CUST0156,Central London,Cappuccino,Hot Coffee,3.5,0.88,3.39,0.88,2.51
+ORD90944,2024-12-27,9,Friday,12,December,CUST0044,Canary Wharf,Flat White,Hot Coffee,3.5,0.85,3.36,0.85,2.51
+ORD91224,2024-12-27,16,Friday,12,December,CUST0007,Canary Wharf,Oat Milk Upgrade,Add-ons,0.6,0.35,0.59,0.35,0.24
+ORD91359,2024-12-28,11,Saturday,12,December,CUST0074,Canary Wharf,Extra Shot,Add-ons,0.8,0.15,0.78,0.15,0.63
+ORD91368,2024-12-28,7,Saturday,12,December,CUST0160,Central London,Syrup,Add-ons,0.5,0.08,0.5,0.08,0.42
+ORD91327,2024-12-28,11,Saturday,12,December,CUST0034,Central London,Croissant,Food,2.8,1.2,2.77,1.2,1.57
+ORD91395,2024-12-29,7,Sunday,12,December,CUST0172,Central London,Latte,Hot Coffee,3.8,0.9,3.66,0.9,2.76
+ORD91425,2024-12-29,12,Sunday,12,December,CUST0026,Central London,Espresso,Hot Coffee,2.2,0.4,2.15,0.4,1.75
+ORD91499,2024-12-30,7,Monday,12,December,CUST0071,Central London,Flat White,Hot Coffee,3.5,0.85,3.4,0.85,2.55
+ORD91634,2024-12-30,9,Monday,12,December,CUST0076,Central London,Mocha,Hot Coffee,4.2,1.6,4.11,1.6,2.51
+ORD91531,2024-12-30,11,Monday,12,December,CUST0159,Canary Wharf,Flat White,Hot Coffee,3.5,0.85,3.4,0.85,2.55
+ORD91578,2024-12-30,9,Monday,12,December,CUST0055,Central London,Americano,Hot Coffee,2.8,0.45,2.79,0.45,2.34
+ORD91592,2024-12-30,8,Monday,12,December,CUST0106,Canary Wharf,Americano,Hot Coffee,2.8,0.45,2.72,0.45,2.27
+ORD91573,2024-12-30,9,Monday,12,December,CUST0089,Central London,Americano,Hot Coffee,2.8,0.45,2.69,0.45,2.24
+ORD91939,2024-12-31,13,Tuesday,12,December,CUST0147,Shoreditch,Americano,Hot Coffee,2.8,0.45,2.77,0.45,2.32
+ORD92156,2024-12-31,12,Tuesday,12,December,CUST0014,Central London,Matcha Latte,Specialty,4.8,2.3,4.73,2.3,2.43
+ORD92048,2024-12-31,12,Tuesday,12,December,CUST0121,Shoreditch,Iced Americano,Cold Drinks,3.2,0.5,3.12,0.5,2.62
+ORD91969,2024-12-31,8,Tuesday,12,December,CUST0101,Central London,Americano,Hot Coffee,2.8,0.45,2.74,0.45,2.29
+ORD92218,2024-12-31,7,Tuesday,12,December,CUST0018,Canary Wharf,Extra Shot,Add-ons,0.8,0.15,0.8,0.15,0.65
+ORD91850,2024-12-31,7,Tuesday,12,December,CUST0159,Shoreditch,Flat White,Hot Coffee,3.5,0.85,3.34,0.85,2.49
